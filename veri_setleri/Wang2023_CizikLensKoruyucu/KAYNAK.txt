@@ -1,0 +1,6 @@
+MAKALE : Wang, Wan, Yang, Wen, Chau, Kot - "Removing Image Artifacts From Scratched Lens Protectors"
+         arXiv 2302.05746 (ISCAS 2023)  -> Masaüstü/2302.05746v2.pdf
+VERİ   : https://github.com/wyf0912/flare-removal/releases/download/dataset/updated.zip
+LİSANS : Yalnızca ticari olmayan kullanım
+İÇERİK : Çizik/kirli lens koruyucu (train_in, test_in) <-> sağlam koruyucu (train_ref, test_ref)
+         970 eğitim + 281 test çifti. Eşleşme: aynı dosya adı.

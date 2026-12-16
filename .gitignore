@@ -1,0 +1,24 @@
+# Veri setleri (onlarca GB) depoya konmaz; yalnızca kaynak bilgileri tutulur
+veri_setleri/**
+!veri_setleri/
+!veri_setleri/README.md
+!veri_setleri/*/
+!veri_setleri/*/KAYNAK.txt
+!veri_setleri/*/metadata.json
+veri_setleri/_indirilen/
+
+# Model ağırlıkları: küçükler depoda, büyükler GitHub Releases'ta
+kod/derin/agirliklar/*.pt
+!kod/derin/agirliklar/hao_rdn.pt
+!kod/derin/agirliklar/hao_rrn.pt
+!kod/derin/agirliklar/hao_rfn.pt
+!kod/derin/agirliklar/he.pt
+kod/derin/agirliklar_deneme/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.npz
+desktop.ini
+Thumbs.db

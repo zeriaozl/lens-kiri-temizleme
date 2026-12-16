@@ -1,0 +1,20 @@
+Makale : Choi, Park, Kim - "SIDL: A Real-World Dataset for Restoring Smartphone Images
+         with Dirty Lenses", AAAI 2025, s. 2545-2554
+PDF    : Masaüstü/12883-ChoiS.pdf
+Site   : https://sidl-benchmark.github.io
+Veri   : https://drive.google.com/drive/folders/1RypnvYYLD3PIld2W4r3NtZQ_SbIDm0w-
+
+İçerik : iPhone 12 Pro, 300 sahne, 1588 kirli-temiz çift. Referans = "Original" (film yok).
+         Kir türleri: clean (temiz film), dust, fingerprint, water, scratch, mixed.
+         Sahne bölmesi: 240 eğitim / 20 doğrulama / 40 test (mixed: 51 / 15 / 20).
+İndirilen: yalnızca 512x512 yamalar (train_patch, val_patch, test_patch) + metadata.json.
+         İndirilmeyen: tam çözünürlük (train_full 25,2 GB, val_full 2,5 GB), ham DNG (38,2 GB).
+
+Lisans : "This dataset is released for research and educational purposes only. Commercial
+         use, redistribution, or derivative dataset release requires prior written
+         permission from the authors."
+
+Eğitim seti (16.12.2026'da çıkarıldı): train/<tür>/{input,target}/CaseXXX_T_NNN.png
+  (zorluk klasörü yok; val ve test'te <tür>/<zorluk>/... yapısı var)
+  56.880 çift: clean 10.704, dust 10.752, finger 10.752, mixed 3.168, scratch 10.752, water 10.752
+Özgün arşivler (~31 GB) çıkarıldıktan sonra 16.12.2026 tarihinde silindi; metadata.json bu klasörde.

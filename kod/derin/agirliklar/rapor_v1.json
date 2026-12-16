@@ -1,0 +1,64 @@
+{
+  "hao": {
+    "n": 58,
+    "psnr_girdi": 23.81,
+    "psnr_cikti": 27.05,
+    "iyilesen_oran": 0.97
+  },
+  "he": {
+    "n": 60,
+    "psnr_girdi": 17.19,
+    "psnr_cikti": 20.42,
+    "iyilesen_oran": 1.0
+  },
+  "nafnet_sidl_val_clean": {
+    "n": 40,
+    "psnr_girdi": 29.24,
+    "psnr_cikti": 30.73,
+    "iyilesen_oran": 0.7
+  },
+  "nafnet_sidl_val_dust": {
+    "n": 40,
+    "psnr_girdi": 18.49,
+    "psnr_cikti": 21.93,
+    "iyilesen_oran": 0.75
+  },
+  "nafnet_sidl_val_finger": {
+    "n": 40,
+    "psnr_girdi": 20.15,
+    "psnr_cikti": 22.26,
+    "iyilesen_oran": 0.62
+  },
+  "nafnet_sidl_val_mixed": {
+    "n": 40,
+    "psnr_girdi": 16.49,
+    "psnr_cikti": 19.14,
+    "iyilesen_oran": 0.95
+  },
+  "nafnet_sidl_val_scratch": {
+    "n": 40,
+    "psnr_girdi": 22.28,
+    "psnr_cikti": 25.33,
+    "iyilesen_oran": 0.75
+  },
+  "nafnet_sidl_val_water": {
+    "n": 40,
+    "psnr_girdi": 21.77,
+    "psnr_cikti": 23.33,
+    "iyilesen_oran": 0.7
+  },
+  "nafnet_wang_test": {
+    "n": 60,
+    "psnr_girdi": 18.53,
+    "psnr_cikti": 15.5,
+    "iyilesen_oran": 0.07
+  },
+  "siniflandirici_auc": {
+    "damla": 0.924,
+    "bugu": 1.0,
+    "cizik": 0.407,
+    "leke": 0.948,
+    "temiz_kirli_dogruluk": 0.636,
+    "n": 1518
+  }
+}

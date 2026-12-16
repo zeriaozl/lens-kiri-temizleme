@@ -1,0 +1,9 @@
+MAKALE : He, Shang, Luo - "Adherent Mist and Raindrop Removal from a Single Image Using Attentive
+         Convolutional Network" (arXiv 2009.01466; Neurocomputing 505, 2022)
+         -> Masaüstü/2009.01466v2.pdf
+VERİ   : https://github.com/Da-He/mist_raindrop_removal  (Google Drive: MistAndRaindrop_dataset.zip)
+LİSANS : Apache-2.0 (depo)
+İÇERİK : Cama buğu (sis) + su damlası. Dosya adı "XXX.Y-TYPE.png":
+         XXX = sahne no; "landscape" = temiz (GT), "spray" = bozuk görüntü.
+         Bir temiz görüntüye birden çok bozuk görüntü karşılık gelebilir.
+         train 1248 bozuk / 426 temiz, val 156 / 53, test 156 / 48. 640x480.

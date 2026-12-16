@@ -1,0 +1,149 @@
+"""
+Kir türü sınıflandırıcısı (makalelerde yok; projenin "resimde kir var mı, varsa ne?" adımı).
+Çok etiketli: [damla, bugu, cizik, leke]. Hepsi 0 ise temiz.
+Etiketler veri setlerinden gelir:
+  Qian rain -> damla          He spray/rain -> damla + bugu      Wang in -> cizik
+  SIDL water -> damla         SIDL scratch -> cizik               SIDL dust, finger -> leke
+  Tüm temiz eşler (Qian gt, He landscape, Wang ref, SIDL target, SIDL clean film) -> temiz
+SIDL "mixed" içeriği belirsiz olduğu için eğitimde kullanılmaz.
+Ağ: ImageNet ön-eğitimli ResNet-18, son katman 4 çıkış (sigmoid).
+"""
+from __future__ import annotations
+
+import random
+from collections import Counter
+
+import cv2
+import numpy as np
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+from torch.utils.data import DataLoader, Dataset, WeightedRandomSampler
+
+from . import ortak as O
+
+ETIKETLER = ["damla", "bugu", "cizik", "leke"]
+GIRDI = 224
+
+
+def ornekler(bolumler):
+    """bolumler: {'qian': 'train', 'he': 'train', 'wang': 'train', 'sidl': 'train'} -> [(yol, etiket, grup)]"""
+    out = []
+    def ekle(yol, et, grup):
+        out.append((yol, np.array(et, np.float32), grup))
+    if "qian" in bolumler:
+        for k, t in O.qian_ciftleri(bolumler["qian"]):
+            ekle(k, [1, 0, 0, 0], "qian_kirli"); ekle(t, [0, 0, 0, 0], "qian_temiz")
+    if "he" in bolumler:
+        temizler = set()
+        for k, t in O.he_ciftleri(bolumler["he"]):
+            ekle(k, [1, 1, 0, 0], "he_kirli"); temizler.add(t)
+        for t in sorted(temizler):
+            ekle(t, [0, 0, 0, 0], "he_temiz")
+    if "wang" in bolumler:
+        for k, t in O.wang_ciftleri(bolumler["wang"]):
+            ekle(k, [0, 0, 1, 0], "wang_kirli"); ekle(t, [0, 0, 0, 0], "wang_temiz")
+    if "sidl" in bolumler:
+        harita = {"water": [1, 0, 0, 0], "scratch": [0, 0, 1, 0], "dust": [0, 0, 0, 1],
+                  "finger": [0, 0, 0, 1], "clean": [0, 0, 0, 0]}
+        hedefler = set()
+        tr, ayrik = O.sidl_bolumleri(list(harita))
+        for k, t, tur, _ in (tr if bolumler["sidl"] == "egitim" else ayrik):
+            ekle(k, harita[tur], f"sidl_{tur}"); hedefler.add(t)
+        for t in sorted(hedefler):
+            ekle(t, [0, 0, 0, 0], "sidl_temiz")
+    return out
+
+
+def _hazirla(img, egitim):
+    h, w = img.shape[:2]
+    s = 256 / min(h, w)
+    img = cv2.resize(img, (max(GIRDI, round(w * s)), max(GIRDI, round(h * s))), interpolation=cv2.INTER_AREA)
+    h, w = img.shape[:2]
+    if egitim:
+        y, x = random.randint(0, h - GIRDI), random.randint(0, w - GIRDI)
+        img = img[y:y + GIRDI, x:x + GIRDI]
+        if random.random() < 0.5:
+            img = img[:, ::-1]
+    else:
+        y, x = (h - GIRDI) // 2, (w - GIRDI) // 2
+        img = img[y:y + GIRDI, x:x + GIRDI]
+    m = np.array([0.485, 0.456, 0.406], np.float32)
+    s_ = np.array([0.229, 0.224, 0.225], np.float32)
+    return O.tensor((img - m) / s_)
+
+
+class Veri(Dataset):
+    parca = 1
+
+    def __init__(self, liste, egitim=True):
+        self.l, self.egitim = liste, egitim
+
+    def __len__(self):
+        return len(self.l)
+
+    def __getitem__(self, i):
+        yol, et, _ = self.l[i]
+        return {"x": _hazirla(O.oku(yol, 768), self.egitim)[None], "y": torch.from_numpy(et)[None]}
+
+
+def ag():
+    from torchvision.models import resnet18, ResNet18_Weights
+    m = resnet18(weights=ResNet18_Weights.IMAGENET1K_V1)
+    m.fc = nn.Linear(m.fc.in_features, len(ETIKETLER))
+    return m
+
+
+def egit(sure=20, workers=4):
+    liste = ornekler({"qian": "train", "he": "train", "wang": "train", "sidl": "egitim"})
+    say = Counter(g for _, _, g in liste)
+    print("[siniflandirici] gruplar:", dict(say), flush=True)
+    agirlik = [1.0 / say[g] for _, _, g in liste]
+    veri = Veri(liste)
+    ornekleyici = WeightedRandomSampler(agirlik, num_samples=len(liste), replacement=True)
+
+    def adim(m, b):
+        return F.binary_cross_entropy_with_logits(m(b["x"]).float(), b["y"])
+
+    O.egit("siniflandirici", ag(), veri, adim, sure, 3e-4, 64, lr_min=1e-6, workers=workers,
+           ornekleyici=ornekleyici)
+    degerlendir()
+
+
+@torch.no_grad()
+def degerlendir():
+    from sklearn.metrics import roc_auc_score
+    m = yukle()
+    test = ornekler({"qian": "test_a", "he": "val", "wang": "test", "sidl": "ayrik"})
+    rng = random.Random(0)
+    gruplar = {}
+    for o in test:
+        gruplar.setdefault(o[2], []).append(o)
+    secim = [o for g in gruplar.values() for o in rng.sample(g, min(150, len(g)))]
+    P, Y = [], []
+    for yol, et, _ in secim:
+        P.append(tahmin(m, O.oku(yol, 768))); Y.append(et)
+    P, Y = np.array(P), np.array(Y)
+    sonuc = {e: round(float(roc_auc_score(Y[:, i], P[:, i])), 3) for i, e in enumerate(ETIKETLER)}
+    kirli_gercek, kirli_tahmin = Y.max(1) > 0, P.max(1) > 0.5
+    sonuc["temiz_kirli_dogruluk"] = round(float((kirli_gercek == kirli_tahmin).mean()), 3)
+    sonuc["n"] = len(secim)
+    O.rapor_yaz("siniflandirici_auc", sonuc)
+    print("[siniflandirici] değerlendirme (AUC):", sonuc, flush=True)
+
+
+def yukle():
+    return O.agirlik_yukle(ag(), "siniflandirici")
+
+
+@torch.no_grad()
+def tahmin(model, img):
+    """Birkaç kırpmanın ortalaması: merkez + 4 köşe bölgesi (büyük görüntüde yerel kirleri kaçırmamak için)."""
+    h, w = img.shape[:2]
+    parcalar = [img]
+    if min(h, w) > 400:
+        for y0, x0 in ((0, 0), (0, w // 2), (h // 2, 0), (h // 2, w // 2)):
+            parcalar.append(img[y0:y0 + h // 2, x0:x0 + w // 2])
+    x = torch.stack([_hazirla(p, False) for p in parcalar]).to(O.CIHAZ)
+    p = torch.sigmoid(model(x)).cpu().numpy()
+    return np.maximum(p[0], p[1:].mean(0)) if len(p) > 1 else p[0]

@@ -1,0 +1,9 @@
+MAKALE : Qian, Tan, Yang, Su, Liu - "Attentive Generative Adversarial Network for Raindrop Removal
+         from A Single Image" (CVPR 2018)
+         Bu veri setini kullanan / öneren makaleler (Masaüstü):
+           - jimaging-07-00052.pdf  (Hamzeh & Rawashdeh 2021, derleme)
+           - 2609.37870v1.pdf       (Hao et al., gerçek veri deneyleri)
+           - 2009.01466v2.pdf       (He et al., saf damla deneyleri)
+VERİ   : https://github.com/rui1996/DeRaindrop (Google Drive)
+İÇERİK : Cama su püskürtülmüş (data/*_rain) <-> temiz (gt/*_clean)
+         train 861, test_a 58, test_b 249 çift. 720x480.

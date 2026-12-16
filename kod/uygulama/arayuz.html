@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lens ve Cam Kiri Temizleme</title>
+<style>
+  :root{--bg:#f6f7f9;--kart:#fff;--yazi:#1d2330;--soluk:#667085;--cizgi:#e4e7ec;--vurgu:#2f6fed;--vurgu2:#e8f0fe;--iyi:#12805c;--uyari:#b54708}
+  *{box-sizing:border-box}
+  body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--yazi)}
+  header{padding:22px 28px 10px;max-width:1240px;margin:auto}
+  h1{font-size:22px;margin:0 0 4px} h2{font-size:17px;margin:0 0 12px} h3{font-size:15px;margin:0}
+  .alt{color:var(--soluk);font-size:13.5px}
+  main{max-width:1240px;margin:auto;padding:0 28px 60px}
+  .kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:12px;padding:18px;margin-top:16px}
+  .cipler{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+  .cip{font-size:12.5px;padding:3px 9px;border-radius:99px;border:1px solid var(--cizgi);background:#fff}
+  .cip.var{border-color:#b7e1cd;background:#ecfdf3;color:var(--iyi)} .cip.yok{color:var(--soluk)}
+  #birak{border:2px dashed #c3c9d4;border-radius:12px;padding:30px;text-align:center;cursor:pointer;background:#fbfcfd}
+  #birak.uzerinde{border-color:var(--vurgu);background:var(--vurgu2)}
+  #onizleme{max-height:220px;max-width:100%;border-radius:8px;margin-top:12px;display:none}
+  details{margin-top:12px} summary{cursor:pointer;color:var(--vurgu);font-size:14px}
+  .ayar{display:grid;grid-template-columns:200px 1fr;gap:8px 12px;margin-top:10px;align-items:center;font-size:14px}
+  input[type=text]{padding:6px 8px;border:1px solid var(--cizgi);border-radius:6px;font:inherit}
+  button{font:inherit;padding:9px 16px;border-radius:8px;border:1px solid var(--vurgu);background:var(--vurgu);color:#fff;cursor:pointer}
+  button.ikincil{background:#fff;color:var(--vurgu)} button:disabled{opacity:.5;cursor:wait}
+  .satir{display:flex;gap:10px;align-items:center;margin-top:14px;flex-wrap:wrap}
+  .cubuk{display:grid;grid-template-columns:190px 1fr 48px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+  .cubuk .iz{height:10px;background:#eef0f3;border-radius:99px;overflow:hidden}
+  .cubuk .dolu{height:100%;background:var(--vurgu);border-radius:99px}
+  .karar{font-weight:600;margin-bottom:8px}
+  .izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:16px;margin-top:16px}
+  .yontem{background:var(--kart);border:1px solid var(--cizgi);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+  .yontem.secili{outline:3px solid var(--vurgu)}
+  .yontem .ust{padding:14px 16px 8px}
+  .rozet{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:var(--vurgu2);color:var(--vurgu);margin-right:6px}
+  .rozet.oner{background:#ecfdf3;color:var(--iyi)}
+  .kars{position:relative;background:#111;user-select:none}
+  .kars img{display:block;width:100%}
+  .kars .sonra{position:absolute;inset:0}
+  .kars .cizgi{position:absolute;top:0;bottom:0;width:2px;background:#fff;box-shadow:0 0 4px #0008;pointer-events:none}
+  .kars .et{position:absolute;top:8px;font-size:12px;background:#000a;color:#fff;padding:2px 7px;border-radius:5px}
+  .kars input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+  .yontem .alt-bolum{padding:10px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .haritalar{display:flex;gap:8px} .haritalar figure{margin:0;font-size:12px;color:var(--soluk)} .haritalar img{height:70px;border-radius:5px;display:block}
+  .liste-dis{margin-top:16px} .dis{padding:10px 14px;border:1px solid var(--cizgi);border-radius:10px;background:#fff;margin-top:8px;font-size:14px}
+  .dis b{font-weight:600}
+  #final img{max-width:100%;border-radius:8px;margin-top:10px}
+  .hata{color:#b42318;font-weight:600}
+  .gizli{display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>Lens ve Cam Kiri Temizleme</h1>
+  <div class="alt">Resmi yükleyin: sistem kir türünü analiz eder, uygun yöntemleri seçer ve her birinin sonucunu yan yana gösterir. Beğendiğinizi seçip indirin.</div>
+  <div class="cipler" id="durum"></div>
+</header>
+<main>
+  <section class="kart">
+    <h2>1. Resim yükle</h2>
+    <div id="birak">Resmi buraya sürükleyin veya <u>tıklayıp seçin</u><div class="alt">JPG, PNG, WEBP. Uzun kenarı 1280 pikselden büyükse işlemden önce küçültülür.</div></div>
+    <input type="file" id="dosya" accept="image/*" class="gizli">
+    <img id="onizleme" alt="Yüklenen resim">
+    <details>
+      <summary>Gelişmiş: Gu 2009 için ek bilgiler (isteğe bağlı)</summary>
+      <div class="ayar">
+        <label for="ekler">Aynı sahnenin farklı diyaframlı çekimleri</label><input type="file" id="ekler" accept="image/*" multiple>
+        <label for="fnum">f-sayıları (yüklenen resim önce)</label><input type="text" id="fnum" placeholder="örn. 5.6 2.8">
+        <label for="yaricap">Engel bulanıklık yarıçapı (px)</label><input type="text" id="yaricap" placeholder="örn. 3   (5.1 için)">
+        <label for="profil">Kamera profili (.npz)</label><input type="file" id="profil" accept=".npz">
+      </div>
+      <div class="alt" style="margin-top:8px">Kamera profili <code>sec_ve_calistir.py --profil-kaydet</code> ile kalibrasyon desenlerinden (Bölüm 4.2) veya aynı kameranın çok sayıda karesinden (Bölüm 4.3) çıkarılır.</div>
+    </details>
+    <div class="satir"><button id="isle" disabled>Analiz et ve temizle</button><span id="bilgi" class="alt"></span></div>
+  </section>
+
+  <section class="kart gizli" id="analiz">
+    <h2>2. Analiz</h2>
+    <div class="karar" id="karar"></div>
+    <div id="cubuklar"></div>
+  </section>
+
+  <section class="gizli" id="sonuclar">
+    <div class="kart" style="margin-bottom:0"><h2 style="margin:0">3. Yöntemler: bir sonucu seçin</h2>
+      <div class="alt">Görüntünün üzerinde fareyi sağa sola kaydırarak önceki ve sonraki halini karşılaştırın.</div></div>
+    <div class="izgara" id="izgara"></div>
+    <div class="liste-dis" id="disarida"></div>
+  </section>
+
+  <section class="kart gizli" id="final">
+    <h2>4. Seçilen sonuç</h2>
+    <div id="final-ad" class="karar"></div>
+    <a id="indir" download="temizlenmis.png"><button>PNG olarak indir</button></a>
+    <img id="final-img" alt="Seçilen sonuç">
+  </section>
+</main>
+
+<script>
+const $ = s => document.querySelector(s);
+const ETIKET = {damla:"Yağmur / su damlası", bugu:"Buğu / sis", cizik:"Çizik / flare", leke:"Leke (toz, parmak izi)"};
+const MODEL_AD = {hao:"Hao 2019", he:"He 2022", nafnet:"SIDL / NAFNet", siniflandirici:"Kir sınıflandırıcısı"};
+let resimURL = null, sonVeri = null;
+
+const dosyaOku = f => new Promise((ok, hata) => { const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = hata; r.readAsDataURL(f); });
+
+async function durumYukle(){
+  try{
+    const d = await (await fetch("/api/durum")).json();
+    $("#durum").innerHTML = Object.entries(d.hazir).map(([k,v]) =>
+      `<span class="cip ${v?'var':'yok'}">${MODEL_AD[k]||k}: ${v?'hazır':'eğitilmedi'}</span>`).join("");
+  }catch(e){ $("#durum").innerHTML = '<span class="hata">Sunucuya ulaşılamadı.</span>'; }
+}
+
+function resimSec(f){
+  if(!f || !f.type.startsWith("image/")) return;
+  dosyaOku(f).then(u => { resimURL = u; $("#onizleme").src = u; $("#onizleme").style.display = "block"; $("#isle").disabled = false; $("#bilgi").textContent = f.name; });
+}
+const birak = $("#birak");
+birak.onclick = () => $("#dosya").click();
+$("#dosya").onchange = e => resimSec(e.target.files[0]);
+["dragenter","dragover"].forEach(t => birak.addEventListener(t, e => { e.preventDefault(); birak.classList.add("uzerinde"); }));
+["dragleave","drop"].forEach(t => birak.addEventListener(t, e => { e.preventDefault(); birak.classList.remove("uzerinde"); }));
+birak.addEventListener("drop", e => resimSec(e.dataTransfer.files[0]));
+
+const sayilar = s => s.trim() ? s.trim().split(/[\s,;]+/).map(Number).filter(x => !isNaN(x)) : [];
+
+async function gonder(hepsi=false){
+  if(!resimURL) return;
+  $("#isle").disabled = true; $("#bilgi").textContent = "İşleniyor… (ilk çalıştırmada modeller yüklenir, biraz sürebilir)";
+  const istek = {goruntu: resimURL, hepsi, fnum: sayilar($("#fnum").value), yaricap: sayilar($("#yaricap").value), ekler: []};
+  for(const f of $("#ekler").files) istek.ekler.push(await dosyaOku(f));
+  if($("#profil").files[0]) istek.profil = await dosyaOku($("#profil").files[0]);
+  try{
+    const r = await fetch("/api/isle", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(istek)});
+    const d = await r.json();
+    if(!r.ok) throw new Error(d.hata || r.statusText);
+    sonVeri = d; goster(d);
+    $("#bilgi").textContent = `Bitti (${d.toplam_sn} sn).`;
+  }catch(e){ $("#bilgi").innerHTML = `<span class="hata">Hata: ${e.message}</span>`; }
+  $("#isle").disabled = false;
+}
+$("#isle").onclick = () => gonder(false);
+
+function goster(d){
+  $("#analiz").classList.remove("gizli");
+  $("#karar").textContent = d.karar.metin;
+  $("#cubuklar").innerHTML = d.olasiliklar ? Object.entries(d.olasiliklar).map(([k,v]) =>
+    `<div class="cubuk"><span>${ETIKET[k]||k}</span><div class="iz"><div class="dolu" style="width:${(v*100).toFixed(0)}%"></div></div><span>%${(v*100).toFixed(0)}</span></div>`).join("") : "";
+  const hazir = d.yontemler.filter(y => y.durum === "hazir"), digerleri = d.yontemler.filter(y => y.durum !== "hazir");
+  $("#sonuclar").classList.remove("gizli");
+  $("#izgara").innerHTML = hazir.length ? "" : '<div class="kart">Bu resim için çalıştırılan yöntem yok. Aşağıdan yine de deneyebilirsiniz.</div>';
+  hazir.forEach((y,i) => $("#izgara").appendChild(kart(y, i===0, d.girdi)));
+  $("#disarida").innerHTML = digerleri.map(y =>
+    `<div class="dis"><b>${y.ad}</b> <span class="alt">· ${y.makale}</span><br>${y.durum==="model_yok"?"⏳ ":""}${y.gerekce}</div>`).join("")
+    + (digerleri.some(y => y.durum === "uygun_degil" && y.kod !== "gu") ? '<div class="satir"><button class="ikincil" id="hepsi">Yine de tüm hazır yöntemleri dene</button></div>' : "");
+  if($("#hepsi")) $("#hepsi").onclick = () => gonder(true);
+  $("#final").classList.add("gizli");
+}
+
+function kart(y, oner, girdi){
+  const el = document.createElement("div"); el.className = "yontem";
+  const har = Object.entries(y.haritalar||{}).map(([k,v]) => `<figure><img src="${v}" alt="${k}"><figcaption>${k}</figcaption></figure>`).join("");
+  el.innerHTML = `
+    <div class="ust">${oner?'<span class="rozet oner">Önerilen</span>':''}<span class="rozet">Uygunluk %${(y.uygunluk*100).toFixed(0)}</span>
+      <h3 style="margin-top:6px">${y.ad}</h3><div class="alt">${y.makale} · eğitim verisi: ${y.veri}</div></div>
+    <div class="kars"><img src="${girdi}" alt="Önce"><img class="sonra" src="${y.sonuc}" alt="Sonra">
+      <div class="cizgi"></div><span class="et" style="left:8px">Önce</span><span class="et" style="right:8px">Sonra</span>
+      <input type="range" min="0" max="100" value="50" aria-label="Karşılaştırma"></div>
+    <div class="alt-bolum"><div class="alt">${y.aciklama} ${y.gerekce||""} ${y.sure_sn!=null?`· ${y.sure_sn} sn`:""}</div>
+      ${har?`<div class="haritalar">${har}</div>`:""}
+      <div><button>Bunu seç</button></div></div>`;
+  const ayar = v => { el.querySelector(".sonra").style.clipPath = `inset(0 0 0 ${v}%)`; el.querySelector(".cizgi").style.left = v + "%"; };
+  const r = el.querySelector("input[type=range]"); r.oninput = () => ayar(r.value); ayar(50);
+  el.querySelector(".kars").addEventListener("mousemove", e => { const b = e.currentTarget.getBoundingClientRect(); r.value = ((e.clientX-b.left)/b.width*100).toFixed(0); ayar(r.value); });
+  el.querySelector("button").onclick = () => {
+    document.querySelectorAll(".yontem").forEach(k => k.classList.remove("secili")); el.classList.add("secili");
+    $("#final").classList.remove("gizli"); $("#final-ad").textContent = y.ad; $("#final-img").src = y.sonuc; $("#indir").href = y.sonuc;
+    $("#indir").download = `temizlenmis_${y.kod}.png`; $("#final").scrollIntoView({behavior:"smooth"});
+  };
+  return el;
+}
+durumYukle();
+</script>
+</body>
+</html>
