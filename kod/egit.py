@@ -5,6 +5,8 @@ aynı komutla kaldığı yerden devam eder; bitmiş modeller atlanır.
   python egit.py                    hepsi: hao, he, nafnet, siniflandirici
   python egit.py hao he             yalnızca seçilenler
   python egit.py nafnet_ince siniflandirici   (Wang yön düzeltmesinden sonra; siniflandirici.pt önce silinir)
+  python egit.py licao              Li ve Cao 2025 (yalnızca cam yansıması, TintedGlass-RDT), 90 dk
+  python egit.py lanet              Dong ve ark. 2021 LANet (cam yansıması; hazır ağırlıklardan ince ayar), 90 dk
   python egit.py --deneme           her model ~20 sn (agirliklar_deneme/ klasörüne, kod sınaması için)
 
 Varsayılan süreler (dakika): hao 25+35+15, he 120, nafnet 150, siniflandirici 20  (~6 saat)
@@ -59,6 +61,12 @@ def main():
         elif ad == "nafnet_ince":
             from derin import nafnet
             nafnet.ince_ayar(40 * k / (40 if a.deneme else 1), workers=a.workers)
+        elif ad == "licao":
+            from derin import licao
+            licao.egit(90 * k / (90 if a.deneme else 1), workers=a.workers)
+        elif ad == "lanet":
+            from derin import lanet
+            lanet.egit(90 * k / (90 if a.deneme else 1), workers=a.workers)
         elif ad == "siniflandirici":
             from derin import siniflandirici
             siniflandirici.egit(20 * k / (20 if a.deneme else 1), workers=a.workers)

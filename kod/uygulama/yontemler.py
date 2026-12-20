@@ -1,11 +1,13 @@
 """
 Yüklenen resmi analiz edip uygun yöntemleri seçen ve çalıştıran katman.
 
-Analiz : kir türü sınıflandırıcısı -> olasılıklar {damla, bugu, cizik, leke}
+Analiz : kir türü sınıflandırıcısı -> olasılıklar {damla, bugu, cizik, leke, yansima}
 Yöntemler ve uygunlukları:
   hao    Hao 2019 (damla tespit + onarım)              uygunluk = p(damla) · (1 − 0.3 p(buğu))   (buğu da varsa He daha iyi)
   he     He 2022 (buğu + damla, FFA + IPA)              uygunluk = max(p(buğu), 0.7 p(damla))
   nafnet Choi 2025 SIDL kıyaslaması, NAFNet (lens kiri)  uygunluk = max(p(leke), p(çizik), 0.6 p(damla))
+  lanet  Dong 2021 LANet (yalnızca cam yansıması)        uygunluk = p(yansıma)
+         (önceki Li ve Cao 2025 modeli tüm yansıma testlerinde LANet'in gerisinde kaldığı için çıkarıldı)
   gu     Gu 2009: yalnızca kamera profili veya farklı diyaframlı ek çekimler verilirse
 Uygunluğu eşiğin üstündeki her yöntemin demosu üretilir; kullanıcı aralarından seçer.
 """
@@ -28,7 +30,7 @@ ESIK_DEMO = 0.3         # bu uygunluğun üstündeki yöntemlerin demosu üretil
 MAX_KENAR = 1280        # işlemeden önce küçültme (6 GB GPU için)
 
 ETIKET_ADLARI = {"damla": "Yağmur / su damlası", "bugu": "Buğu / sis", "cizik": "Çizik / flare",
-                 "leke": "Leke (toz, parmak izi)"}
+                 "leke": "Leke (toz, parmak izi)", "yansima": "Cam yansıması"}
 
 YONTEMLER = [
     {"kod": "hao", "ad": "Hao 2019: Damla tespiti + onarım",
@@ -43,6 +45,12 @@ YONTEMLER = [
      "makale": "Choi ve ark. 2025 (12883-ChoiS.pdf)", "veri": "SIDL (parmak izi, toz, çizik, su) + Wang2023",
      "aciklama": "Kirli telefon lensi görüntüleriyle eğitilmiş genel onarım ağı.",
      "uygunluk": lambda p: max(p["leke"], p["cizik"], 0.6 * p["damla"])},
+    {"kod": "lanet", "ad": "Dong 2021 LANet: Cam yansıması kaldırma",
+     "makale": "Dong ve ark. 2021 (LANet, ICCV)",
+     "veri": "Berkeley + Nature + TintedGlass-RDT + OpenRR-5k gerçek çiftleri, Pascal VOC'tan sentetik yansımalar",
+     "aciklama": "Yalnızca camdaki yansımaları kaldırır; Laplace özelliklerinden çıkarılan yansıma güven haritası, "
+                 "3 adımlı tekrarlı ayrıştırmayı yönlendirir.",
+     "uygunluk": lambda p: p.get("yansima", 0.0)},
 ]
 
 _kilit = threading.Lock()
@@ -57,6 +65,8 @@ def _model(kod):
             from derin import he as m
         elif kod == "nafnet":
             from derin import nafnet as m
+        elif kod == "lanet":
+            from derin import lanet as m
         elif kod == "siniflandirici":
             from derin import siniflandirici as m
         else:
@@ -70,7 +80,7 @@ def durum():
     import json
     hazir = {}
     for kod, dosyalar in {"hao": ["hao_rdn", "hao_rrn", "hao_rfn"], "he": ["he"], "nafnet": ["nafnet"],
-                          "siniflandirici": ["siniflandirici"]}.items():
+                          "lanet": ["lanet"], "siniflandirici": ["siniflandirici"]}.items():
         hazir[kod] = all(os.path.exists(os.path.join(O.AGIRLIK, f + ".pt")) for f in dosyalar)
     rapor = json.load(open(O.RAPOR, encoding="utf-8")) if os.path.exists(O.RAPOR) else {}
     return {"hazir": hazir, "rapor": rapor}

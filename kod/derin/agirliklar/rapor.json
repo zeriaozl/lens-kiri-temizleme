@@ -54,11 +54,302 @@
     "iyilesen_oran": 0.63
   },
   "siniflandirici_auc": {
+    "damla": 0.936,
+    "bugu": 1.0,
+    "cizik": 0.893,
+    "leke": 0.952,
+    "yansima": 0.942,
+    "temiz_kirli_dogruluk": 0.775,
+    "n": 1864
+  },
+  "licao_v1_tumkirler_qian_test_a": {
+    "n": 58,
+    "psnr_girdi": 23.82,
+    "psnr_cikti": 28.12,
+    "iyilesen_oran": 0.97
+  },
+  "licao_v1_tumkirler_tta_qian_test_a": {
+    "n": 58,
+    "psnr_girdi": 23.82,
+    "psnr_cikti": 27.9,
+    "iyilesen_oran": 0.97
+  },
+  "licao_v1_tumkirler_he_test": {
+    "n": 60,
+    "psnr_girdi": 17.19,
+    "psnr_cikti": 21.37,
+    "iyilesen_oran": 0.98
+  },
+  "licao_v1_tumkirler_tta_he_test": {
+    "n": 60,
+    "psnr_girdi": 17.19,
+    "psnr_cikti": 21.08,
+    "iyilesen_oran": 1.0
+  },
+  "licao_v1_tumkirler_wang_test": {
+    "n": 60,
+    "psnr_girdi": 18.53,
+    "psnr_cikti": 19.33,
+    "iyilesen_oran": 0.78
+  },
+  "licao_v1_tumkirler_tta_wang_test": {
+    "n": 60,
+    "psnr_girdi": 18.53,
+    "psnr_cikti": 19.28,
+    "iyilesen_oran": 0.92
+  },
+  "licao_v1_tumkirler_sidl_val_clean": {
+    "n": 40,
+    "psnr_girdi": 29.24,
+    "psnr_cikti": 28.97,
+    "iyilesen_oran": 0.47
+  },
+  "licao_v1_tumkirler_tta_sidl_val_clean": {
+    "n": 40,
+    "psnr_girdi": 29.24,
+    "psnr_cikti": 29.35,
+    "iyilesen_oran": 0.57
+  },
+  "licao_v1_tumkirler_sidl_val_dust": {
+    "n": 40,
+    "psnr_girdi": 18.49,
+    "psnr_cikti": 20.58,
+    "iyilesen_oran": 0.75
+  },
+  "licao_v1_tumkirler_tta_sidl_val_dust": {
+    "n": 40,
+    "psnr_girdi": 18.49,
+    "psnr_cikti": 20.38,
+    "iyilesen_oran": 0.75
+  },
+  "licao_v1_tumkirler_sidl_val_finger": {
+    "n": 40,
+    "psnr_girdi": 20.15,
+    "psnr_cikti": 22.13,
+    "iyilesen_oran": 0.65
+  },
+  "licao_v1_tumkirler_tta_sidl_val_finger": {
+    "n": 40,
+    "psnr_girdi": 20.15,
+    "psnr_cikti": 21.97,
+    "iyilesen_oran": 0.62
+  },
+  "licao_v1_tumkirler_sidl_val_mixed": {
+    "n": 40,
+    "psnr_girdi": 16.49,
+    "psnr_cikti": 18.98,
+    "iyilesen_oran": 0.97
+  },
+  "licao_v1_tumkirler_tta_sidl_val_mixed": {
+    "n": 40,
+    "psnr_girdi": 16.49,
+    "psnr_cikti": 18.77,
+    "iyilesen_oran": 0.97
+  },
+  "licao_v1_tumkirler_sidl_val_scratch": {
+    "n": 40,
+    "psnr_girdi": 22.28,
+    "psnr_cikti": 24.49,
+    "iyilesen_oran": 0.78
+  },
+  "licao_v1_tumkirler_tta_sidl_val_scratch": {
+    "n": 40,
+    "psnr_girdi": 22.28,
+    "psnr_cikti": 24.5,
+    "iyilesen_oran": 0.8
+  },
+  "licao_v1_tumkirler_sidl_val_water": {
+    "n": 40,
+    "psnr_girdi": 21.77,
+    "psnr_cikti": 22.97,
+    "iyilesen_oran": 0.7
+  },
+  "licao_v1_tumkirler_tta_sidl_val_water": {
+    "n": 40,
+    "psnr_girdi": 21.77,
+    "psnr_cikti": 23.06,
+    "iyilesen_oran": 0.7
+  },
+  "siniflandirici_v2_4etiket_auc": {
     "damla": 0.924,
     "bugu": 1.0,
     "cizik": 0.899,
     "leke": 0.943,
     "temiz_kirli_dogruluk": 0.836,
     "n": 1518
+  },
+  "siniflandirici_v3_yapaysiz_auc": {
+    "damla": 0.922,
+    "bugu": 1.0,
+    "cizik": 0.837,
+    "leke": 0.95,
+    "yansima": 0.986,
+    "temiz_kirli_dogruluk": 0.777,
+    "n": 1564
+  },
+  "siniflandirici_v4_yapay_auc": {
+    "damla": 0.923,
+    "bugu": 1.0,
+    "cizik": 0.891,
+    "leke": 0.935,
+    "yansima": 0.993,
+    "temiz_kirli_dogruluk": 0.785,
+    "n": 1564
+  },
+  "licao_v2_tintedglass_yansima_1019": {
+    "n": 12,
+    "psnr_girdi": 18.47,
+    "psnr_cikti": 23.34,
+    "iyilesen_oran": 1.0
+  },
+  "licao_v2_tintedglass_tta_yansima_1019": {
+    "n": 12,
+    "psnr_girdi": 18.47,
+    "psnr_cikti": 23.09,
+    "iyilesen_oran": 1.0
+  },
+  "licao_v2_tintedglass_yansima_0917": {
+    "n": 11,
+    "psnr_girdi": 19.6,
+    "psnr_cikti": 20.16,
+    "iyilesen_oran": 1.0
+  },
+  "licao_v2_tintedglass_tta_yansima_0917": {
+    "n": 11,
+    "psnr_girdi": 19.6,
+    "psnr_cikti": 19.9,
+    "iyilesen_oran": 0.82
+  },
+  "licao_yansima_1019": {
+    "n": 12,
+    "psnr_girdi": 18.47,
+    "psnr_cikti": 22.13,
+    "iyilesen_oran": 1.0
+  },
+  "licao_tta_yansima_1019": {
+    "n": 12,
+    "psnr_girdi": 18.47,
+    "psnr_cikti": 20.73,
+    "iyilesen_oran": 1.0
+  },
+  "licao_yansima_0917": {
+    "n": 11,
+    "psnr_girdi": 19.6,
+    "psnr_cikti": 19.75,
+    "iyilesen_oran": 0.91
+  },
+  "licao_tta_yansima_0917": {
+    "n": 11,
+    "psnr_girdi": 19.6,
+    "psnr_cikti": 19.45,
+    "iyilesen_oran": 0.36
+  },
+  "licao_yansima_openrr": {
+    "n": 300,
+    "psnr_girdi": 29.26,
+    "psnr_cikti": 27.2,
+    "iyilesen_oran": 0.41
+  },
+  "licao_tta_yansima_openrr": {
+    "n": 300,
+    "psnr_girdi": 29.26,
+    "psnr_cikti": 27.8,
+    "iyilesen_oran": 0.48
+  },
+  "lanet_hazir_yansima_1019": {
+    "n": 12,
+    "psnr_girdi": 18.47,
+    "psnr_cikti": 19.36,
+    "iyilesen_oran": 0.5
+  },
+  "lanet_hazir_yansima_0917": {
+    "n": 11,
+    "psnr_girdi": 19.6,
+    "psnr_cikti": 18.36,
+    "iyilesen_oran": 0.0
+  },
+  "lanet_hazir_yansima_openrr": {
+    "n": 300,
+    "psnr_girdi": 29.26,
+    "psnr_cikti": 29.09,
+    "iyilesen_oran": 0.56
+  },
+  "lanet_hazir_berkeley_real20": {
+    "n": 20,
+    "psnr_girdi": 18.92,
+    "psnr_cikti": 23.08,
+    "iyilesen_oran": 0.9
+  },
+  "lanet_hazir_nature20": {
+    "n": 16,
+    "psnr_girdi": 21.43,
+    "psnr_cikti": 24.69,
+    "iyilesen_oran": 0.88
+  },
+  "lanet_hazir_sir2_postcard": {
+    "n": 199,
+    "psnr_girdi": 20.94,
+    "psnr_cikti": 24.07,
+    "iyilesen_oran": 0.98
+  },
+  "lanet_hazir_sir2_solidobject": {
+    "n": 200,
+    "psnr_girdi": 23.62,
+    "psnr_cikti": 23.99,
+    "iyilesen_oran": 0.57
+  },
+  "lanet_hazir_sir2_wild": {
+    "n": 101,
+    "psnr_girdi": 24.62,
+    "psnr_cikti": 24.12,
+    "iyilesen_oran": 0.34
+  },
+  "lanet_yansima_1019": {
+    "n": 12,
+    "psnr_girdi": 18.47,
+    "psnr_cikti": 23.79,
+    "iyilesen_oran": 1.0
+  },
+  "lanet_yansima_0917": {
+    "n": 11,
+    "psnr_girdi": 19.6,
+    "psnr_cikti": 21.0,
+    "iyilesen_oran": 1.0
+  },
+  "lanet_yansima_openrr": {
+    "n": 300,
+    "psnr_girdi": 29.26,
+    "psnr_cikti": 30.51,
+    "iyilesen_oran": 0.74
+  },
+  "lanet_berkeley_real20": {
+    "n": 20,
+    "psnr_girdi": 18.92,
+    "psnr_cikti": 22.96,
+    "iyilesen_oran": 0.85
+  },
+  "lanet_nature20": {
+    "n": 16,
+    "psnr_girdi": 21.43,
+    "psnr_cikti": 25.38,
+    "iyilesen_oran": 0.94
+  },
+  "lanet_sir2_postcard": {
+    "n": 199,
+    "psnr_girdi": 20.94,
+    "psnr_cikti": 24.01,
+    "iyilesen_oran": 0.98
+  },
+  "lanet_sir2_solidobject": {
+    "n": 200,
+    "psnr_girdi": 23.62,
+    "psnr_cikti": 24.36,
+    "iyilesen_oran": 0.78
+  },
+  "lanet_sir2_wild": {
+    "n": 101,
+    "psnr_girdi": 24.62,
+    "psnr_cikti": 25.34,
+    "iyilesen_oran": 0.79
   }
 }

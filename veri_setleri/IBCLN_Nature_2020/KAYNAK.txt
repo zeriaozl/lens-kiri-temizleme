@@ -1,0 +1,7 @@
+Kaynak: https://github.com/JHL-HUST/IBCLN (Google Drive: nature_dataset.zip)
+Makale: C. Li, Y. Yang, K. He, S. Lin, J. E. Hopcroft, "Single Image Reflection Removal through Cascaded
+        Refinement" (IBCLN), CVPR 2020.
+İçerik: "Nature" gerçek çiftleri. Eğitim: natural_I (yansımalı) / natural_T (temiz), 200 çift.
+        Test: testB (yansımalı) / testA1 (temiz), 20 çift.
+Lisans: araştırma amaçlı; yeniden dağıtılmaz, depoya eklenmez.
+İndirme tarihi: 18.12.2026

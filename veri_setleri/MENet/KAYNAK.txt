@@ -1,0 +1,15 @@
+Kaynak: https://github.com/knight936/MENet  ("Multi-scale spatial attention and network enhancement for single image reflection removal")
+MENet deposunda belirtilen eğitim verileri buraya indirildi:
+  menet_test/      : depodaki 5 gerçek test görüntüsü (test_images/real, temiz karşılığı yok).
+  berkeley/real/   : Zhang ve ark. 2018 "Single Image Reflection Separation with Perceptual Losses" (CVPR 2018)
+                     gerçek çiftleri (blended / transmission_layer), 109 çift. Yazarların test numaraları:
+                     3, 4, 9, 12, 15, 22, 23, 25, 29, 39, 46, 47, 58, 86, 87, 89, 93, 103, 107, 110.
+                     Kaynak: https://github.com/ceciliavision/perceptual-reflection-removal (Google Drive klasörü).
+  berkeley/synthetic/ : aynı klasördeki sentetik üretim için reflection_layer / transmission_layer arşivleri.
+  pascal_voc2012/  : PASCAL VOC 2012 trainval (MD5 6cd6e144f989b92b3379bac3b3de84fd), yalnızca JPEGImages
+                     (17125 görüntü) açıldı; sentetik yansımalı görüntü üretiminde kullanılır.
+                     Kaynak: http://host.robots.ox.ac.uk/pascal/VOC/ (yansı: pjreddie.com). Görüntüler Flickr
+                     kullanım koşullarına tabidir; yalnızca araştırma amaçlı kullanılır.
+İndirilmeyen: VGG-19 .mat dosyası ve TensorFlow hazır modeli (PyTorch eğitiminde gerekmiyor).
+Lisans: Berkeley ve VOC verileri yeniden dağıtılmaz; depoya eklenmez.
+İndirme tarihi: 18.12.2026

@@ -2226,3 +2226,1147 @@
 [siniflandirici] bitti: 7027 adım.
 [siniflandirici] değerlendirme (AUC): {'damla': 0.924, 'bugu': 1.0, 'cizik': 0.899, 'leke': 0.943, 'temiz_kirli_dogruluk': 0.836, 'n': 1518}
 ===== siniflandirici tamam (20.6 dk) =====
+
+##### eğitim başladı 2026-12-17 23:48 modeller: ['licao']
+
+===== licao =====
+[licao] eğitim başladı: 10926 çift, bütçe 90.0 dk, cihaz cuda
+[licao] adım     50 | kayıp 0.2209 | lr 1.00e-04 |   0.6/90.0 dk | 1.4 adım/sn
+[licao] adım    100 | kayıp 0.2074 | lr 1.00e-04 |   1.1/90.0 dk | 1.7 adım/sn
+[licao] adım    150 | kayıp 0.2011 | lr 9.99e-05 |   1.6/90.0 dk | 1.8 adım/sn
+[licao] adım    200 | kayıp 0.2143 | lr 9.99e-05 |   2.1/90.0 dk | 1.7 adım/sn
+[licao] adım    250 | kayıp 0.2026 | lr 9.98e-05 |   2.6/90.0 dk | 1.6 adım/sn
+[licao] adım    300 | kayıp 0.1949 | lr 9.97e-05 |   3.1/90.0 dk | 1.6 adım/sn
+[licao] adım    350 | kayıp 0.1964 | lr 9.96e-05 |   3.6/90.0 dk | 1.6 adım/sn
+[licao] adım    400 | kayıp 0.1971 | lr 9.95e-05 |   4.1/90.0 dk | 1.8 adım/sn
+[licao] adım    450 | kayıp 0.1936 | lr 9.94e-05 |   4.6/90.0 dk | 1.7 adım/sn
+[licao] adım    500 | kayıp 0.1839 | lr 9.92e-05 |   5.1/90.0 dk | 1.7 adım/sn
+[licao] adım    550 | kayıp 0.1932 | lr 9.91e-05 |   5.5/90.0 dk | 1.8 adım/sn
+[licao] adım    600 | kayıp 0.2091 | lr 9.89e-05 |   6.0/90.0 dk | 1.7 adım/sn
+[licao] adım    650 | kayıp 0.1891 | lr 9.87e-05 |   6.5/90.0 dk | 1.7 adım/sn
+[licao] adım    700 | kayıp 0.1883 | lr 9.85e-05 |   7.0/90.0 dk | 1.7 adım/sn
+[licao] adım    750 | kayıp 0.1792 | lr 9.83e-05 |   7.5/90.0 dk | 1.7 adım/sn
+[licao] adım    800 | kayıp 0.1731 | lr 9.81e-05 |   8.0/90.0 dk | 1.7 adım/sn
+[licao] adım    850 | kayıp 0.1778 | lr 9.79e-05 |   8.4/90.0 dk | 1.8 adım/sn
+[licao] adım    900 | kayıp 0.1766 | lr 9.76e-05 |   8.9/90.0 dk | 1.7 adım/sn
+[licao] adım    950 | kayıp 0.1703 | lr 9.73e-05 |   9.4/90.0 dk | 1.6 adım/sn
+[licao] adım   1000 | kayıp 0.1765 | lr 9.71e-05 |   9.9/90.0 dk | 1.7 adım/sn
+[licao] adım   1050 | kayıp 0.1598 | lr 9.68e-05 |  10.4/90.0 dk | 1.8 adım/sn
+[licao] adım   1100 | kayıp 0.1710 | lr 9.65e-05 |  10.9/90.0 dk | 1.7 adım/sn
+[licao] adım   1150 | kayıp 0.1621 | lr 9.61e-05 |  11.4/90.0 dk | 1.6 adım/sn
+[licao] adım   1200 | kayıp 0.1640 | lr 9.58e-05 |  11.9/90.0 dk | 1.5 adım/sn
+[licao] adım   1250 | kayıp 0.1646 | lr 9.54e-05 |  12.4/90.0 dk | 1.7 adım/sn
+[licao] adım   1300 | kayıp 0.1580 | lr 9.50e-05 |  12.9/90.0 dk | 1.7 adım/sn
+[licao] adım   1350 | kayıp 0.1674 | lr 9.47e-05 |  13.4/90.0 dk | 1.8 adım/sn
+[licao] adım   1400 | kayıp 0.1479 | lr 9.43e-05 |  13.9/90.0 dk | 1.7 adım/sn
+[licao] adım   1450 | kayıp 0.1664 | lr 9.39e-05 |  14.4/90.0 dk | 1.7 adım/sn
+[licao] adım   1500 | kayıp 0.1562 | lr 9.35e-05 |  14.9/90.0 dk | 1.7 adım/sn
+[licao] adım   1550 | kayıp 0.1648 | lr 9.31e-05 |  15.3/90.0 dk | 1.8 adım/sn
+[licao] adım   1600 | kayıp 0.1605 | lr 9.26e-05 |  15.8/90.0 dk | 1.7 adım/sn
+[licao] adım   1650 | kayıp 0.1581 | lr 9.22e-05 |  16.3/90.0 dk | 1.9 adım/sn
+[licao] adım   1700 | kayıp 0.1578 | lr 9.18e-05 |  16.7/90.0 dk | 1.9 adım/sn
+[licao] adım   1750 | kayıp 0.1470 | lr 9.14e-05 |  17.2/90.0 dk | 1.8 adım/sn
+[licao] adım   1800 | kayıp 0.1579 | lr 9.09e-05 |  17.6/90.0 dk | 1.8 adım/sn
+[licao] adım   1850 | kayıp 0.1612 | lr 9.04e-05 |  18.1/90.0 dk | 1.8 adım/sn
+[licao] adım   1900 | kayıp 0.1525 | lr 9.00e-05 |  18.6/90.0 dk | 1.9 adım/sn
+[licao] adım   1950 | kayıp 0.1576 | lr 8.95e-05 |  19.0/90.0 dk | 1.8 adım/sn
+[licao] adım   2000 | kayıp 0.1560 | lr 8.90e-05 |  19.5/90.0 dk | 1.9 adım/sn
+[licao] adım   2050 | kayıp 0.1548 | lr 8.85e-05 |  19.9/90.0 dk | 1.9 adım/sn
+[licao] adım   2100 | kayıp 0.1487 | lr 8.80e-05 |  20.4/90.0 dk | 1.9 adım/sn
+[licao] adım   2150 | kayıp 0.1507 | lr 8.75e-05 |  20.8/90.0 dk | 1.9 adım/sn
+[licao] adım   2200 | kayıp 0.1434 | lr 8.70e-05 |  21.3/90.0 dk | 1.9 adım/sn
+[licao] adım   2250 | kayıp 0.1498 | lr 8.65e-05 |  21.7/90.0 dk | 1.9 adım/sn
+[licao] adım   2300 | kayıp 0.1417 | lr 8.60e-05 |  22.1/90.0 dk | 1.9 adım/sn
+[licao] adım   2350 | kayıp 0.1460 | lr 8.54e-05 |  22.6/90.0 dk | 1.9 adım/sn
+[licao] adım   2400 | kayıp 0.1486 | lr 8.49e-05 |  23.0/90.0 dk | 1.9 adım/sn
+[licao] adım   2450 | kayıp 0.1372 | lr 8.43e-05 |  23.5/90.0 dk | 1.9 adım/sn
+[licao] adım   2500 | kayıp 0.1564 | lr 8.37e-05 |  23.9/90.0 dk | 1.9 adım/sn
+[licao] adım   2550 | kayıp 0.1493 | lr 8.32e-05 |  24.4/90.0 dk | 1.9 adım/sn
+[licao] adım   2600 | kayıp 0.1428 | lr 8.26e-05 |  24.8/90.0 dk | 1.9 adım/sn
+[licao] adım   2650 | kayıp 0.1345 | lr 8.20e-05 |  25.3/90.0 dk | 1.8 adım/sn
+[licao] adım   2700 | kayıp 0.1394 | lr 8.14e-05 |  25.7/90.0 dk | 1.9 adım/sn
+[licao] adım   2750 | kayıp 0.1512 | lr 8.07e-05 |  26.2/90.0 dk | 1.8 adım/sn
+[licao] adım   2800 | kayıp 0.1455 | lr 8.01e-05 |  26.6/90.0 dk | 1.9 adım/sn
+[licao] adım   2850 | kayıp 0.1414 | lr 7.95e-05 |  27.1/90.0 dk | 1.9 adım/sn
+[licao] adım   2900 | kayıp 0.1425 | lr 7.89e-05 |  27.5/90.0 dk | 1.9 adım/sn
+[licao] adım   2950 | kayıp 0.1423 | lr 7.82e-05 |  28.0/90.0 dk | 1.9 adım/sn
+[licao] adım   3000 | kayıp 0.1371 | lr 7.76e-05 |  28.4/90.0 dk | 1.9 adım/sn
+[licao] adım   3050 | kayıp 0.1375 | lr 7.69e-05 |  28.9/90.0 dk | 1.9 adım/sn
+[licao] adım   3100 | kayıp 0.1383 | lr 7.63e-05 |  29.3/90.0 dk | 1.9 adım/sn
+[licao] adım   3150 | kayıp 0.1400 | lr 7.56e-05 |  29.8/90.0 dk | 1.9 adım/sn
+[licao] adım   3200 | kayıp 0.1366 | lr 7.50e-05 |  30.2/90.0 dk | 1.9 adım/sn
+[licao] adım   3250 | kayıp 0.1392 | lr 7.43e-05 |  30.6/90.0 dk | 1.9 adım/sn
+[licao] adım   3300 | kayıp 0.1438 | lr 7.36e-05 |  31.1/90.0 dk | 1.9 adım/sn
+[licao] adım   3350 | kayıp 0.1387 | lr 7.29e-05 |  31.5/90.0 dk | 1.9 adım/sn
+[licao] adım   3400 | kayıp 0.1381 | lr 7.22e-05 |  32.0/90.0 dk | 1.9 adım/sn
+[licao] adım   3450 | kayıp 0.1389 | lr 7.15e-05 |  32.4/90.0 dk | 1.9 adım/sn
+[licao] adım   3500 | kayıp 0.1349 | lr 7.09e-05 |  32.9/90.0 dk | 1.9 adım/sn
+[licao] adım   3550 | kayıp 0.1304 | lr 7.01e-05 |  33.3/90.0 dk | 1.9 adım/sn
+[licao] adım   3600 | kayıp 0.1375 | lr 6.94e-05 |  33.8/90.0 dk | 1.9 adım/sn
+[licao] adım   3650 | kayıp 0.1380 | lr 6.87e-05 |  34.2/90.0 dk | 1.9 adım/sn
+[licao] adım   3700 | kayıp 0.1366 | lr 6.80e-05 |  34.6/90.0 dk | 1.9 adım/sn
+[licao] adım   3750 | kayıp 0.1307 | lr 6.73e-05 |  35.1/90.0 dk | 1.9 adım/sn
+[licao] adım   3800 | kayıp 0.1375 | lr 6.66e-05 |  35.5/90.0 dk | 1.9 adım/sn
+[licao] adım   3850 | kayıp 0.1339 | lr 6.58e-05 |  36.0/90.0 dk | 1.9 adım/sn
+[licao] adım   3900 | kayıp 0.1292 | lr 6.51e-05 |  36.4/90.0 dk | 1.9 adım/sn
+[licao] adım   3950 | kayıp 0.1366 | lr 6.44e-05 |  36.9/90.0 dk | 1.9 adım/sn
+[licao] adım   4000 | kayıp 0.1400 | lr 6.36e-05 |  37.3/90.0 dk | 1.9 adım/sn
+[licao] adım   4050 | kayıp 0.1290 | lr 6.29e-05 |  37.8/90.0 dk | 1.9 adım/sn
+[licao] adım   4100 | kayıp 0.1395 | lr 6.21e-05 |  38.2/90.0 dk | 1.8 adım/sn
+[licao] adım   4150 | kayıp 0.1337 | lr 6.13e-05 |  38.7/90.0 dk | 1.9 adım/sn
+[licao] adım   4200 | kayıp 0.1337 | lr 6.06e-05 |  39.1/90.0 dk | 1.9 adım/sn
+[licao] adım   4250 | kayıp 0.1320 | lr 5.98e-05 |  39.6/90.0 dk | 1.9 adım/sn
+[licao] adım   4300 | kayıp 0.1285 | lr 5.91e-05 |  40.0/90.0 dk | 1.9 adım/sn
+[licao] adım   4350 | kayıp 0.1337 | lr 5.83e-05 |  40.5/90.0 dk | 1.9 adım/sn
+[licao] adım   4400 | kayıp 0.1389 | lr 5.76e-05 |  40.9/90.0 dk | 1.9 adım/sn
+[licao] adım   4450 | kayıp 0.1245 | lr 5.68e-05 |  41.4/90.0 dk | 1.9 adım/sn
+[licao] adım   4500 | kayıp 0.1321 | lr 5.60e-05 |  41.8/90.0 dk | 1.9 adım/sn
+[licao] adım   4550 | kayıp 0.1276 | lr 5.53e-05 |  42.2/90.0 dk | 1.9 adım/sn
+[licao] adım   4600 | kayıp 0.1294 | lr 5.45e-05 |  42.7/90.0 dk | 1.9 adım/sn
+[licao] adım   4650 | kayıp 0.1288 | lr 5.37e-05 |  43.1/90.0 dk | 1.9 adım/sn
+[licao] adım   4700 | kayıp 0.1282 | lr 5.30e-05 |  43.6/90.0 dk | 1.9 adım/sn
+[licao] adım   4750 | kayıp 0.1352 | lr 5.22e-05 |  44.0/90.0 dk | 1.9 adım/sn
+[licao] adım   4800 | kayıp 0.1324 | lr 5.14e-05 |  44.5/90.0 dk | 1.9 adım/sn
+[licao] adım   4850 | kayıp 0.1333 | lr 5.07e-05 |  44.9/90.0 dk | 1.9 adım/sn
+[licao] adım   4900 | kayıp 0.1238 | lr 4.99e-05 |  45.4/90.0 dk | 1.9 adım/sn
+[licao] adım   4950 | kayıp 0.1270 | lr 4.91e-05 |  45.8/90.0 dk | 1.9 adım/sn
+[licao] adım   5000 | kayıp 0.1289 | lr 4.83e-05 |  46.3/90.0 dk | 1.9 adım/sn
+[licao] adım   5050 | kayıp 0.1236 | lr 4.76e-05 |  46.7/90.0 dk | 1.9 adım/sn
+[licao] adım   5100 | kayıp 0.1255 | lr 4.68e-05 |  47.1/90.0 dk | 1.9 adım/sn
+[licao] adım   5150 | kayıp 0.1327 | lr 4.60e-05 |  47.6/90.0 dk | 1.9 adım/sn
+[licao] adım   5200 | kayıp 0.1346 | lr 4.53e-05 |  48.0/90.0 dk | 1.9 adım/sn
+[licao] adım   5250 | kayıp 0.1303 | lr 4.45e-05 |  48.5/90.0 dk | 1.9 adım/sn
+[licao] adım   5300 | kayıp 0.1302 | lr 4.37e-05 |  48.9/90.0 dk | 1.9 adım/sn
+[licao] adım   5350 | kayıp 0.1224 | lr 4.30e-05 |  49.4/90.0 dk | 1.9 adım/sn
+[licao] adım   5400 | kayıp 0.1240 | lr 4.22e-05 |  49.8/90.0 dk | 1.9 adım/sn
+[licao] adım   5450 | kayıp 0.1277 | lr 4.15e-05 |  50.3/90.0 dk | 1.9 adım/sn
+[licao] adım   5500 | kayıp 0.1309 | lr 4.07e-05 |  50.7/90.0 dk | 1.8 adım/sn
+[licao] adım   5550 | kayıp 0.1274 | lr 3.99e-05 |  51.2/90.0 dk | 1.9 adım/sn
+[licao] adım   5600 | kayıp 0.1227 | lr 3.92e-05 |  51.6/90.0 dk | 1.9 adım/sn
+[licao] adım   5650 | kayıp 0.1298 | lr 3.84e-05 |  52.1/90.0 dk | 1.9 adım/sn
+[licao] adım   5700 | kayıp 0.1308 | lr 3.77e-05 |  52.5/90.0 dk | 1.9 adım/sn
+[licao] adım   5750 | kayıp 0.1298 | lr 3.69e-05 |  53.0/90.0 dk | 1.9 adım/sn
+[licao] adım   5800 | kayıp 0.1234 | lr 3.62e-05 |  53.4/90.0 dk | 1.9 adım/sn
+[licao] adım   5850 | kayıp 0.1205 | lr 3.55e-05 |  53.9/90.0 dk | 1.9 adım/sn
+[licao] adım   5900 | kayıp 0.1251 | lr 3.47e-05 |  54.3/90.0 dk | 1.9 adım/sn
+[licao] adım   5950 | kayıp 0.1166 | lr 3.40e-05 |  54.7/90.0 dk | 1.9 adım/sn
+[licao] adım   6000 | kayıp 0.1269 | lr 3.33e-05 |  55.2/90.0 dk | 1.9 adım/sn
+[licao] adım   6050 | kayıp 0.1226 | lr 3.25e-05 |  55.6/90.0 dk | 1.9 adım/sn
+[licao] adım   6100 | kayıp 0.1247 | lr 3.18e-05 |  56.1/90.0 dk | 1.9 adım/sn
+[licao] adım   6150 | kayıp 0.1313 | lr 3.11e-05 |  56.5/90.0 dk | 1.9 adım/sn
+[licao] adım   6200 | kayıp 0.1268 | lr 3.04e-05 |  57.0/90.0 dk | 1.9 adım/sn
+[licao] adım   6250 | kayıp 0.1186 | lr 2.97e-05 |  57.4/90.0 dk | 1.9 adım/sn
+[licao] adım   6300 | kayıp 0.1285 | lr 2.90e-05 |  57.9/90.0 dk | 1.9 adım/sn
+[licao] adım   6350 | kayıp 0.1205 | lr 2.83e-05 |  58.3/90.0 dk | 1.9 adım/sn
+[licao] adım   6400 | kayıp 0.1232 | lr 2.76e-05 |  58.8/90.0 dk | 1.7 adım/sn
+[licao] adım   6450 | kayıp 0.1223 | lr 2.69e-05 |  59.2/90.0 dk | 1.9 adım/sn
+[licao] adım   6500 | kayıp 0.1186 | lr 2.62e-05 |  59.7/90.0 dk | 1.9 adım/sn
+[licao] adım   6550 | kayıp 0.1179 | lr 2.56e-05 |  60.1/90.0 dk | 1.9 adım/sn
+[licao] adım   6600 | kayıp 0.1281 | lr 2.49e-05 |  60.6/90.0 dk | 1.9 adım/sn
+[licao] adım   6650 | kayıp 0.1217 | lr 2.43e-05 |  61.0/90.0 dk | 1.9 adım/sn
+[licao] adım   6700 | kayıp 0.1205 | lr 2.36e-05 |  61.5/90.0 dk | 1.9 adım/sn
+[licao] adım   6750 | kayıp 0.1266 | lr 2.30e-05 |  61.9/90.0 dk | 1.9 adım/sn
+[licao] adım   6800 | kayıp 0.1276 | lr 2.23e-05 |  62.4/90.0 dk | 1.9 adım/sn
+[licao] adım   6850 | kayıp 0.1158 | lr 2.17e-05 |  62.8/90.0 dk | 1.7 adım/sn
+[licao] adım   6900 | kayıp 0.1272 | lr 2.10e-05 |  63.3/90.0 dk | 1.9 adım/sn
+[licao] adım   6950 | kayıp 0.1222 | lr 2.04e-05 |  63.7/90.0 dk | 1.9 adım/sn
+[licao] adım   7000 | kayıp 0.1202 | lr 1.98e-05 |  64.2/90.0 dk | 1.9 adım/sn
+[licao] adım   7050 | kayıp 0.1182 | lr 1.92e-05 |  64.6/90.0 dk | 1.9 adım/sn
+[licao] adım   7100 | kayıp 0.1196 | lr 1.86e-05 |  65.1/90.0 dk | 1.9 adım/sn
+[licao] adım   7150 | kayıp 0.1273 | lr 1.80e-05 |  65.5/90.0 dk | 1.9 adım/sn
+[licao] adım   7200 | kayıp 0.1162 | lr 1.75e-05 |  65.9/90.0 dk | 1.9 adım/sn
+[licao] adım   7250 | kayıp 0.1162 | lr 1.69e-05 |  66.4/90.0 dk | 1.9 adım/sn
+[licao] adım   7300 | kayıp 0.1191 | lr 1.63e-05 |  66.8/90.0 dk | 1.9 adım/sn
+[licao] adım   7350 | kayıp 0.1189 | lr 1.58e-05 |  67.3/90.0 dk | 1.9 adım/sn
+[licao] adım   7400 | kayıp 0.1201 | lr 1.52e-05 |  67.7/90.0 dk | 1.9 adım/sn
+[licao] adım   7450 | kayıp 0.1242 | lr 1.47e-05 |  68.2/90.0 dk | 1.9 adım/sn
+[licao] adım   7500 | kayıp 0.1275 | lr 1.42e-05 |  68.6/90.0 dk | 1.9 adım/sn
+[licao] adım   7550 | kayıp 0.1192 | lr 1.36e-05 |  69.1/90.0 dk | 1.9 adım/sn
+[licao] adım   7600 | kayıp 0.1190 | lr 1.31e-05 |  69.5/90.0 dk | 1.9 adım/sn
+[licao] adım   7650 | kayıp 0.1243 | lr 1.26e-05 |  70.0/90.0 dk | 1.9 adım/sn
+[licao] adım   7700 | kayıp 0.1212 | lr 1.21e-05 |  70.4/90.0 dk | 1.9 adım/sn
+[licao] adım   7750 | kayıp 0.1222 | lr 1.17e-05 |  70.9/90.0 dk | 1.9 adım/sn
+[licao] adım   7800 | kayıp 0.1267 | lr 1.12e-05 |  71.3/90.0 dk | 1.9 adım/sn
+[licao] adım   7850 | kayıp 0.1203 | lr 1.07e-05 |  71.7/90.0 dk | 1.9 adım/sn
+[licao] adım   7900 | kayıp 0.1228 | lr 1.03e-05 |  72.2/90.0 dk | 1.9 adım/sn
+[licao] adım   7950 | kayıp 0.1152 | lr 9.83e-06 |  72.6/90.0 dk | 1.9 adım/sn
+[licao] adım   8000 | kayıp 0.1151 | lr 9.40e-06 |  73.1/90.0 dk | 1.9 adım/sn
+[licao] adım   8050 | kayıp 0.1258 | lr 8.97e-06 |  73.5/90.0 dk | 1.9 adım/sn
+[licao] adım   8100 | kayıp 0.1200 | lr 8.56e-06 |  74.0/90.0 dk | 1.9 adım/sn
+[licao] adım   8150 | kayıp 0.1191 | lr 8.16e-06 |  74.4/90.0 dk | 1.9 adım/sn
+[licao] adım   8200 | kayıp 0.1235 | lr 7.75e-06 |  74.9/90.0 dk | 1.8 adım/sn
+[licao] adım   8250 | kayıp 0.1201 | lr 7.37e-06 |  75.3/90.0 dk | 1.9 adım/sn
+[licao] adım   8300 | kayıp 0.1168 | lr 6.99e-06 |  75.8/90.0 dk | 1.9 adım/sn
+[licao] adım   8350 | kayıp 0.1213 | lr 6.63e-06 |  76.2/90.0 dk | 1.9 adım/sn
+[licao] adım   8400 | kayıp 0.1163 | lr 6.28e-06 |  76.7/90.0 dk | 1.9 adım/sn
+[licao] adım   8450 | kayıp 0.1252 | lr 5.94e-06 |  77.1/90.0 dk | 1.9 adım/sn
+[licao] adım   8500 | kayıp 0.1159 | lr 5.61e-06 |  77.5/90.0 dk | 1.9 adım/sn
+[licao] adım   8550 | kayıp 0.1174 | lr 5.29e-06 |  78.0/90.0 dk | 1.9 adım/sn
+[licao] adım   8600 | kayıp 0.1227 | lr 4.99e-06 |  78.4/90.0 dk | 1.9 adım/sn
+[licao] adım   8650 | kayıp 0.1226 | lr 4.69e-06 |  78.9/90.0 dk | 1.9 adım/sn
+[licao] adım   8700 | kayıp 0.1205 | lr 4.40e-06 |  79.3/90.0 dk | 1.9 adım/sn
+[licao] adım   8750 | kayıp 0.1223 | lr 4.13e-06 |  79.8/90.0 dk | 1.9 adım/sn
+[licao] adım   8800 | kayıp 0.1202 | lr 3.87e-06 |  80.2/90.0 dk | 1.9 adım/sn
+[licao] adım   8850 | kayıp 0.1194 | lr 3.61e-06 |  80.7/90.0 dk | 1.9 adım/sn
+[licao] adım   8900 | kayıp 0.1229 | lr 3.37e-06 |  81.1/90.0 dk | 1.9 adım/sn
+[licao] adım   8950 | kayıp 0.1161 | lr 3.14e-06 |  81.6/90.0 dk | 1.9 adım/sn
+[licao] adım   9000 | kayıp 0.1229 | lr 2.92e-06 |  82.0/90.0 dk | 1.9 adım/sn
+[licao] adım   9050 | kayıp 0.1246 | lr 2.72e-06 |  82.4/90.0 dk | 1.9 adım/sn
+[licao] adım   9100 | kayıp 0.1200 | lr 2.52e-06 |  82.9/90.0 dk | 1.9 adım/sn
+[licao] adım   9150 | kayıp 0.1242 | lr 2.34e-06 |  83.3/90.0 dk | 1.9 adım/sn
+[licao] adım   9200 | kayıp 0.1207 | lr 2.17e-06 |  83.8/90.0 dk | 1.9 adım/sn
+[licao] adım   9250 | kayıp 0.1197 | lr 2.01e-06 |  84.2/90.0 dk | 1.9 adım/sn
+[licao] adım   9300 | kayıp 0.1213 | lr 1.86e-06 |  84.7/90.0 dk | 1.9 adım/sn
+[licao] adım   9350 | kayıp 0.1203 | lr 1.72e-06 |  85.1/90.0 dk | 1.9 adım/sn
+[licao] adım   9400 | kayıp 0.1180 | lr 1.60e-06 |  85.6/90.0 dk | 1.9 adım/sn
+[licao] adım   9450 | kayıp 0.1194 | lr 1.48e-06 |  86.0/90.0 dk | 1.9 adım/sn
+[licao] adım   9500 | kayıp 0.1133 | lr 1.38e-06 |  86.4/90.0 dk | 1.9 adım/sn
+[licao] adım   9550 | kayıp 0.1152 | lr 1.29e-06 |  86.9/90.0 dk | 1.9 adım/sn
+[licao] adım   9600 | kayıp 0.1218 | lr 1.21e-06 |  87.4/90.0 dk | 1.7 adım/sn
+[licao] adım   9650 | kayıp 0.1205 | lr 1.14e-06 |  87.8/90.0 dk | 1.9 adım/sn
+[licao] adım   9700 | kayıp 0.1137 | lr 1.09e-06 |  88.3/90.0 dk | 1.9 adım/sn
+[licao] adım   9750 | kayıp 0.1137 | lr 1.05e-06 |  88.7/90.0 dk | 1.9 adım/sn
+[licao] adım   9800 | kayıp 0.1187 | lr 1.02e-06 |  89.2/90.0 dk | 1.9 adım/sn
+[licao] adım   9850 | kayıp 0.1128 | lr 1.01e-06 |  89.6/90.0 dk | 1.9 adım/sn
+[licao] bitti: 9896 adım.
+[licao_qian_test_a] değerlendirme: {'n': 58, 'psnr_girdi': 23.82, 'psnr_cikti': 28.12, 'iyilesen_oran': 0.97}
+[licao_tta_qian_test_a] değerlendirme: {'n': 58, 'psnr_girdi': 23.82, 'psnr_cikti': 27.9, 'iyilesen_oran': 0.97}
+[licao_he_test] değerlendirme: {'n': 60, 'psnr_girdi': 17.19, 'psnr_cikti': 21.37, 'iyilesen_oran': 0.98}
+[licao_tta_he_test] değerlendirme: {'n': 60, 'psnr_girdi': 17.19, 'psnr_cikti': 21.08, 'iyilesen_oran': 1.0}
+[licao_wang_test] değerlendirme: {'n': 60, 'psnr_girdi': 18.53, 'psnr_cikti': 19.33, 'iyilesen_oran': 0.78}
+[licao_tta_wang_test] değerlendirme: {'n': 60, 'psnr_girdi': 18.53, 'psnr_cikti': 19.28, 'iyilesen_oran': 0.92}
+[licao_sidl_val_clean] değerlendirme: {'n': 40, 'psnr_girdi': 29.24, 'psnr_cikti': 28.97, 'iyilesen_oran': 0.47}
+[licao_tta_sidl_val_clean] değerlendirme: {'n': 40, 'psnr_girdi': 29.24, 'psnr_cikti': 29.35, 'iyilesen_oran': 0.57}
+[licao_sidl_val_dust] değerlendirme: {'n': 40, 'psnr_girdi': 18.49, 'psnr_cikti': 20.58, 'iyilesen_oran': 0.75}
+[licao_tta_sidl_val_dust] değerlendirme: {'n': 40, 'psnr_girdi': 18.49, 'psnr_cikti': 20.38, 'iyilesen_oran': 0.75}
+[licao_sidl_val_finger] değerlendirme: {'n': 40, 'psnr_girdi': 20.15, 'psnr_cikti': 22.13, 'iyilesen_oran': 0.65}
+[licao_tta_sidl_val_finger] değerlendirme: {'n': 40, 'psnr_girdi': 20.15, 'psnr_cikti': 21.97, 'iyilesen_oran': 0.62}
+[licao_sidl_val_mixed] değerlendirme: {'n': 40, 'psnr_girdi': 16.49, 'psnr_cikti': 18.98, 'iyilesen_oran': 0.97}
+[licao_tta_sidl_val_mixed] değerlendirme: {'n': 40, 'psnr_girdi': 16.49, 'psnr_cikti': 18.77, 'iyilesen_oran': 0.97}
+[licao_sidl_val_scratch] değerlendirme: {'n': 40, 'psnr_girdi': 22.28, 'psnr_cikti': 24.49, 'iyilesen_oran': 0.78}
+[licao_tta_sidl_val_scratch] değerlendirme: {'n': 40, 'psnr_girdi': 22.28, 'psnr_cikti': 24.5, 'iyilesen_oran': 0.8}
+[licao_sidl_val_water] değerlendirme: {'n': 40, 'psnr_girdi': 21.77, 'psnr_cikti': 22.97, 'iyilesen_oran': 0.7}
+[licao_tta_sidl_val_water] değerlendirme: {'n': 40, 'psnr_girdi': 21.77, 'psnr_cikti': 23.06, 'iyilesen_oran': 0.7}
+===== licao tamam (99.3 dk) =====
+
+##### eğitim başladı 2026-12-18 08:09 modeller: ['licao']
+
+===== licao =====
+[licao] eğitim başladı: 13339 çift, bütçe 90.0 dk, cihaz cuda
+[licao] adım     50 | kayıp 0.2428 | lr 1.00e-04 |   0.6/90.0 dk | 1.4 adım/sn
+[licao] adım    100 | kayıp 0.2248 | lr 1.00e-04 |   1.1/90.0 dk | 1.8 adım/sn
+[licao] adım    150 | kayıp 0.2191 | lr 9.99e-05 |   1.5/90.0 dk | 1.9 adım/sn
+[licao] adım    200 | kayıp 0.2196 | lr 9.99e-05 |   2.0/90.0 dk | 1.9 adım/sn
+[licao] adım    250 | kayıp 0.2207 | lr 9.98e-05 |   2.4/90.0 dk | 1.9 adım/sn
+[licao] adım    300 | kayıp 0.2204 | lr 9.98e-05 |   2.8/90.0 dk | 1.9 adım/sn
+[licao] adım    350 | kayıp 0.2324 | lr 9.97e-05 |   3.3/90.0 dk | 1.9 adım/sn
+[licao] adım    400 | kayıp 0.2240 | lr 9.96e-05 |   3.7/90.0 dk | 1.9 adım/sn
+[licao] adım    450 | kayıp 0.2102 | lr 9.95e-05 |   4.2/90.0 dk | 1.9 adım/sn
+[licao] adım    500 | kayıp 0.2121 | lr 9.94e-05 |   4.6/90.0 dk | 1.9 adım/sn
+[licao] adım    550 | kayıp 0.2172 | lr 9.92e-05 |   5.1/90.0 dk | 1.9 adım/sn
+[licao] adım    600 | kayıp 0.2114 | lr 9.91e-05 |   5.5/90.0 dk | 1.9 adım/sn
+[licao] adım    650 | kayıp 0.2168 | lr 9.89e-05 |   6.0/90.0 dk | 1.9 adım/sn
+[licao] adım    700 | kayıp 0.2131 | lr 9.88e-05 |   6.4/90.0 dk | 1.9 adım/sn
+[licao] adım    750 | kayıp 0.2124 | lr 9.86e-05 |   6.8/90.0 dk | 1.9 adım/sn
+[licao] adım    800 | kayıp 0.2154 | lr 9.84e-05 |   7.3/90.0 dk | 1.9 adım/sn
+[licao] adım    850 | kayıp 0.2190 | lr 9.82e-05 |   7.7/90.0 dk | 1.9 adım/sn
+[licao] adım    900 | kayıp 0.2118 | lr 9.80e-05 |   8.2/90.0 dk | 1.9 adım/sn
+[licao] adım    950 | kayıp 0.2119 | lr 9.78e-05 |   8.6/90.0 dk | 1.9 adım/sn
+[licao] adım   1000 | kayıp 0.2094 | lr 9.75e-05 |   9.1/90.0 dk | 1.9 adım/sn
+[licao] adım   1050 | kayıp 0.2096 | lr 9.73e-05 |   9.5/90.0 dk | 1.9 adım/sn
+[licao] adım   1100 | kayıp 0.2057 | lr 9.70e-05 |  10.0/90.0 dk | 1.9 adım/sn
+[licao] adım   1150 | kayıp 0.2036 | lr 9.68e-05 |  10.4/90.0 dk | 1.9 adım/sn
+[licao] adım   1200 | kayıp 0.2020 | lr 9.65e-05 |  10.8/90.0 dk | 1.9 adım/sn
+[licao] adım   1250 | kayıp 0.1985 | lr 9.62e-05 |  11.3/90.0 dk | 1.9 adım/sn
+[licao] adım   1300 | kayıp 0.2092 | lr 9.59e-05 |  11.7/90.0 dk | 1.9 adım/sn
+[licao] adım   1350 | kayıp 0.2137 | lr 9.56e-05 |  12.2/90.0 dk | 1.9 adım/sn
+[licao] adım   1400 | kayıp 0.2062 | lr 9.53e-05 |  12.6/90.0 dk | 1.9 adım/sn
+[licao] adım   1450 | kayıp 0.2140 | lr 9.50e-05 |  13.1/90.0 dk | 1.9 adım/sn
+[licao] adım   1500 | kayıp 0.2003 | lr 9.46e-05 |  13.5/90.0 dk | 1.9 adım/sn
+[licao] adım   1550 | kayıp 0.2010 | lr 9.43e-05 |  14.0/90.0 dk | 1.9 adım/sn
+[licao] adım   1600 | kayıp 0.1961 | lr 9.39e-05 |  14.4/90.0 dk | 1.9 adım/sn
+[licao] adım   1650 | kayıp 0.2008 | lr 9.35e-05 |  14.8/90.0 dk | 1.9 adım/sn
+[licao] adım   1700 | kayıp 0.1965 | lr 9.31e-05 |  15.3/90.0 dk | 1.9 adım/sn
+[licao] adım   1750 | kayıp 0.1888 | lr 9.27e-05 |  15.7/90.0 dk | 1.9 adım/sn
+[licao] adım   1800 | kayıp 0.1951 | lr 9.23e-05 |  16.2/90.0 dk | 1.9 adım/sn
+[licao] adım   1850 | kayıp 0.1864 | lr 9.19e-05 |  16.6/90.0 dk | 1.9 adım/sn
+[licao] adım   1900 | kayıp 0.1832 | lr 9.15e-05 |  17.1/90.0 dk | 1.9 adım/sn
+[licao] adım   1950 | kayıp 0.1857 | lr 9.10e-05 |  17.5/90.0 dk | 1.9 adım/sn
+[licao] adım   2000 | kayıp 0.1745 | lr 9.06e-05 |  18.0/90.0 dk | 1.9 adım/sn
+[licao] adım   2050 | kayıp 0.1826 | lr 9.01e-05 |  18.4/90.0 dk | 1.9 adım/sn
+[licao] adım   2100 | kayıp 0.1864 | lr 8.97e-05 |  18.8/90.0 dk | 1.9 adım/sn
+[licao] adım   2150 | kayıp 0.1816 | lr 8.92e-05 |  19.3/90.0 dk | 1.9 adım/sn
+[licao] adım   2200 | kayıp 0.1804 | lr 8.87e-05 |  19.7/90.0 dk | 1.9 adım/sn
+[licao] adım   2250 | kayıp 0.1784 | lr 8.82e-05 |  20.2/90.0 dk | 1.9 adım/sn
+[licao] adım   2300 | kayıp 0.1756 | lr 8.77e-05 |  20.6/90.0 dk | 1.9 adım/sn
+[licao] adım   2350 | kayıp 0.1839 | lr 8.72e-05 |  21.1/90.0 dk | 1.9 adım/sn
+[licao] adım   2400 | kayıp 0.1683 | lr 8.67e-05 |  21.5/90.0 dk | 1.9 adım/sn
+[licao] adım   2450 | kayıp 0.1762 | lr 8.62e-05 |  22.0/90.0 dk | 1.9 adım/sn
+[licao] adım   2500 | kayıp 0.1819 | lr 8.56e-05 |  22.4/90.0 dk | 1.9 adım/sn
+[licao] adım   2550 | kayıp 0.1708 | lr 8.51e-05 |  22.8/90.0 dk | 1.9 adım/sn
+[licao] adım   2600 | kayıp 0.1731 | lr 8.45e-05 |  23.3/90.0 dk | 1.9 adım/sn
+[licao] adım   2650 | kayıp 0.1684 | lr 8.40e-05 |  23.7/90.0 dk | 1.9 adım/sn
+[licao] adım   2700 | kayıp 0.1754 | lr 8.34e-05 |  24.2/90.0 dk | 1.9 adım/sn
+[licao] adım   2750 | kayıp 0.1771 | lr 8.28e-05 |  24.6/90.0 dk | 1.9 adım/sn
+[licao] adım   2800 | kayıp 0.1671 | lr 8.22e-05 |  25.1/90.0 dk | 1.9 adım/sn
+[licao] adım   2850 | kayıp 0.1734 | lr 8.17e-05 |  25.5/90.0 dk | 1.9 adım/sn
+[licao] adım   2900 | kayıp 0.1693 | lr 8.11e-05 |  26.0/90.0 dk | 1.9 adım/sn
+[licao] adım   2950 | kayıp 0.1711 | lr 8.04e-05 |  26.4/90.0 dk | 1.9 adım/sn
+[licao] adım   3000 | kayıp 0.1770 | lr 7.98e-05 |  26.8/90.0 dk | 1.9 adım/sn
+[licao] adım   3050 | kayıp 0.1657 | lr 7.92e-05 |  27.3/90.0 dk | 1.9 adım/sn
+[licao] adım   3100 | kayıp 0.1717 | lr 7.86e-05 |  27.7/90.0 dk | 1.9 adım/sn
+[licao] adım   3150 | kayıp 0.1691 | lr 7.79e-05 |  28.2/90.0 dk | 1.9 adım/sn
+[licao] adım   3200 | kayıp 0.1683 | lr 7.73e-05 |  28.6/90.0 dk | 1.9 adım/sn
+[licao] adım   3250 | kayıp 0.1621 | lr 7.67e-05 |  29.1/90.0 dk | 1.9 adım/sn
+[licao] adım   3300 | kayıp 0.1590 | lr 7.60e-05 |  29.5/90.0 dk | 1.9 adım/sn
+[licao] adım   3350 | kayıp 0.1650 | lr 7.53e-05 |  30.0/90.0 dk | 1.9 adım/sn
+[licao] adım   3400 | kayıp 0.1663 | lr 7.47e-05 |  30.4/90.0 dk | 1.9 adım/sn
+[licao] adım   3450 | kayıp 0.1647 | lr 7.40e-05 |  30.8/90.0 dk | 1.9 adım/sn
+[licao] adım   3500 | kayıp 0.1649 | lr 7.33e-05 |  31.3/90.0 dk | 1.9 adım/sn
+[licao] adım   3550 | kayıp 0.1699 | lr 7.26e-05 |  31.7/90.0 dk | 1.9 adım/sn
+[licao] adım   3600 | kayıp 0.1589 | lr 7.19e-05 |  32.2/90.0 dk | 1.9 adım/sn
+[licao] adım   3650 | kayıp 0.1705 | lr 7.12e-05 |  32.6/90.0 dk | 1.9 adım/sn
+[licao] adım   3700 | kayıp 0.1602 | lr 7.06e-05 |  33.1/90.0 dk | 1.9 adım/sn
+[licao] adım   3750 | kayıp 0.1606 | lr 6.98e-05 |  33.5/90.0 dk | 1.9 adım/sn
+[licao] adım   3800 | kayıp 0.1594 | lr 6.91e-05 |  34.0/90.0 dk | 1.9 adım/sn
+[licao] adım   3850 | kayıp 0.1528 | lr 6.84e-05 |  34.4/90.0 dk | 1.9 adım/sn
+[licao] adım   3900 | kayıp 0.1586 | lr 6.77e-05 |  34.8/90.0 dk | 1.9 adım/sn
+[licao] adım   3950 | kayıp 0.1611 | lr 6.70e-05 |  35.3/90.0 dk | 1.9 adım/sn
+[licao] adım   4000 | kayıp 0.1552 | lr 6.63e-05 |  35.7/90.0 dk | 1.9 adım/sn
+[licao] adım   4050 | kayıp 0.1534 | lr 6.55e-05 |  36.2/90.0 dk | 1.9 adım/sn
+[licao] adım   4100 | kayıp 0.1557 | lr 6.48e-05 |  36.6/90.0 dk | 1.9 adım/sn
+[licao] adım   4150 | kayıp 0.1490 | lr 6.41e-05 |  37.1/90.0 dk | 1.9 adım/sn
+[licao] adım   4200 | kayıp 0.1556 | lr 6.33e-05 |  37.5/90.0 dk | 1.9 adım/sn
+[licao] adım   4250 | kayıp 0.1455 | lr 6.26e-05 |  37.9/90.0 dk | 1.9 adım/sn
+[licao] adım   4300 | kayıp 0.1553 | lr 6.18e-05 |  38.4/90.0 dk | 1.8 adım/sn
+[licao] adım   4350 | kayıp 0.1476 | lr 6.11e-05 |  38.8/90.0 dk | 1.9 adım/sn
+[licao] adım   4400 | kayıp 0.1568 | lr 6.03e-05 |  39.3/90.0 dk | 1.9 adım/sn
+[licao] adım   4450 | kayıp 0.1482 | lr 5.96e-05 |  39.7/90.0 dk | 1.9 adım/sn
+[licao] adım   4500 | kayıp 0.1532 | lr 5.88e-05 |  40.2/90.0 dk | 1.9 adım/sn
+[licao] adım   4550 | kayıp 0.1484 | lr 5.80e-05 |  40.6/90.0 dk | 1.9 adım/sn
+[licao] adım   4600 | kayıp 0.1534 | lr 5.73e-05 |  41.1/90.0 dk | 1.9 adım/sn
+[licao] adım   4650 | kayıp 0.1464 | lr 5.65e-05 |  41.5/90.0 dk | 1.9 adım/sn
+[licao] adım   4700 | kayıp 0.1517 | lr 5.58e-05 |  42.0/90.0 dk | 1.9 adım/sn
+[licao] adım   4750 | kayıp 0.1465 | lr 5.50e-05 |  42.4/90.0 dk | 1.9 adım/sn
+[licao] adım   4800 | kayıp 0.1506 | lr 5.42e-05 |  42.8/90.0 dk | 1.9 adım/sn
+[licao] adım   4850 | kayıp 0.1521 | lr 5.35e-05 |  43.3/90.0 dk | 1.9 adım/sn
+[licao] adım   4900 | kayıp 0.1449 | lr 5.27e-05 |  43.7/90.0 dk | 1.9 adım/sn
+[licao] adım   4950 | kayıp 0.1524 | lr 5.19e-05 |  44.2/90.0 dk | 1.9 adım/sn
+[licao] adım   5000 | kayıp 0.1347 | lr 5.12e-05 |  44.6/90.0 dk | 1.9 adım/sn
+[licao] adım   5050 | kayıp 0.1437 | lr 5.04e-05 |  45.1/90.0 dk | 1.9 adım/sn
+[licao] adım   5100 | kayıp 0.1517 | lr 4.96e-05 |  45.5/90.0 dk | 1.9 adım/sn
+[licao] adım   5150 | kayıp 0.1491 | lr 4.89e-05 |  46.0/90.0 dk | 1.9 adım/sn
+[licao] adım   5200 | kayıp 0.1497 | lr 4.81e-05 |  46.4/90.0 dk | 1.9 adım/sn
+[licao] adım   5250 | kayıp 0.1446 | lr 4.73e-05 |  46.8/90.0 dk | 1.9 adım/sn
+[licao] adım   5300 | kayıp 0.1402 | lr 4.66e-05 |  47.3/90.0 dk | 1.9 adım/sn
+[licao] adım   5350 | kayıp 0.1427 | lr 4.58e-05 |  47.7/90.0 dk | 1.9 adım/sn
+[licao] adım   5400 | kayıp 0.1458 | lr 4.50e-05 |  48.2/90.0 dk | 1.9 adım/sn
+[licao] adım   5450 | kayıp 0.1418 | lr 4.43e-05 |  48.6/90.0 dk | 1.9 adım/sn
+[licao] adım   5500 | kayıp 0.1495 | lr 4.35e-05 |  49.1/90.0 dk | 1.9 adım/sn
+[licao] adım   5550 | kayıp 0.1437 | lr 4.28e-05 |  49.5/90.0 dk | 1.9 adım/sn
+[licao] adım   5600 | kayıp 0.1488 | lr 4.20e-05 |  50.0/90.0 dk | 1.9 adım/sn
+[licao] adım   5650 | kayıp 0.1341 | lr 4.12e-05 |  50.4/90.0 dk | 1.9 adım/sn
+[licao] adım   5700 | kayıp 0.1456 | lr 4.05e-05 |  50.8/90.0 dk | 1.9 adım/sn
+[licao] adım   5750 | kayıp 0.1453 | lr 3.97e-05 |  51.3/90.0 dk | 1.9 adım/sn
+[licao] adım   5800 | kayıp 0.1415 | lr 3.90e-05 |  51.7/90.0 dk | 1.9 adım/sn
+[licao] adım   5850 | kayıp 0.1420 | lr 3.82e-05 |  52.2/90.0 dk | 1.9 adım/sn
+[licao] adım   5900 | kayıp 0.1496 | lr 3.75e-05 |  52.6/90.0 dk | 1.9 adım/sn
+[licao] adım   5950 | kayıp 0.1398 | lr 3.68e-05 |  53.1/90.0 dk | 1.9 adım/sn
+[licao] adım   6000 | kayıp 0.1382 | lr 3.60e-05 |  53.5/90.0 dk | 1.9 adım/sn
+[licao] adım   6050 | kayıp 0.1435 | lr 3.53e-05 |  54.0/90.0 dk | 1.9 adım/sn
+[licao] adım   6100 | kayıp 0.1441 | lr 3.46e-05 |  54.4/90.0 dk | 1.9 adım/sn
+[licao] adım   6150 | kayıp 0.1419 | lr 3.38e-05 |  54.8/90.0 dk | 1.9 adım/sn
+[licao] adım   6200 | kayıp 0.1457 | lr 3.31e-05 |  55.3/90.0 dk | 1.9 adım/sn
+[licao] adım   6250 | kayıp 0.1402 | lr 3.24e-05 |  55.7/90.0 dk | 1.9 adım/sn
+[licao] adım   6300 | kayıp 0.1428 | lr 3.17e-05 |  56.2/90.0 dk | 1.9 adım/sn
+[licao] adım   6350 | kayıp 0.1401 | lr 3.10e-05 |  56.6/90.0 dk | 1.8 adım/sn
+[licao] adım   6400 | kayıp 0.1376 | lr 3.02e-05 |  57.1/90.0 dk | 1.8 adım/sn
+[licao] adım   6450 | kayıp 0.1372 | lr 2.95e-05 |  57.5/90.0 dk | 1.8 adım/sn
+[licao] adım   6500 | kayıp 0.1368 | lr 2.88e-05 |  58.0/90.0 dk | 1.9 adım/sn
+[licao] adım   6550 | kayıp 0.1422 | lr 2.81e-05 |  58.4/90.0 dk | 1.9 adım/sn
+[licao] adım   6600 | kayıp 0.1450 | lr 2.75e-05 |  58.9/90.0 dk | 1.9 adım/sn
+[licao] adım   6650 | kayıp 0.1383 | lr 2.68e-05 |  59.3/90.0 dk | 1.9 adım/sn
+[licao] adım   6700 | kayıp 0.1399 | lr 2.61e-05 |  59.8/90.0 dk | 1.9 adım/sn
+[licao] adım   6750 | kayıp 0.1399 | lr 2.54e-05 |  60.2/90.0 dk | 1.9 adım/sn
+[licao] adım   6800 | kayıp 0.1417 | lr 2.48e-05 |  60.7/90.0 dk | 1.9 adım/sn
+[licao] adım   6850 | kayıp 0.1371 | lr 2.41e-05 |  61.1/90.0 dk | 1.9 adım/sn
+[licao] adım   6900 | kayıp 0.1358 | lr 2.35e-05 |  61.6/90.0 dk | 1.9 adım/sn
+[licao] adım   6950 | kayıp 0.1383 | lr 2.28e-05 |  62.0/90.0 dk | 1.9 adım/sn
+[licao] adım   7000 | kayıp 0.1417 | lr 2.22e-05 |  62.4/90.0 dk | 1.9 adım/sn
+[licao] adım   7050 | kayıp 0.1323 | lr 2.16e-05 |  62.9/90.0 dk | 1.9 adım/sn
+[licao] adım   7100 | kayıp 0.1357 | lr 2.10e-05 |  63.3/90.0 dk | 1.9 adım/sn
+[licao] adım   7150 | kayıp 0.1336 | lr 2.03e-05 |  63.8/90.0 dk | 1.9 adım/sn
+[licao] adım   7200 | kayıp 0.1340 | lr 1.97e-05 |  64.2/90.0 dk | 1.9 adım/sn
+[licao] adım   7250 | kayıp 0.1354 | lr 1.91e-05 |  64.7/90.0 dk | 1.9 adım/sn
+[licao] adım   7300 | kayıp 0.1366 | lr 1.86e-05 |  65.1/90.0 dk | 1.9 adım/sn
+[licao] adım   7350 | kayıp 0.1251 | lr 1.80e-05 |  65.6/90.0 dk | 1.9 adım/sn
+[licao] adım   7400 | kayıp 0.1398 | lr 1.74e-05 |  66.0/90.0 dk | 1.9 adım/sn
+[licao] adım   7450 | kayıp 0.1356 | lr 1.68e-05 |  66.4/90.0 dk | 1.9 adım/sn
+[licao] adım   7500 | kayıp 0.1316 | lr 1.63e-05 |  66.9/90.0 dk | 1.9 adım/sn
+[licao] adım   7550 | kayıp 0.1335 | lr 1.57e-05 |  67.3/90.0 dk | 1.9 adım/sn
+[licao] adım   7600 | kayıp 0.1369 | lr 1.52e-05 |  67.8/90.0 dk | 1.9 adım/sn
+[licao] adım   7650 | kayıp 0.1320 | lr 1.46e-05 |  68.2/90.0 dk | 1.9 adım/sn
+[licao] adım   7700 | kayıp 0.1499 | lr 1.41e-05 |  68.7/90.0 dk | 1.9 adım/sn
+[licao] adım   7750 | kayıp 0.1399 | lr 1.36e-05 |  69.1/90.0 dk | 1.9 adım/sn
+[licao] adım   7800 | kayıp 0.1309 | lr 1.31e-05 |  69.6/90.0 dk | 1.9 adım/sn
+[licao] adım   7850 | kayıp 0.1377 | lr 1.26e-05 |  70.0/90.0 dk | 1.9 adım/sn
+[licao] adım   7900 | kayıp 0.1349 | lr 1.21e-05 |  70.4/90.0 dk | 1.9 adım/sn
+[licao] adım   7950 | kayıp 0.1351 | lr 1.16e-05 |  70.9/90.0 dk | 1.9 adım/sn
+[licao] adım   8000 | kayıp 0.1312 | lr 1.12e-05 |  71.3/90.0 dk | 1.9 adım/sn
+[licao] adım   8050 | kayıp 0.1363 | lr 1.07e-05 |  71.8/90.0 dk | 1.9 adım/sn
+[licao] adım   8100 | kayıp 0.1359 | lr 1.02e-05 |  72.2/90.0 dk | 1.9 adım/sn
+[licao] adım   8150 | kayıp 0.1333 | lr 9.80e-06 |  72.7/90.0 dk | 1.9 adım/sn
+[licao] adım   8200 | kayıp 0.1302 | lr 9.37e-06 |  73.1/90.0 dk | 1.9 adım/sn
+[licao] adım   8250 | kayıp 0.1335 | lr 8.94e-06 |  73.6/90.0 dk | 1.9 adım/sn
+[licao] adım   8300 | kayıp 0.1355 | lr 8.53e-06 |  74.0/90.0 dk | 1.9 adım/sn
+[licao] adım   8350 | kayıp 0.1346 | lr 8.12e-06 |  74.4/90.0 dk | 1.8 adım/sn
+[licao] adım   8400 | kayıp 0.1406 | lr 7.73e-06 |  74.9/90.0 dk | 1.9 adım/sn
+[licao] adım   8450 | kayıp 0.1362 | lr 7.35e-06 |  75.3/90.0 dk | 1.9 adım/sn
+[licao] adım   8500 | kayıp 0.1260 | lr 6.98e-06 |  75.8/90.0 dk | 1.9 adım/sn
+[licao] adım   8550 | kayıp 0.1312 | lr 6.62e-06 |  76.2/90.0 dk | 1.9 adım/sn
+[licao] adım   8600 | kayıp 0.1367 | lr 6.27e-06 |  76.7/90.0 dk | 1.9 adım/sn
+[licao] adım   8650 | kayıp 0.1353 | lr 5.93e-06 |  77.1/90.0 dk | 1.9 adım/sn
+[licao] adım   8700 | kayıp 0.1299 | lr 5.60e-06 |  77.6/90.0 dk | 1.9 adım/sn
+[licao] adım   8750 | kayıp 0.1269 | lr 5.28e-06 |  78.0/90.0 dk | 1.9 adım/sn
+[licao] adım   8800 | kayıp 0.1365 | lr 4.98e-06 |  78.4/90.0 dk | 1.9 adım/sn
+[licao] adım   8850 | kayıp 0.1312 | lr 4.68e-06 |  78.9/90.0 dk | 1.9 adım/sn
+[licao] adım   8900 | kayıp 0.1304 | lr 4.39e-06 |  79.3/90.0 dk | 1.9 adım/sn
+[licao] adım   8950 | kayıp 0.1316 | lr 4.12e-06 |  79.8/90.0 dk | 1.9 adım/sn
+[licao] adım   9000 | kayıp 0.1336 | lr 3.86e-06 |  80.2/90.0 dk | 1.9 adım/sn
+[licao] adım   9050 | kayıp 0.1345 | lr 3.60e-06 |  80.7/90.0 dk | 1.9 adım/sn
+[licao] adım   9100 | kayıp 0.1305 | lr 3.36e-06 |  81.1/90.0 dk | 1.9 adım/sn
+[licao] adım   9150 | kayıp 0.1368 | lr 3.14e-06 |  81.6/90.0 dk | 1.9 adım/sn
+[licao] adım   9200 | kayıp 0.1326 | lr 2.92e-06 |  82.0/90.0 dk | 1.9 adım/sn
+[licao] adım   9250 | kayıp 0.1290 | lr 2.71e-06 |  82.5/90.0 dk | 1.9 adım/sn
+[licao] adım   9300 | kayıp 0.1342 | lr 2.52e-06 |  82.9/90.0 dk | 1.9 adım/sn
+[licao] adım   9350 | kayıp 0.1293 | lr 2.33e-06 |  83.3/90.0 dk | 1.9 adım/sn
+[licao] adım   9400 | kayıp 0.1373 | lr 2.16e-06 |  83.8/90.0 dk | 1.9 adım/sn
+[licao] adım   9450 | kayıp 0.1235 | lr 2.00e-06 |  84.2/90.0 dk | 1.9 adım/sn
+[licao] adım   9500 | kayıp 0.1306 | lr 1.86e-06 |  84.7/90.0 dk | 1.9 adım/sn
+[licao] adım   9550 | kayıp 0.1337 | lr 1.72e-06 |  85.1/90.0 dk | 1.9 adım/sn
+[licao] adım   9600 | kayıp 0.1325 | lr 1.59e-06 |  85.6/90.0 dk | 1.9 adım/sn
+[licao] adım   9650 | kayıp 0.1388 | lr 1.48e-06 |  86.0/90.0 dk | 1.9 adım/sn
+[licao] adım   9700 | kayıp 0.1311 | lr 1.38e-06 |  86.5/90.0 dk | 1.9 adım/sn
+[licao] adım   9750 | kayıp 0.1325 | lr 1.29e-06 |  86.9/90.0 dk | 1.9 adım/sn
+[licao] adım   9800 | kayıp 0.1398 | lr 1.21e-06 |  87.3/90.0 dk | 1.9 adım/sn
+[licao] adım   9850 | kayıp 0.1373 | lr 1.15e-06 |  87.8/90.0 dk | 1.9 adım/sn
+[licao] adım   9900 | kayıp 0.1373 | lr 1.09e-06 |  88.2/90.0 dk | 1.9 adım/sn
+[licao] adım   9950 | kayıp 0.1275 | lr 1.05e-06 |  88.7/90.0 dk | 1.9 adım/sn
+[licao] adım  10000 | kayıp 0.1326 | lr 1.02e-06 |  89.1/90.0 dk | 1.9 adım/sn
+[licao] adım  10050 | kayıp 0.1356 | lr 1.01e-06 |  89.6/90.0 dk | 1.8 adım/sn
+[licao] bitti: 10099 adım.
+[licao_yansima_1019] değerlendirme: {'n': 12, 'psnr_girdi': 18.47, 'psnr_cikti': 23.34, 'iyilesen_oran': 1.0}
+[licao_tta_yansima_1019] değerlendirme: {'n': 12, 'psnr_girdi': 18.47, 'psnr_cikti': 23.09, 'iyilesen_oran': 1.0}
+[licao_yansima_0917] değerlendirme: {'n': 11, 'psnr_girdi': 19.6, 'psnr_cikti': 20.16, 'iyilesen_oran': 1.0}
+[licao_tta_yansima_0917] değerlendirme: {'n': 11, 'psnr_girdi': 19.6, 'psnr_cikti': 19.9, 'iyilesen_oran': 0.82}
+===== licao tamam (90.4 dk) =====
+
+##### eğitim başladı 2026-12-18 09:40 modeller: ['siniflandirici']
+
+===== siniflandirici =====
+[siniflandirici] gruplar: {'qian_kirli': 861, 'qian_temiz': 861, 'he_kirli': 1247, 'he_temiz': 422, 'wang_kirli': 970, 'wang_temiz': 970, 'sidl_water': 10752, 'sidl_scratch': 10752, 'sidl_dust': 10752, 'sidl_finger': 10752, 'sidl_clean': 10704, 'sidl_temiz': 53712, 'yansima_kirli': 713, 'yansima_temiz': 713, 'yansima_sentetik_kirli': 9061, 'yansima_sentetik_temiz': 3504}
+[siniflandirici] eğitim başladı: 126746 çift, bütçe 20.0 dk, cihaz cuda
+[siniflandirici] adım     50 | kayıp 0.2602 | lr 3.00e-04 |   0.3/20.0 dk | 3.0 adım/sn
+[siniflandirici] adım    100 | kayıp 0.1652 | lr 3.00e-04 |   0.4/20.0 dk | 5.5 adım/sn
+[siniflandirici] adım    150 | kayıp 0.1468 | lr 2.99e-04 |   0.6/20.0 dk | 5.2 adım/sn
+[siniflandirici] adım    200 | kayıp 0.1477 | lr 2.99e-04 |   0.7/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım    250 | kayıp 0.1469 | lr 2.99e-04 |   0.9/20.0 dk | 5.5 adım/sn
+[siniflandirici] adım    300 | kayıp 0.1517 | lr 2.98e-04 |   1.0/20.0 dk | 5.8 adım/sn
+[siniflandirici] adım    350 | kayıp 0.1444 | lr 2.97e-04 |   1.2/20.0 dk | 5.5 adım/sn
+[siniflandirici] adım    400 | kayıp 0.1363 | lr 2.97e-04 |   1.3/20.0 dk | 5.3 adım/sn
+[siniflandirici] adım    450 | kayıp 0.1415 | lr 2.96e-04 |   1.5/20.0 dk | 5.5 adım/sn
+[siniflandirici] adım    500 | kayıp 0.1316 | lr 2.95e-04 |   1.6/20.0 dk | 5.4 adım/sn
+[siniflandirici] adım    550 | kayıp 0.1316 | lr 2.94e-04 |   1.8/20.0 dk | 5.8 adım/sn
+[siniflandirici] adım    600 | kayıp 0.1334 | lr 2.93e-04 |   1.9/20.0 dk | 5.4 adım/sn
+[siniflandirici] adım    650 | kayıp 0.1234 | lr 2.92e-04 |   2.1/20.0 dk | 5.5 adım/sn
+[siniflandirici] adım    700 | kayıp 0.1220 | lr 2.91e-04 |   2.2/20.0 dk | 5.7 adım/sn
+[siniflandirici] adım    750 | kayıp 0.1318 | lr 2.90e-04 |   2.4/20.0 dk | 5.8 adım/sn
+[siniflandirici] adım    800 | kayıp 0.1295 | lr 2.88e-04 |   2.5/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım    850 | kayıp 0.1248 | lr 2.87e-04 |   2.7/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım    900 | kayıp 0.1229 | lr 2.85e-04 |   2.8/20.0 dk | 5.4 adım/sn
+[siniflandirici] adım    950 | kayıp 0.1183 | lr 2.84e-04 |   3.0/20.0 dk | 5.4 adım/sn
+[siniflandirici] adım   1000 | kayıp 0.1269 | lr 2.82e-04 |   3.1/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   1050 | kayıp 0.1186 | lr 2.80e-04 |   3.3/20.0 dk | 5.5 adım/sn
+[siniflandirici] adım   1100 | kayıp 0.1224 | lr 2.79e-04 |   3.4/20.0 dk | 5.5 adım/sn
+[siniflandirici] adım   1150 | kayıp 0.1167 | lr 2.77e-04 |   3.6/20.0 dk | 5.1 adım/sn
+[siniflandirici] adım   1200 | kayıp 0.1173 | lr 2.75e-04 |   3.8/20.0 dk | 5.7 adım/sn
+[siniflandirici] adım   1250 | kayıp 0.1192 | lr 2.73e-04 |   3.9/20.0 dk | 5.7 adım/sn
+[siniflandirici] adım   1300 | kayıp 0.1266 | lr 2.71e-04 |   4.1/20.0 dk | 5.5 adım/sn
+[siniflandirici] adım   1350 | kayıp 0.1187 | lr 2.69e-04 |   4.2/20.0 dk | 5.3 adım/sn
+[siniflandirici] adım   1400 | kayıp 0.1142 | lr 2.66e-04 |   4.4/20.0 dk | 5.5 adım/sn
+[siniflandirici] adım   1450 | kayıp 0.1154 | lr 2.64e-04 |   4.5/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   1500 | kayıp 0.1151 | lr 2.62e-04 |   4.7/20.0 dk | 5.8 adım/sn
+[siniflandirici] adım   1550 | kayıp 0.1171 | lr 2.59e-04 |   4.8/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   1600 | kayıp 0.1123 | lr 2.57e-04 |   5.0/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   1650 | kayıp 0.1112 | lr 2.55e-04 |   5.1/20.0 dk | 5.7 adım/sn
+[siniflandirici] adım   1700 | kayıp 0.1153 | lr 2.52e-04 |   5.2/20.0 dk | 5.7 adım/sn
+[siniflandirici] adım   1750 | kayıp 0.1213 | lr 2.50e-04 |   5.4/20.0 dk | 5.7 adım/sn
+[siniflandirici] adım   1800 | kayıp 0.1106 | lr 2.47e-04 |   5.5/20.0 dk | 5.8 adım/sn
+[siniflandirici] adım   1850 | kayıp 0.1117 | lr 2.44e-04 |   5.7/20.0 dk | 5.2 adım/sn
+[siniflandirici] adım   1900 | kayıp 0.1113 | lr 2.41e-04 |   5.8/20.0 dk | 5.5 adım/sn
+[siniflandirici] adım   1950 | kayıp 0.1184 | lr 2.39e-04 |   6.0/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   2000 | kayıp 0.1118 | lr 2.36e-04 |   6.1/20.0 dk | 5.8 adım/sn
+[siniflandirici] adım   2050 | kayıp 0.1110 | lr 2.33e-04 |   6.3/20.0 dk | 5.8 adım/sn
+[siniflandirici] adım   2100 | kayıp 0.1077 | lr 2.30e-04 |   6.4/20.0 dk | 5.4 adım/sn
+[siniflandirici] adım   2150 | kayıp 0.1046 | lr 2.27e-04 |   6.6/20.0 dk | 5.7 adım/sn
+[siniflandirici] adım   2200 | kayıp 0.1131 | lr 2.24e-04 |   6.7/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   2250 | kayıp 0.1071 | lr 2.21e-04 |   6.9/20.0 dk | 5.8 adım/sn
+[siniflandirici] adım   2300 | kayıp 0.1121 | lr 2.18e-04 |   7.0/20.0 dk | 5.9 adım/sn
+[siniflandirici] adım   2350 | kayıp 0.1072 | lr 2.15e-04 |   7.2/20.0 dk | 5.8 adım/sn
+[siniflandirici] adım   2400 | kayıp 0.1098 | lr 2.12e-04 |   7.3/20.0 dk | 5.7 adım/sn
+[siniflandirici] adım   2450 | kayıp 0.1078 | lr 2.09e-04 |   7.5/20.0 dk | 5.8 adım/sn
+[siniflandirici] adım   2500 | kayıp 0.1083 | lr 2.06e-04 |   7.6/20.0 dk | 5.5 adım/sn
+[siniflandirici] adım   2550 | kayıp 0.1020 | lr 2.02e-04 |   7.7/20.0 dk | 5.9 adım/sn
+[siniflandirici] adım   2600 | kayıp 0.1045 | lr 1.99e-04 |   7.9/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   2650 | kayıp 0.1053 | lr 1.96e-04 |   8.0/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   2700 | kayıp 0.1024 | lr 1.92e-04 |   8.2/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   2750 | kayıp 0.1087 | lr 1.89e-04 |   8.3/20.0 dk | 5.8 adım/sn
+[siniflandirici] adım   2800 | kayıp 0.1095 | lr 1.86e-04 |   8.5/20.0 dk | 5.9 adım/sn
+[siniflandirici] adım   2850 | kayıp 0.0995 | lr 1.83e-04 |   8.6/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   2900 | kayıp 0.1082 | lr 1.79e-04 |   8.8/20.0 dk | 5.7 adım/sn
+[siniflandirici] adım   2950 | kayıp 0.1044 | lr 1.76e-04 |   8.9/20.0 dk | 5.3 adım/sn
+[siniflandirici] adım   3000 | kayıp 0.1040 | lr 1.72e-04 |   9.1/20.0 dk | 5.9 adım/sn
+[siniflandirici] adım   3050 | kayıp 0.1026 | lr 1.69e-04 |   9.2/20.0 dk | 5.8 adım/sn
+[siniflandirici] adım   3100 | kayıp 0.1049 | lr 1.66e-04 |   9.4/20.0 dk | 5.8 adım/sn
+[siniflandirici] adım   3150 | kayıp 0.1013 | lr 1.62e-04 |   9.5/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   3200 | kayıp 0.1012 | lr 1.59e-04 |   9.7/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   3250 | kayıp 0.1031 | lr 1.55e-04 |   9.8/20.0 dk | 5.1 adım/sn
+[siniflandirici] adım   3300 | kayıp 0.0962 | lr 1.51e-04 |  10.0/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   3350 | kayıp 0.1018 | lr 1.48e-04 |  10.1/20.0 dk | 5.4 adım/sn
+[siniflandirici] adım   3400 | kayıp 0.1006 | lr 1.44e-04 |  10.3/20.0 dk | 5.7 adım/sn
+[siniflandirici] adım   3450 | kayıp 0.0975 | lr 1.41e-04 |  10.4/20.0 dk | 5.5 adım/sn
+[siniflandirici] adım   3500 | kayıp 0.1014 | lr 1.37e-04 |  10.6/20.0 dk | 6.0 adım/sn
+[siniflandirici] adım   3550 | kayıp 0.0947 | lr 1.34e-04 |  10.7/20.0 dk | 5.4 adım/sn
+[siniflandirici] adım   3600 | kayıp 0.0985 | lr 1.30e-04 |  10.9/20.0 dk | 5.5 adım/sn
+[siniflandirici] adım   3650 | kayıp 0.1012 | lr 1.27e-04 |  11.0/20.0 dk | 5.2 adım/sn
+[siniflandirici] adım   3700 | kayıp 0.0984 | lr 1.23e-04 |  11.2/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   3750 | kayıp 0.1028 | lr 1.20e-04 |  11.3/20.0 dk | 5.7 adım/sn
+[siniflandirici] adım   3800 | kayıp 0.1017 | lr 1.17e-04 |  11.5/20.0 dk | 5.9 adım/sn
+[siniflandirici] adım   3850 | kayıp 0.1007 | lr 1.13e-04 |  11.6/20.0 dk | 5.9 adım/sn
+[siniflandirici] adım   3900 | kayıp 0.0996 | lr 1.10e-04 |  11.8/20.0 dk | 5.4 adım/sn
+[siniflandirici] adım   3950 | kayıp 0.1006 | lr 1.07e-04 |  11.9/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   4000 | kayıp 0.0955 | lr 1.03e-04 |  12.1/20.0 dk | 5.5 adım/sn
+[siniflandirici] adım   4050 | kayıp 0.0936 | lr 9.98e-05 |  12.2/20.0 dk | 5.6 adım/sn
+[siniflandirici] adım   4100 | kayıp 0.0960 | lr 9.68e-05 |  12.3/20.0 dk | 6.1 adım/sn
+[siniflandirici] adım   4150 | kayıp 0.0930 | lr 9.34e-05 |  12.5/20.0 dk | 5.3 adım/sn
+[siniflandirici] adım   4200 | kayıp 0.0964 | lr 9.02e-05 |  12.6/20.0 dk | 5.7 adım/sn
+[siniflandirici] adım   4250 | kayıp 0.0948 | lr 8.66e-05 |  12.8/20.0 dk | 4.8 adım/sn
+[siniflandirici] adım   4300 | kayıp 0.0972 | lr 8.29e-05 |  13.0/20.0 dk | 4.9 adım/sn
+[siniflandirici] adım   4350 | kayıp 0.0943 | lr 7.93e-05 |  13.2/20.0 dk | 4.8 adım/sn
+[siniflandirici] adım   4400 | kayıp 0.0957 | lr 7.57e-05 |  13.3/20.0 dk | 4.7 adım/sn
+[siniflandirici] adım   4450 | kayıp 0.0926 | lr 7.23e-05 |  13.5/20.0 dk | 4.9 adım/sn
+[siniflandirici] adım   4500 | kayıp 0.0923 | lr 6.90e-05 |  13.7/20.0 dk | 5.1 adım/sn
+[siniflandirici] adım   4550 | kayıp 0.1002 | lr 6.56e-05 |  13.8/20.0 dk | 4.8 adım/sn
+[siniflandirici] adım   4600 | kayıp 0.0941 | lr 6.27e-05 |  14.0/20.0 dk | 5.4 adım/sn
+[siniflandirici] adım   4650 | kayıp 0.0897 | lr 5.93e-05 |  14.2/20.0 dk | 4.6 adım/sn
+[siniflandirici] adım   4700 | kayıp 0.0897 | lr 5.62e-05 |  14.3/20.0 dk | 5.0 adım/sn
+[siniflandirici] adım   4750 | kayıp 0.0965 | lr 5.32e-05 |  14.5/20.0 dk | 5.0 adım/sn
+[siniflandirici] adım   4800 | kayıp 0.0958 | lr 5.01e-05 |  14.7/20.0 dk | 4.8 adım/sn
+[siniflandirici] adım   4850 | kayıp 0.0847 | lr 4.71e-05 |  14.9/20.0 dk | 4.8 adım/sn
+[siniflandirici] adım   4900 | kayıp 0.0967 | lr 4.44e-05 |  15.0/20.0 dk | 5.1 adım/sn
+[siniflandirici] adım   4950 | kayıp 0.0916 | lr 4.16e-05 |  15.2/20.0 dk | 4.9 adım/sn
+[siniflandirici] adım   5000 | kayıp 0.0939 | lr 3.90e-05 |  15.4/20.0 dk | 5.1 adım/sn
+[siniflandirici] adım   5050 | kayıp 0.0912 | lr 3.63e-05 |  15.5/20.0 dk | 4.7 adım/sn
+[siniflandirici] adım   5100 | kayıp 0.0939 | lr 3.38e-05 |  15.7/20.0 dk | 5.1 adım/sn
+[siniflandirici] adım   5150 | kayıp 0.0935 | lr 3.15e-05 |  15.9/20.0 dk | 5.2 adım/sn
+[siniflandirici] adım   5200 | kayıp 0.0939 | lr 2.92e-05 |  16.0/20.0 dk | 5.1 adım/sn
+[siniflandirici] adım   5250 | kayıp 0.0889 | lr 2.69e-05 |  16.2/20.0 dk | 4.8 adım/sn
+[siniflandirici] adım   5300 | kayıp 0.0883 | lr 2.48e-05 |  16.4/20.0 dk | 5.1 adım/sn
+[siniflandirici] adım   5350 | kayıp 0.0902 | lr 2.27e-05 |  16.5/20.0 dk | 5.1 adım/sn
+[siniflandirici] adım   5400 | kayıp 0.0923 | lr 2.07e-05 |  16.7/20.0 dk | 5.0 adım/sn
+[siniflandirici] adım   5450 | kayıp 0.0932 | lr 1.88e-05 |  16.9/20.0 dk | 5.0 adım/sn
+[siniflandirici] adım   5500 | kayıp 0.0934 | lr 1.69e-05 |  17.0/20.0 dk | 4.7 adım/sn
+[siniflandirici] adım   5550 | kayıp 0.0931 | lr 1.53e-05 |  17.2/20.0 dk | 5.3 adım/sn
+[siniflandirici] adım   5600 | kayıp 0.0934 | lr 1.36e-05 |  17.4/20.0 dk | 4.8 adım/sn
+[siniflandirici] adım   5650 | kayıp 0.0868 | lr 1.21e-05 |  17.5/20.0 dk | 5.1 adım/sn
+[siniflandirici] adım   5700 | kayıp 0.0899 | lr 1.06e-05 |  17.7/20.0 dk | 4.7 adım/sn
+[siniflandirici] adım   5750 | kayıp 0.0887 | lr 9.29e-06 |  17.9/20.0 dk | 5.1 adım/sn
+[siniflandirici] adım   5800 | kayıp 0.0873 | lr 8.06e-06 |  18.0/20.0 dk | 5.0 adım/sn
+[siniflandirici] adım   5850 | kayıp 0.0886 | lr 6.93e-06 |  18.2/20.0 dk | 5.0 adım/sn
+[siniflandirici] adım   5900 | kayıp 0.0866 | lr 5.90e-06 |  18.4/20.0 dk | 5.1 adım/sn
+[siniflandirici] adım   5950 | kayıp 0.0882 | lr 4.86e-06 |  18.6/20.0 dk | 4.5 adım/sn
+[siniflandirici] adım   6000 | kayıp 0.0913 | lr 4.04e-06 |  18.7/20.0 dk | 5.1 adım/sn
+[siniflandirici] adım   6050 | kayıp 0.0881 | lr 3.30e-06 |  18.9/20.0 dk | 4.9 adım/sn
+[siniflandirici] adım   6100 | kayıp 0.0877 | lr 2.66e-06 |  19.1/20.0 dk | 4.9 adım/sn
+[siniflandirici] adım   6150 | kayıp 0.0838 | lr 2.09e-06 |  19.2/20.0 dk | 4.7 adım/sn
+[siniflandirici] adım   6200 | kayıp 0.0908 | lr 1.66e-06 |  19.4/20.0 dk | 4.8 adım/sn
+[siniflandirici] adım   6250 | kayıp 0.0882 | lr 1.35e-06 |  19.6/20.0 dk | 5.2 adım/sn
+[siniflandirici] adım   6300 | kayıp 0.0849 | lr 1.14e-06 |  19.7/20.0 dk | 5.0 adım/sn
+[siniflandirici] adım   6350 | kayıp 0.0852 | lr 1.02e-06 |  19.9/20.0 dk | 4.9 adım/sn
+[siniflandirici] bitti: 6379 adım.
+[siniflandirici] değerlendirme (AUC): {'damla': 0.922, 'bugu': 1.0, 'cizik': 0.837, 'leke': 0.95, 'yansima': 0.986, 'temiz_kirli_dogruluk': 0.777, 'n': 1564}
+===== siniflandirici tamam (20.9 dk) =====
+
+##### eğitim başladı 2026-12-18 10:03 modeller: ['siniflandirici']
+
+===== siniflandirici =====
+[siniflandirici] gruplar: {'qian_kirli': 861, 'qian_temiz': 861, 'he_kirli': 1247, 'he_temiz': 422, 'wang_kirli': 970, 'wang_temiz': 970, 'sidl_water': 10752, 'sidl_scratch': 10752, 'sidl_dust': 10752, 'sidl_finger': 10752, 'sidl_clean': 10704, 'sidl_temiz': 53712, 'yansima_kirli': 713, 'yansima_temiz': 713, 'yansima_sentetik_kirli': 9061, 'yansima_sentetik_temiz': 3504}
+[siniflandirici] eğitim başladı: 126746 çift, bütçe 20.0 dk, cihaz cuda
+[siniflandirici] adım     50 | kayıp 0.3135 | lr 3.00e-04 |   0.4/20.0 dk | 2.3 adım/sn
+[siniflandirici] adım    100 | kayıp 0.2303 | lr 2.99e-04 |   0.6/20.0 dk | 3.6 adım/sn
+[siniflandirici] adım    150 | kayıp 0.2287 | lr 2.99e-04 |   0.8/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım    200 | kayıp 0.2127 | lr 2.98e-04 |   1.1/20.0 dk | 3.4 adım/sn
+[siniflandirici] adım    250 | kayıp 0.1983 | lr 2.97e-04 |   1.3/20.0 dk | 3.6 adım/sn
+[siniflandirici] adım    300 | kayıp 0.2021 | lr 2.96e-04 |   1.5/20.0 dk | 3.5 adım/sn
+[siniflandirici] adım    350 | kayıp 0.1982 | lr 2.94e-04 |   1.8/20.0 dk | 3.5 adım/sn
+[siniflandirici] adım    400 | kayıp 0.2027 | lr 2.93e-04 |   2.0/20.0 dk | 3.4 adım/sn
+[siniflandirici] adım    450 | kayıp 0.1956 | lr 2.91e-04 |   2.2/20.0 dk | 3.6 adım/sn
+[siniflandirici] adım    500 | kayıp 0.1963 | lr 2.89e-04 |   2.5/20.0 dk | 3.4 adım/sn
+[siniflandirici] adım    550 | kayıp 0.1916 | lr 2.87e-04 |   2.7/20.0 dk | 3.5 adım/sn
+[siniflandirici] adım    600 | kayıp 0.1888 | lr 2.84e-04 |   3.0/20.0 dk | 3.2 adım/sn
+[siniflandirici] adım    650 | kayıp 0.1888 | lr 2.81e-04 |   3.3/20.0 dk | 3.1 adım/sn
+[siniflandirici] adım    700 | kayıp 0.1830 | lr 2.77e-04 |   3.5/20.0 dk | 2.9 adım/sn
+[siniflandirici] adım    750 | kayıp 0.1751 | lr 2.73e-04 |   3.9/20.0 dk | 2.6 adım/sn
+[siniflandirici] adım    800 | kayıp 0.1743 | lr 2.69e-04 |   4.2/20.0 dk | 2.6 adım/sn
+[siniflandirici] adım    850 | kayıp 0.1754 | lr 2.65e-04 |   4.5/20.0 dk | 2.7 adım/sn
+[siniflandirici] adım    900 | kayıp 0.1772 | lr 2.61e-04 |   4.7/20.0 dk | 3.2 adım/sn
+[siniflandirici] adım    950 | kayıp 0.1763 | lr 2.57e-04 |   4.9/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   1000 | kayıp 0.1752 | lr 2.54e-04 |   5.2/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1050 | kayıp 0.1707 | lr 2.50e-04 |   5.4/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   1100 | kayıp 0.1709 | lr 2.46e-04 |   5.6/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1150 | kayıp 0.1736 | lr 2.42e-04 |   5.8/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   1200 | kayıp 0.1704 | lr 2.38e-04 |   6.0/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   1250 | kayıp 0.1686 | lr 2.34e-04 |   6.2/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   1300 | kayıp 0.1684 | lr 2.30e-04 |   6.4/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1350 | kayıp 0.1593 | lr 2.26e-04 |   6.6/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   1400 | kayıp 0.1600 | lr 2.21e-04 |   6.9/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   1450 | kayıp 0.1669 | lr 2.17e-04 |   7.1/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   1500 | kayıp 0.1567 | lr 2.12e-04 |   7.3/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1550 | kayıp 0.1607 | lr 2.08e-04 |   7.5/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   1600 | kayıp 0.1653 | lr 2.03e-04 |   7.7/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1650 | kayıp 0.1530 | lr 1.98e-04 |   7.9/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   1700 | kayıp 0.1604 | lr 1.93e-04 |   8.2/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   1750 | kayıp 0.1546 | lr 1.89e-04 |   8.4/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   1800 | kayıp 0.1615 | lr 1.84e-04 |   8.6/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   1850 | kayıp 0.1576 | lr 1.79e-04 |   8.8/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   1900 | kayıp 0.1564 | lr 1.74e-04 |   9.0/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   1950 | kayıp 0.1521 | lr 1.69e-04 |   9.2/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   2000 | kayıp 0.1484 | lr 1.64e-04 |   9.4/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   2050 | kayıp 0.1538 | lr 1.59e-04 |   9.7/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   2100 | kayıp 0.1434 | lr 1.54e-04 |   9.9/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   2150 | kayıp 0.1522 | lr 1.48e-04 |  10.1/20.0 dk | 3.6 adım/sn
+[siniflandirici] adım   2200 | kayıp 0.1488 | lr 1.43e-04 |  10.3/20.0 dk | 4.1 adım/sn
+[siniflandirici] adım   2250 | kayıp 0.1470 | lr 1.39e-04 |  10.5/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   2300 | kayıp 0.1486 | lr 1.33e-04 |  10.7/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   2350 | kayıp 0.1423 | lr 1.28e-04 |  10.9/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   2400 | kayıp 0.1435 | lr 1.24e-04 |  11.1/20.0 dk | 4.2 adım/sn
+[siniflandirici] adım   2450 | kayıp 0.1472 | lr 1.19e-04 |  11.4/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   2500 | kayıp 0.1460 | lr 1.14e-04 |  11.6/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   2550 | kayıp 0.1436 | lr 1.09e-04 |  11.8/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   2600 | kayıp 0.1410 | lr 1.04e-04 |  12.0/20.0 dk | 4.1 adım/sn
+[siniflandirici] adım   2650 | kayıp 0.1422 | lr 9.93e-05 |  12.2/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   2700 | kayıp 0.1343 | lr 9.47e-05 |  12.4/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   2750 | kayıp 0.1417 | lr 8.99e-05 |  12.7/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   2800 | kayıp 0.1353 | lr 8.55e-05 |  12.9/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   2850 | kayıp 0.1368 | lr 8.10e-05 |  13.1/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   2900 | kayıp 0.1429 | lr 7.65e-05 |  13.3/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   2950 | kayıp 0.1352 | lr 7.23e-05 |  13.5/20.0 dk | 4.1 adım/sn
+[siniflandirici] adım   3000 | kayıp 0.1317 | lr 6.80e-05 |  13.7/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   3050 | kayıp 0.1363 | lr 6.37e-05 |  13.9/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   3100 | kayıp 0.1365 | lr 5.99e-05 |  14.1/20.0 dk | 4.1 adım/sn
+[siniflandirici] adım   3150 | kayıp 0.1325 | lr 5.59e-05 |  14.4/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   3200 | kayıp 0.1339 | lr 5.21e-05 |  14.6/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   3250 | kayıp 0.1389 | lr 4.84e-05 |  14.8/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   3300 | kayıp 0.1337 | lr 4.51e-05 |  15.0/20.0 dk | 4.2 adım/sn
+[siniflandirici] adım   3350 | kayıp 0.1338 | lr 4.15e-05 |  15.2/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   3400 | kayıp 0.1310 | lr 3.82e-05 |  15.4/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   3450 | kayıp 0.1280 | lr 3.48e-05 |  15.6/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   3500 | kayıp 0.1369 | lr 3.18e-05 |  15.8/20.0 dk | 4.1 adım/sn
+[siniflandirici] adım   3550 | kayıp 0.1310 | lr 2.87e-05 |  16.1/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   3600 | kayıp 0.1220 | lr 2.59e-05 |  16.3/20.0 dk | 4.1 adım/sn
+[siniflandirici] adım   3650 | kayıp 0.1291 | lr 2.32e-05 |  16.5/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   3700 | kayıp 0.1242 | lr 2.06e-05 |  16.7/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   3750 | kayıp 0.1315 | lr 1.82e-05 |  16.9/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   3800 | kayıp 0.1372 | lr 1.59e-05 |  17.1/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   3850 | kayıp 0.1307 | lr 1.38e-05 |  17.4/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   3900 | kayıp 0.1303 | lr 1.18e-05 |  17.6/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   3950 | kayıp 0.1218 | lr 1.00e-05 |  17.8/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   4000 | kayıp 0.1266 | lr 8.46e-06 |  18.0/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   4050 | kayıp 0.1293 | lr 6.95e-06 |  18.2/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   4100 | kayıp 0.1333 | lr 5.58e-06 |  18.4/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   4150 | kayıp 0.1285 | lr 4.39e-06 |  18.6/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   4200 | kayıp 0.1220 | lr 3.47e-06 |  18.8/20.0 dk | 4.2 adım/sn
+[siniflandirici] adım   4250 | kayıp 0.1245 | lr 2.63e-06 |  19.1/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   4300 | kayıp 0.1289 | lr 1.98e-06 |  19.3/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   4350 | kayıp 0.1268 | lr 1.47e-06 |  19.5/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   4400 | kayıp 0.1204 | lr 1.17e-06 |  19.7/20.0 dk | 4.2 adım/sn
+[siniflandirici] adım   4450 | kayıp 0.1366 | lr 1.01e-06 |  19.9/20.0 dk | 3.6 adım/sn
+[siniflandirici] bitti: 4469 adım.
+[siniflandirici] değerlendirme (AUC): {'damla': 0.923, 'bugu': 1.0, 'cizik': 0.891, 'leke': 0.935, 'yansima': 0.993, 'temiz_kirli_dogruluk': 0.785, 'n': 1564}
+===== siniflandirici tamam (20.6 dk) =====
+
+##### eğitim başladı 2026-12-18 11:45 modeller: ['siniflandirici']
+
+===== siniflandirici =====
+[siniflandirici] gruplar: {'qian_kirli': 861, 'qian_temiz': 861, 'he_kirli': 1247, 'he_temiz': 422, 'wang_kirli': 970, 'wang_temiz': 970, 'sidl_water': 10752, 'sidl_scratch': 10752, 'sidl_dust': 10752, 'sidl_finger': 10752, 'sidl_clean': 10704, 'sidl_temiz': 53712, 'yansima_kirli': 713, 'yansima_temiz': 713, 'yansima_sentetik_kirli': 9061, 'yansima_sentetik_temiz': 3504, 'openrr_kirli': 5000, 'openrr_temiz': 5000}
+[siniflandirici] eğitim başladı: 136746 çift, bütçe 20.0 dk, cihaz cuda
+[siniflandirici] adım     50 | kayıp 0.3279 | lr 3.00e-04 |   0.4/20.0 dk | 2.1 adım/sn
+[siniflandirici] adım    100 | kayıp 0.2329 | lr 2.99e-04 |   0.7/20.0 dk | 3.4 adım/sn
+[siniflandirici] adım    150 | kayıp 0.2199 | lr 2.99e-04 |   0.9/20.0 dk | 3.5 adım/sn
+[siniflandirici] adım    200 | kayıp 0.2149 | lr 2.98e-04 |   1.1/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım    250 | kayıp 0.1991 | lr 2.97e-04 |   1.3/20.0 dk | 3.6 adım/sn
+[siniflandirici] adım    300 | kayıp 0.2153 | lr 2.95e-04 |   1.6/20.0 dk | 3.3 adım/sn
+[siniflandirici] adım    350 | kayıp 0.1990 | lr 2.93e-04 |   1.9/20.0 dk | 2.6 adım/sn
+[siniflandirici] adım    400 | kayıp 0.1979 | lr 2.91e-04 |   2.3/20.0 dk | 2.5 adım/sn
+[siniflandirici] adım    450 | kayıp 0.1847 | lr 2.89e-04 |   2.5/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım    500 | kayıp 0.1919 | lr 2.87e-04 |   2.7/20.0 dk | 3.6 adım/sn
+[siniflandirici] adım    550 | kayıp 0.1905 | lr 2.81e-04 |   3.2/20.0 dk | 1.6 adım/sn
+[siniflandirici] adım    600 | kayıp 0.1833 | lr 2.75e-04 |   3.7/20.0 dk | 1.8 adım/sn
+[siniflandirici] adım    650 | kayıp 0.1818 | lr 2.71e-04 |   4.0/20.0 dk | 2.7 adım/sn
+[siniflandirici] adım    700 | kayıp 0.1869 | lr 2.65e-04 |   4.5/20.0 dk | 1.9 adım/sn
+[siniflandirici] adım    750 | kayıp 0.1826 | lr 2.44e-04 |   5.7/20.0 dk | 0.7 adım/sn
+[siniflandirici] adım    800 | kayıp 0.1789 | lr 2.27e-04 |   6.6/20.0 dk | 1.0 adım/sn
+[siniflandirici] adım    850 | kayıp 0.1717 | lr 2.22e-04 |   6.8/20.0 dk | 3.1 adım/sn
+[siniflandirici] adım    900 | kayıp 0.1667 | lr 2.16e-04 |   7.1/20.0 dk | 3.1 adım/sn
+[siniflandirici] adım    950 | kayıp 0.1615 | lr 1.99e-04 |   7.9/20.0 dk | 1.1 adım/sn
+[siniflandirici] adım   1000 | kayıp 0.1621 | lr 1.73e-04 |   9.0/20.0 dk | 0.7 adım/sn
+[siniflandirici] adım   1050 | kayıp 0.1723 | lr 1.49e-04 |  10.1/20.0 dk | 0.8 adım/sn
+[siniflandirici] adım   1100 | kayıp 0.1576 | lr 1.22e-04 |  11.2/20.0 dk | 0.7 adım/sn
+[siniflandirici] adım   1150 | kayıp 0.1622 | lr 9.53e-05 |  12.4/20.0 dk | 0.7 adım/sn
+[siniflandirici] adım   1200 | kayıp 0.1561 | lr 7.22e-05 |  13.5/20.0 dk | 0.8 adım/sn
+[siniflandirici] adım   1250 | kayıp 0.1516 | lr 5.10e-05 |  14.6/20.0 dk | 0.7 adım/sn
+[siniflandirici] adım   1300 | kayıp 0.1473 | lr 3.21e-05 |  15.8/20.0 dk | 0.7 adım/sn
+[siniflandirici] adım   1350 | kayıp 0.1511 | lr 1.86e-05 |  16.9/20.0 dk | 0.8 adım/sn
+[siniflandirici] adım   1400 | kayıp 0.1416 | lr 8.02e-06 |  18.1/20.0 dk | 0.7 adım/sn
+[siniflandirici] adım   1450 | kayıp 0.1462 | lr 2.17e-06 |  19.2/20.0 dk | 0.7 adım/sn
+[siniflandirici] bitti: 1482 adım.
+[siniflandirici] değerlendirme (AUC): {'damla': 0.928, 'bugu': 1.0, 'cizik': 0.89, 'leke': 0.943, 'yansima': 0.933, 'temiz_kirli_dogruluk': 0.792, 'n': 1864}
+===== siniflandirici tamam (23.7 dk) =====
+
+##### eğitim başladı 2026-12-18 12:08 modeller: ['licao']
+
+===== licao =====
+[licao] eğitim başladı: 18339 çift, bütçe 90.0 dk, cihaz cuda
+[licao] adım     50 | kayıp 0.2003 | lr 9.99e-05 |   1.4/90.0 dk | 0.6 adım/sn
+[licao] adım    100 | kayıp 0.1780 | lr 9.99e-05 |   1.9/90.0 dk | 1.5 adım/sn
+[licao] adım    150 | kayıp 0.1734 | lr 9.98e-05 |   2.4/90.0 dk | 1.8 adım/sn
+[licao] adım    200 | kayıp 0.1800 | lr 9.98e-05 |   2.8/90.0 dk | 1.9 adım/sn
+[licao] adım    250 | kayıp 0.1733 | lr 9.97e-05 |   3.4/90.0 dk | 1.4 adım/sn
+[licao] adım    300 | kayıp 0.1683 | lr 9.95e-05 |   4.3/90.0 dk | 1.0 adım/sn
+[licao] adım    350 | kayıp 0.1874 | lr 9.92e-05 |   5.1/90.0 dk | 1.0 adım/sn
+[licao] adım    400 | kayıp 0.1815 | lr 9.89e-05 |   6.0/90.0 dk | 1.0 adım/sn
+[licao] adım    450 | kayıp 0.1792 | lr 9.86e-05 |   6.8/90.0 dk | 1.0 adım/sn
+[licao] adım    500 | kayıp 0.1818 | lr 9.82e-05 |   7.7/90.0 dk | 1.0 adım/sn
+[licao] adım    550 | kayıp 0.1731 | lr 9.78e-05 |   8.5/90.0 dk | 1.0 adım/sn
+[licao] adım    600 | kayıp 0.1711 | lr 9.74e-05 |   9.4/90.0 dk | 0.9 adım/sn
+[licao] adım    650 | kayıp 0.1792 | lr 9.68e-05 |  10.3/90.0 dk | 0.9 adım/sn
+[licao] adım    700 | kayıp 0.1671 | lr 9.63e-05 |  11.2/90.0 dk | 1.0 adım/sn
+[licao] adım    750 | kayıp 0.1730 | lr 9.57e-05 |  12.0/90.0 dk | 0.9 adım/sn
+[licao] adım    800 | kayıp 0.1811 | lr 9.51e-05 |  12.9/90.0 dk | 1.0 adım/sn
+
+##### eğitim başladı 2026-12-18 12:24 modeller: ['licao']
+
+===== licao =====
+[licao] 634. adımdan devam ediliyor.
+[licao] eğitim başladı: 18339 çift, bütçe 90.0 dk, cihaz cuda
+[licao] adım    650 | kayıp 0.1600 | lr 9.67e-05 |  10.6/90.0 dk | 1.4 adım/sn
+[licao] adım    700 | kayıp 0.1819 | lr 9.62e-05 |  11.4/90.0 dk | 1.1 adım/sn
+[licao] adım    750 | kayıp 0.1852 | lr 9.56e-05 |  12.2/90.0 dk | 1.0 adım/sn
+[licao] adım    800 | kayıp 0.1743 | lr 9.49e-05 |  13.1/90.0 dk | 1.0 adım/sn
+[licao] adım    850 | kayıp 0.1801 | lr 9.42e-05 |  14.0/90.0 dk | 0.9 adım/sn
+[licao] adım    900 | kayıp 0.1707 | lr 9.35e-05 |  14.9/90.0 dk | 0.9 adım/sn
+[licao] adım    950 | kayıp 0.1745 | lr 9.27e-05 |  15.7/90.0 dk | 1.0 adım/sn
+[licao] adım   1000 | kayıp 0.1680 | lr 9.20e-05 |  16.6/90.0 dk | 1.0 adım/sn
+[licao] adım   1050 | kayıp 0.1754 | lr 9.11e-05 |  17.4/90.0 dk | 1.0 adım/sn
+[licao] adım   1100 | kayıp 0.1798 | lr 9.02e-05 |  18.3/90.0 dk | 1.0 adım/sn
+[licao] adım   1150 | kayıp 0.1743 | lr 8.93e-05 |  19.2/90.0 dk | 1.0 adım/sn
+[licao] adım   1200 | kayıp 0.1726 | lr 8.84e-05 |  20.0/90.0 dk | 1.0 adım/sn
+[licao] adım   1250 | kayıp 0.1778 | lr 8.74e-05 |  20.9/90.0 dk | 1.0 adım/sn
+[licao] adım   1300 | kayıp 0.1674 | lr 8.64e-05 |  21.8/90.0 dk | 1.0 adım/sn
+[licao] adım   1350 | kayıp 0.1652 | lr 8.54e-05 |  22.6/90.0 dk | 1.0 adım/sn
+[licao] adım   1400 | kayıp 0.1767 | lr 8.43e-05 |  23.5/90.0 dk | 1.0 adım/sn
+[licao] adım   1450 | kayıp 0.1710 | lr 8.32e-05 |  24.3/90.0 dk | 1.0 adım/sn
+[licao] adım   1500 | kayıp 0.1666 | lr 8.21e-05 |  25.2/90.0 dk | 1.0 adım/sn
+[licao] adım   1550 | kayıp 0.1843 | lr 8.09e-05 |  26.1/90.0 dk | 1.0 adım/sn
+[licao] adım   1600 | kayıp 0.1662 | lr 7.97e-05 |  26.9/90.0 dk | 1.0 adım/sn
+[licao] adım   1650 | kayıp 0.1683 | lr 7.85e-05 |  27.8/90.0 dk | 1.0 adım/sn
+[licao] adım   1700 | kayıp 0.1661 | lr 7.73e-05 |  28.7/90.0 dk | 1.0 adım/sn
+[licao] adım   1750 | kayıp 0.1704 | lr 7.60e-05 |  29.5/90.0 dk | 1.0 adım/sn
+[licao] adım   1800 | kayıp 0.1660 | lr 7.47e-05 |  30.4/90.0 dk | 1.0 adım/sn
+[licao] adım   1850 | kayıp 0.1594 | lr 7.34e-05 |  31.2/90.0 dk | 1.0 adım/sn
+[licao] adım   1900 | kayıp 0.1669 | lr 7.21e-05 |  32.1/90.0 dk | 1.0 adım/sn
+[licao] adım   1950 | kayıp 0.1642 | lr 7.07e-05 |  33.0/90.0 dk | 1.0 adım/sn
+[licao] adım   2000 | kayıp 0.1539 | lr 6.94e-05 |  33.8/90.0 dk | 1.0 adım/sn
+[licao] adım   2050 | kayıp 0.1584 | lr 6.80e-05 |  34.7/90.0 dk | 1.0 adım/sn
+[licao] adım   2100 | kayıp 0.1629 | lr 6.66e-05 |  35.5/90.0 dk | 1.0 adım/sn
+[licao] adım   2150 | kayıp 0.1558 | lr 6.52e-05 |  36.4/90.0 dk | 1.0 adım/sn
+[licao] adım   2200 | kayıp 0.1638 | lr 6.36e-05 |  37.3/90.0 dk | 0.9 adım/sn
+[licao] adım   2250 | kayıp 0.1713 | lr 6.22e-05 |  38.2/90.0 dk | 0.9 adım/sn
+[licao] adım   2300 | kayıp 0.1668 | lr 6.07e-05 |  39.1/90.0 dk | 0.9 adım/sn
+[licao] adım   2350 | kayıp 0.1624 | lr 5.92e-05 |  40.0/90.0 dk | 0.9 adım/sn
+[licao] adım   2400 | kayıp 0.1617 | lr 5.76e-05 |  40.9/90.0 dk | 0.9 adım/sn
+[licao] adım   2450 | kayıp 0.1605 | lr 5.62e-05 |  41.7/90.0 dk | 1.0 adım/sn
+[licao] adım   2500 | kayıp 0.1640 | lr 5.47e-05 |  42.6/90.0 dk | 1.0 adım/sn
+[licao] adım   2550 | kayıp 0.1657 | lr 5.32e-05 |  43.5/90.0 dk | 1.0 adım/sn
+[licao] adım   2600 | kayıp 0.1598 | lr 5.17e-05 |  44.3/90.0 dk | 1.0 adım/sn
+[licao] adım   2650 | kayıp 0.1624 | lr 5.02e-05 |  45.2/90.0 dk | 1.0 adım/sn
+[licao] adım   2700 | kayıp 0.1580 | lr 4.87e-05 |  46.0/90.0 dk | 1.0 adım/sn
+[licao] adım   2750 | kayıp 0.1535 | lr 4.73e-05 |  46.9/90.0 dk | 1.0 adım/sn
+[licao] adım   2800 | kayıp 0.1547 | lr 4.58e-05 |  47.8/90.0 dk | 1.0 adım/sn
+[licao] adım   2850 | kayıp 0.1532 | lr 4.43e-05 |  48.6/90.0 dk | 1.0 adım/sn
+[licao] adım   2900 | kayıp 0.1466 | lr 4.28e-05 |  49.5/90.0 dk | 1.0 adım/sn
+[licao] adım   2950 | kayıp 0.1507 | lr 4.13e-05 |  50.3/90.0 dk | 1.0 adım/sn
+[licao] adım   3000 | kayıp 0.1490 | lr 3.99e-05 |  51.2/90.0 dk | 1.0 adım/sn
+[licao] adım   3050 | kayıp 0.1444 | lr 3.84e-05 |  52.1/90.0 dk | 1.0 adım/sn
+[licao] adım   3100 | kayıp 0.1546 | lr 3.70e-05 |  53.0/90.0 dk | 1.0 adım/sn
+[licao] adım   3150 | kayıp 0.1573 | lr 3.55e-05 |  53.8/90.0 dk | 1.0 adım/sn
+[licao] adım   3200 | kayıp 0.1402 | lr 3.41e-05 |  54.7/90.0 dk | 1.0 adım/sn
+[licao] adım   3250 | kayıp 0.1542 | lr 3.24e-05 |  55.8/90.0 dk | 0.8 adım/sn
+[licao] adım   3300 | kayıp 0.1435 | lr 3.05e-05 |  56.9/90.0 dk | 0.7 adım/sn
+[licao] adım   3350 | kayıp 0.1477 | lr 2.86e-05 |  58.1/90.0 dk | 0.7 adım/sn
+[licao] adım   3400 | kayıp 0.1465 | lr 2.68e-05 |  59.3/90.0 dk | 0.7 adım/sn
+[licao] adım   3450 | kayıp 0.1423 | lr 2.50e-05 |  60.5/90.0 dk | 0.7 adım/sn
+[licao] adım   3500 | kayıp 0.1548 | lr 2.34e-05 |  61.6/90.0 dk | 0.8 adım/sn
+[licao] adım   3550 | kayıp 0.1444 | lr 2.22e-05 |  62.4/90.0 dk | 1.0 adım/sn
+[licao] adım   3600 | kayıp 0.1485 | lr 2.10e-05 |  63.3/90.0 dk | 1.0 adım/sn
+[licao] adım   3650 | kayıp 0.1436 | lr 1.98e-05 |  64.2/90.0 dk | 1.0 adım/sn
+[licao] adım   3700 | kayıp 0.1441 | lr 1.87e-05 |  65.0/90.0 dk | 1.0 adım/sn
+[licao] adım   3750 | kayıp 0.1305 | lr 1.76e-05 |  65.9/90.0 dk | 1.0 adım/sn
+[licao] adım   3800 | kayıp 0.1313 | lr 1.65e-05 |  66.7/90.0 dk | 1.0 adım/sn
+[licao] adım   3850 | kayıp 0.1411 | lr 1.54e-05 |  67.6/90.0 dk | 1.0 adım/sn
+[licao] adım   3900 | kayıp 0.1525 | lr 1.44e-05 |  68.4/90.0 dk | 1.0 adım/sn
+[licao] adım   3950 | kayıp 0.1497 | lr 1.34e-05 |  69.3/90.0 dk | 1.0 adım/sn
+[licao] adım   4000 | kayıp 0.1453 | lr 1.24e-05 |  70.1/90.0 dk | 1.0 adım/sn
+[licao] adım   4050 | kayıp 0.1450 | lr 1.15e-05 |  71.0/90.0 dk | 1.0 adım/sn
+[licao] adım   4100 | kayıp 0.1347 | lr 1.06e-05 |  71.8/90.0 dk | 1.0 adım/sn
+[licao] adım   4150 | kayıp 0.1342 | lr 9.77e-06 |  72.7/90.0 dk | 1.0 adım/sn
+[licao] adım   4200 | kayıp 0.1428 | lr 8.97e-06 |  73.5/90.0 dk | 1.0 adım/sn
+[licao] adım   4250 | kayıp 0.1355 | lr 8.20e-06 |  74.4/90.0 dk | 1.0 adım/sn
+[licao] adım   4300 | kayıp 0.1359 | lr 7.47e-06 |  75.2/90.0 dk | 1.0 adım/sn
+[licao] adım   4350 | kayıp 0.1362 | lr 6.77e-06 |  76.0/90.0 dk | 1.0 adım/sn
+[licao] adım   4400 | kayıp 0.1343 | lr 6.11e-06 |  76.9/90.0 dk | 1.0 adım/sn
+[licao] adım   4450 | kayıp 0.1440 | lr 5.49e-06 |  77.7/90.0 dk | 1.0 adım/sn
+[licao] adım   4500 | kayıp 0.1300 | lr 4.90e-06 |  78.6/90.0 dk | 1.0 adım/sn
+[licao] adım   4550 | kayıp 0.1392 | lr 4.36e-06 |  79.4/90.0 dk | 1.0 adım/sn
+[licao] adım   4600 | kayıp 0.1439 | lr 3.85e-06 |  80.2/90.0 dk | 1.0 adım/sn
+[licao] adım   4650 | kayıp 0.1439 | lr 3.39e-06 |  81.1/90.0 dk | 1.0 adım/sn
+[licao] adım   4700 | kayıp 0.1362 | lr 2.96e-06 |  81.9/90.0 dk | 1.0 adım/sn
+[licao] adım   4750 | kayıp 0.1352 | lr 2.58e-06 |  82.8/90.0 dk | 1.0 adım/sn
+[licao] adım   4800 | kayıp 0.1420 | lr 2.23e-06 |  83.6/90.0 dk | 1.0 adım/sn
+[licao] adım   4850 | kayıp 0.1441 | lr 1.93e-06 |  84.4/90.0 dk | 1.0 adım/sn
+[licao] adım   4900 | kayıp 0.1377 | lr 1.67e-06 |  85.3/90.0 dk | 1.0 adım/sn
+[licao] adım   4950 | kayıp 0.1377 | lr 1.45e-06 |  86.1/90.0 dk | 1.0 adım/sn
+[licao] adım   5000 | kayıp 0.1376 | lr 1.28e-06 |  87.0/90.0 dk | 1.0 adım/sn
+[licao] adım   5050 | kayıp 0.1434 | lr 1.15e-06 |  87.8/90.0 dk | 1.0 adım/sn
+[licao] adım   5100 | kayıp 0.1462 | lr 1.06e-06 |  88.7/90.0 dk | 1.0 adım/sn
+[licao] adım   5150 | kayıp 0.1392 | lr 1.01e-06 |  89.5/90.0 dk | 1.0 adım/sn
+[licao] bitti: 5180 adım.
+[licao_yansima_1019] değerlendirme: {'n': 12, 'psnr_girdi': 18.47, 'psnr_cikti': 22.13, 'iyilesen_oran': 1.0}
+[licao_tta_yansima_1019] değerlendirme: {'n': 12, 'psnr_girdi': 18.47, 'psnr_cikti': 20.73, 'iyilesen_oran': 1.0}
+[licao_yansima_0917] değerlendirme: {'n': 11, 'psnr_girdi': 19.6, 'psnr_cikti': 19.75, 'iyilesen_oran': 0.91}
+[licao_tta_yansima_0917] değerlendirme: {'n': 11, 'psnr_girdi': 19.6, 'psnr_cikti': 19.45, 'iyilesen_oran': 0.36}
+[licao_yansima_openrr] değerlendirme: {'n': 300, 'psnr_girdi': 29.26, 'psnr_cikti': 27.2, 'iyilesen_oran': 0.41}
+[licao_tta_yansima_openrr] değerlendirme: {'n': 300, 'psnr_girdi': 29.26, 'psnr_cikti': 27.8, 'iyilesen_oran': 0.48}
+===== licao tamam (92.4 dk) =====
+
+##### eğitim başladı 2026-12-18 13:56 modeller: ['siniflandirici']
+
+===== siniflandirici =====
+[siniflandirici] gruplar: {'qian_kirli': 861, 'qian_temiz': 861, 'he_kirli': 1247, 'he_temiz': 422, 'wang_kirli': 970, 'wang_temiz': 970, 'sidl_water': 10752, 'sidl_scratch': 10752, 'sidl_dust': 10752, 'sidl_finger': 10752, 'sidl_clean': 10704, 'sidl_temiz': 53712, 'yansima_kirli': 713, 'yansima_temiz': 713, 'yansima_sentetik_kirli': 9061, 'yansima_sentetik_temiz': 3504, 'openrr_kirli': 5000, 'openrr_temiz': 5000}
+[siniflandirici] eğitim başladı: 136746 çift, bütçe 20.0 dk, cihaz cuda
+[siniflandirici] adım     50 | kayıp 0.3173 | lr 2.99e-04 |   0.8/20.0 dk | 1.1 adım/sn
+[siniflandirici] adım    100 | kayıp 0.2415 | lr 2.97e-04 |   1.3/20.0 dk | 1.7 adım/sn
+[siniflandirici] adım    150 | kayıp 0.2216 | lr 2.94e-04 |   1.8/20.0 dk | 1.7 adım/sn
+[siniflandirici] adım    200 | kayıp 0.2192 | lr 2.91e-04 |   2.3/20.0 dk | 1.7 adım/sn
+[siniflandirici] adım    250 | kayıp 0.2049 | lr 2.86e-04 |   2.8/20.0 dk | 1.7 adım/sn
+[siniflandirici] adım    300 | kayıp 0.2020 | lr 2.81e-04 |   3.2/20.0 dk | 1.8 adım/sn
+[siniflandirici] adım    350 | kayıp 0.1997 | lr 2.75e-04 |   3.7/20.0 dk | 1.7 adım/sn
+[siniflandirici] adım    400 | kayıp 0.1907 | lr 2.68e-04 |   4.2/20.0 dk | 1.6 adım/sn
+[siniflandirici] adım    450 | kayıp 0.1968 | lr 2.60e-04 |   4.7/20.0 dk | 1.7 adım/sn
+[siniflandirici] adım    500 | kayıp 0.1828 | lr 2.53e-04 |   5.2/20.0 dk | 1.7 adım/sn
+
+##### eğitim başladı 2026-12-18 15:23 modeller: ['siniflandirici']
+
+===== siniflandirici =====
+[siniflandirici] gruplar: {'qian_kirli': 861, 'qian_temiz': 861, 'he_kirli': 1247, 'he_temiz': 422, 'wang_kirli': 970, 'wang_temiz': 970, 'sidl_water': 10752, 'sidl_scratch': 10752, 'sidl_dust': 10752, 'sidl_finger': 10752, 'sidl_clean': 10704, 'sidl_temiz': 53712, 'yansima_kirli': 713, 'yansima_temiz': 713, 'yansima_sentetik_kirli': 9061, 'yansima_sentetik_temiz': 3504, 'openrr_kirli': 5000, 'openrr_temiz': 5000}
+[siniflandirici] eğitim başladı: 136746 çift, bütçe 20.0 dk, cihaz cuda
+[siniflandirici] adım     50 | kayıp 0.3252 | lr 3.00e-04 |   0.3/20.0 dk | 2.4 adım/sn
+[siniflandirici] adım    100 | kayıp 0.2355 | lr 2.99e-04 |   0.6/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım    150 | kayıp 0.2208 | lr 2.99e-04 |   0.8/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım    200 | kayıp 0.2085 | lr 2.98e-04 |   1.0/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım    250 | kayıp 0.2056 | lr 2.97e-04 |   1.2/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım    300 | kayıp 0.2065 | lr 2.96e-04 |   1.4/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım    350 | kayıp 0.1996 | lr 2.95e-04 |   1.6/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım    400 | kayıp 0.2039 | lr 2.94e-04 |   1.9/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım    450 | kayıp 0.2022 | lr 2.92e-04 |   2.1/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım    500 | kayıp 0.1919 | lr 2.91e-04 |   2.3/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım    550 | kayıp 0.1883 | lr 2.89e-04 |   2.5/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım    600 | kayıp 0.1900 | lr 2.87e-04 |   2.7/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım    650 | kayıp 0.1873 | lr 2.85e-04 |   2.9/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım    700 | kayıp 0.1874 | lr 2.82e-04 |   3.1/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım    750 | kayıp 0.1857 | lr 2.80e-04 |   3.3/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım    800 | kayıp 0.1871 | lr 2.77e-04 |   3.6/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım    850 | kayıp 0.1804 | lr 2.75e-04 |   3.8/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım    900 | kayıp 0.1721 | lr 2.71e-04 |   4.0/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım    950 | kayıp 0.1685 | lr 2.69e-04 |   4.2/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   1000 | kayıp 0.1793 | lr 2.65e-04 |   4.4/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   1050 | kayıp 0.1687 | lr 2.62e-04 |   4.6/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1100 | kayıp 0.1683 | lr 2.59e-04 |   4.9/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1150 | kayıp 0.1802 | lr 2.55e-04 |   5.1/20.0 dk | 3.6 adım/sn
+[siniflandirici] adım   1200 | kayıp 0.1611 | lr 2.51e-04 |   5.3/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   1250 | kayıp 0.1690 | lr 2.47e-04 |   5.5/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   1300 | kayıp 0.1707 | lr 2.43e-04 |   5.7/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1350 | kayıp 0.1695 | lr 2.39e-04 |   6.0/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   1400 | kayıp 0.1586 | lr 2.35e-04 |   6.2/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1450 | kayıp 0.1652 | lr 2.31e-04 |   6.4/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1500 | kayıp 0.1612 | lr 2.26e-04 |   6.6/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1550 | kayıp 0.1586 | lr 2.22e-04 |   6.8/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   1600 | kayıp 0.1648 | lr 2.17e-04 |   7.0/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1650 | kayıp 0.1621 | lr 2.13e-04 |   7.3/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   1700 | kayıp 0.1619 | lr 2.08e-04 |   7.5/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   1750 | kayıp 0.1624 | lr 2.04e-04 |   7.7/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1800 | kayıp 0.1623 | lr 1.99e-04 |   7.9/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1850 | kayıp 0.1476 | lr 1.94e-04 |   8.1/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   1900 | kayıp 0.1526 | lr 1.89e-04 |   8.3/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   1950 | kayıp 0.1548 | lr 1.84e-04 |   8.6/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   2000 | kayıp 0.1524 | lr 1.79e-04 |   8.8/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   2050 | kayıp 0.1587 | lr 1.74e-04 |   9.0/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   2100 | kayıp 0.1551 | lr 1.69e-04 |   9.2/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   2150 | kayıp 0.1514 | lr 1.63e-04 |   9.5/20.0 dk | 3.5 adım/sn
+[siniflandirici] adım   2200 | kayıp 0.1511 | lr 1.58e-04 |   9.7/20.0 dk | 3.6 adım/sn
+[siniflandirici] adım   2250 | kayıp 0.1442 | lr 1.52e-04 |   9.9/20.0 dk | 3.6 adım/sn
+[siniflandirici] adım   2300 | kayıp 0.1431 | lr 1.47e-04 |  10.2/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   2350 | kayıp 0.1463 | lr 1.42e-04 |  10.4/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   2400 | kayıp 0.1436 | lr 1.36e-04 |  10.6/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   2450 | kayıp 0.1470 | lr 1.31e-04 |  10.8/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   2500 | kayıp 0.1441 | lr 1.26e-04 |  11.1/20.0 dk | 3.5 adım/sn
+[siniflandirici] adım   2550 | kayıp 0.1412 | lr 1.20e-04 |  11.3/20.0 dk | 3.6 adım/sn
+[siniflandirici] adım   2600 | kayıp 0.1471 | lr 1.15e-04 |  11.6/20.0 dk | 3.4 adım/sn
+[siniflandirici] adım   2650 | kayıp 0.1353 | lr 1.09e-04 |  11.8/20.0 dk | 3.4 adım/sn
+[siniflandirici] adım   2700 | kayıp 0.1394 | lr 1.04e-04 |  12.0/20.0 dk | 3.5 adım/sn
+[siniflandirici] adım   2750 | kayıp 0.1381 | lr 9.86e-05 |  12.3/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   2800 | kayıp 0.1395 | lr 9.33e-05 |  12.5/20.0 dk | 3.4 adım/sn
+[siniflandirici] adım   2850 | kayıp 0.1382 | lr 8.86e-05 |  12.7/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   2900 | kayıp 0.1388 | lr 8.38e-05 |  12.9/20.0 dk | 3.6 adım/sn
+[siniflandirici] adım   2950 | kayıp 0.1351 | lr 7.93e-05 |  13.2/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   3000 | kayıp 0.1383 | lr 7.47e-05 |  13.4/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   3050 | kayıp 0.1365 | lr 7.03e-05 |  13.6/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   3100 | kayıp 0.1402 | lr 6.59e-05 |  13.8/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   3150 | kayıp 0.1331 | lr 6.17e-05 |  14.1/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   3200 | kayıp 0.1333 | lr 5.76e-05 |  14.3/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   3250 | kayıp 0.1304 | lr 5.36e-05 |  14.5/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   3300 | kayıp 0.1338 | lr 4.98e-05 |  14.7/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   3350 | kayıp 0.1272 | lr 4.62e-05 |  14.9/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   3400 | kayıp 0.1320 | lr 4.26e-05 |  15.1/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   3450 | kayıp 0.1285 | lr 3.90e-05 |  15.4/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   3500 | kayıp 0.1287 | lr 3.58e-05 |  15.6/20.0 dk | 4.0 adım/sn
+[siniflandirici] adım   3550 | kayıp 0.1260 | lr 3.25e-05 |  15.8/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   3600 | kayıp 0.1246 | lr 2.95e-05 |  16.0/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   3650 | kayıp 0.1343 | lr 2.66e-05 |  16.2/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   3700 | kayıp 0.1319 | lr 2.37e-05 |  16.4/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   3750 | kayıp 0.1241 | lr 2.10e-05 |  16.7/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   3800 | kayıp 0.1295 | lr 1.85e-05 |  16.9/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   3850 | kayıp 0.1369 | lr 1.62e-05 |  17.1/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   3900 | kayıp 0.1257 | lr 1.39e-05 |  17.3/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   3950 | kayıp 0.1309 | lr 1.19e-05 |  17.6/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   4000 | kayıp 0.1256 | lr 1.01e-05 |  17.8/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   4050 | kayıp 0.1247 | lr 8.37e-06 |  18.0/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   4100 | kayıp 0.1160 | lr 6.83e-06 |  18.2/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   4150 | kayıp 0.1275 | lr 5.45e-06 |  18.4/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   4200 | kayıp 0.1266 | lr 4.30e-06 |  18.7/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   4250 | kayıp 0.1255 | lr 3.33e-06 |  18.9/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   4300 | kayıp 0.1283 | lr 2.49e-06 |  19.1/20.0 dk | 3.7 adım/sn
+[siniflandirici] adım   4350 | kayıp 0.1298 | lr 1.85e-06 |  19.3/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   4400 | kayıp 0.1185 | lr 1.39e-06 |  19.5/20.0 dk | 3.9 adım/sn
+[siniflandirici] adım   4450 | kayıp 0.1236 | lr 1.11e-06 |  19.8/20.0 dk | 3.8 adım/sn
+[siniflandirici] adım   4500 | kayıp 0.1260 | lr 1.00e-06 |  20.0/20.0 dk | 3.7 adım/sn
+[siniflandirici] bitti: 4504 adım.
+[siniflandirici] değerlendirme (AUC): {'damla': 0.936, 'bugu': 1.0, 'cizik': 0.893, 'leke': 0.952, 'yansima': 0.942, 'temiz_kirli_dogruluk': 0.775, 'n': 1864}
+===== siniflandirici tamam (21.2 dk) =====
+
+##### eğitim başladı 2026-12-18 22:41 modeller: ['lanet']
+
+===== lanet =====
+[lanet] berkeley: 89 çift
+[lanet] nature: 200 çift
+[lanet] tinted_gercek: 713 çift
+[lanet] tinted_sentetik: 9061 çift
+[lanet] openrr: 5000 çift
+[lanet] Pascal VOC: 17125 görüntü (sentetik üretim)
+[lanet] eğitim başladı: 8000 çift, bütçe 90.0 dk, cihaz cuda
+[lanet] adım     50 | kayıp 1.1431 | lr 9.99e-05 |   1.5/90.0 dk | 0.5 adım/sn
+[lanet] adım    100 | kayıp 1.0846 | lr 9.98e-05 |   2.4/90.0 dk | 0.9 adım/sn
+[lanet] adım    150 | kayıp 1.0632 | lr 9.97e-05 |   3.3/90.0 dk | 1.0 adım/sn
+[lanet] adım    200 | kayıp 1.0696 | lr 9.95e-05 |   4.2/90.0 dk | 0.9 adım/sn
+[lanet] adım    250 | kayıp 1.0727 | lr 9.92e-05 |   5.1/90.0 dk | 0.9 adım/sn
+[lanet] adım    300 | kayıp 1.0695 | lr 9.89e-05 |   6.0/90.0 dk | 0.9 adım/sn
+[lanet] adım    350 | kayıp 1.0087 | lr 9.86e-05 |   6.8/90.0 dk | 0.9 adım/sn
+[lanet] adım    400 | kayıp 1.0218 | lr 9.82e-05 |   7.7/90.0 dk | 0.9 adım/sn
+[lanet] adım    450 | kayıp 1.0520 | lr 9.78e-05 |   8.6/90.0 dk | 0.9 adım/sn
+[lanet] adım    500 | kayıp 1.0322 | lr 9.73e-05 |   9.5/90.0 dk | 0.9 adım/sn
+[lanet] adım    550 | kayıp 1.0703 | lr 9.68e-05 |  10.4/90.0 dk | 0.9 adım/sn
+[lanet] adım    600 | kayıp 1.0304 | lr 9.62e-05 |  11.3/90.0 dk | 0.9 adım/sn
+[lanet] adım    650 | kayıp 1.0152 | lr 9.56e-05 |  12.1/90.0 dk | 1.0 adım/sn
+[lanet] adım    700 | kayıp 0.9730 | lr 9.50e-05 |  13.0/90.0 dk | 0.9 adım/sn
+[lanet] adım    750 | kayıp 0.9621 | lr 9.43e-05 |  13.9/90.0 dk | 0.9 adım/sn
+[lanet] adım    800 | kayıp 1.0486 | lr 9.36e-05 |  14.8/90.0 dk | 1.0 adım/sn
+[lanet] adım    850 | kayıp 1.0198 | lr 9.28e-05 |  15.7/90.0 dk | 0.9 adım/sn
+[lanet] adım    900 | kayıp 1.0079 | lr 9.20e-05 |  16.5/90.0 dk | 0.9 adım/sn
+[lanet] adım    950 | kayıp 0.9980 | lr 9.12e-05 |  17.4/90.0 dk | 0.9 adım/sn
+[lanet] adım   1000 | kayıp 0.9641 | lr 9.03e-05 |  18.3/90.0 dk | 0.9 adım/sn
+[lanet] adım   1050 | kayıp 0.9393 | lr 8.93e-05 |  19.2/90.0 dk | 0.9 adım/sn
+[lanet] adım   1100 | kayıp 0.9660 | lr 8.84e-05 |  20.1/90.0 dk | 0.9 adım/sn
+[lanet] adım   1150 | kayıp 1.0199 | lr 8.74e-05 |  20.9/90.0 dk | 0.9 adım/sn
+[lanet] adım   1200 | kayıp 0.9741 | lr 8.64e-05 |  21.8/90.0 dk | 0.9 adım/sn
+[lanet] adım   1250 | kayıp 0.9935 | lr 8.53e-05 |  22.7/90.0 dk | 0.9 adım/sn
+[lanet] adım   1300 | kayıp 0.9833 | lr 8.42e-05 |  23.6/90.0 dk | 0.9 adım/sn
+[lanet] adım   1350 | kayıp 0.9895 | lr 8.36e-05 |  24.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   1400 | kayıp 0.9802 | lr 8.30e-05 |  24.5/90.0 dk | 1.9 adım/sn
+[lanet] adım   1450 | kayıp 0.9989 | lr 8.24e-05 |  24.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   1500 | kayıp 0.9738 | lr 8.19e-05 |  25.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   1550 | kayıp 0.9467 | lr 8.13e-05 |  25.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   1600 | kayıp 0.9652 | lr 8.07e-05 |  26.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   1650 | kayıp 0.9867 | lr 8.01e-05 |  26.7/90.0 dk | 1.9 adım/sn
+[lanet] adım   1700 | kayıp 0.9853 | lr 7.94e-05 |  27.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   1750 | kayıp 0.9786 | lr 7.88e-05 |  27.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   1800 | kayıp 1.0291 | lr 7.82e-05 |  28.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   1850 | kayıp 0.9654 | lr 7.75e-05 |  28.5/90.0 dk | 1.9 adım/sn
+[lanet] adım   1900 | kayıp 0.9610 | lr 7.69e-05 |  28.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   1950 | kayıp 1.0623 | lr 7.62e-05 |  29.3/90.0 dk | 1.9 adım/sn
+[lanet] adım   2000 | kayıp 1.0057 | lr 7.56e-05 |  29.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   2050 | kayıp 0.9882 | lr 7.49e-05 |  30.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   2100 | kayıp 0.9559 | lr 7.42e-05 |  30.7/90.0 dk | 1.9 adım/sn
+[lanet] adım   2150 | kayıp 0.9248 | lr 7.36e-05 |  31.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   2200 | kayıp 1.0114 | lr 7.29e-05 |  31.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   2250 | kayıp 0.9936 | lr 7.22e-05 |  32.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   2300 | kayıp 0.9835 | lr 7.15e-05 |  32.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   2350 | kayıp 0.9575 | lr 7.08e-05 |  32.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   2400 | kayıp 0.9862 | lr 7.01e-05 |  33.3/90.0 dk | 1.9 adım/sn
+[lanet] adım   2450 | kayıp 0.9914 | lr 6.94e-05 |  33.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   2500 | kayıp 1.0170 | lr 6.87e-05 |  34.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   2550 | kayıp 0.9919 | lr 6.80e-05 |  34.7/90.0 dk | 1.9 adım/sn
+[lanet] adım   2600 | kayıp 0.9591 | lr 6.73e-05 |  35.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   2650 | kayıp 0.9917 | lr 6.65e-05 |  35.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   2700 | kayıp 0.9629 | lr 6.58e-05 |  36.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   2750 | kayıp 0.9557 | lr 6.51e-05 |  36.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   2800 | kayıp 0.9486 | lr 6.44e-05 |  36.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   2850 | kayıp 0.9777 | lr 6.36e-05 |  37.3/90.0 dk | 1.9 adım/sn
+[lanet] adım   2900 | kayıp 0.9215 | lr 6.29e-05 |  37.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   2950 | kayıp 0.8997 | lr 6.21e-05 |  38.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   3000 | kayıp 0.9912 | lr 6.14e-05 |  38.7/90.0 dk | 1.9 adım/sn
+[lanet] adım   3050 | kayıp 0.9743 | lr 6.06e-05 |  39.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   3100 | kayıp 0.9628 | lr 5.99e-05 |  39.5/90.0 dk | 1.9 adım/sn
+[lanet] adım   3150 | kayıp 0.9220 | lr 5.91e-05 |  40.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   3200 | kayıp 0.9695 | lr 5.84e-05 |  40.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   3250 | kayıp 0.9657 | lr 5.76e-05 |  40.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   3300 | kayıp 0.9225 | lr 5.69e-05 |  41.3/90.0 dk | 1.9 adım/sn
+[lanet] adım   3350 | kayıp 0.9661 | lr 5.61e-05 |  41.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   3400 | kayıp 0.9625 | lr 5.54e-05 |  42.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   3450 | kayıp 0.9777 | lr 5.46e-05 |  42.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   3500 | kayıp 0.9210 | lr 5.38e-05 |  43.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   3550 | kayıp 0.9351 | lr 5.31e-05 |  43.5/90.0 dk | 1.9 adım/sn
+[lanet] adım   3600 | kayıp 0.9469 | lr 5.23e-05 |  44.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   3650 | kayıp 0.9491 | lr 5.15e-05 |  44.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   3700 | kayıp 1.0031 | lr 5.08e-05 |  44.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   3750 | kayıp 1.0149 | lr 5.00e-05 |  45.3/90.0 dk | 1.9 adım/sn
+[lanet] adım   3800 | kayıp 0.9686 | lr 4.92e-05 |  45.7/90.0 dk | 1.9 adım/sn
+[lanet] adım   3850 | kayıp 0.9354 | lr 4.85e-05 |  46.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   3900 | kayıp 0.9509 | lr 4.77e-05 |  46.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   3950 | kayıp 0.9593 | lr 4.70e-05 |  47.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   4000 | kayıp 0.9951 | lr 4.62e-05 |  47.5/90.0 dk | 1.9 adım/sn
+[lanet] adım   4050 | kayıp 0.9246 | lr 4.54e-05 |  47.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   4100 | kayıp 0.9635 | lr 4.47e-05 |  48.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   4150 | kayıp 0.9638 | lr 4.39e-05 |  48.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   4200 | kayıp 0.9840 | lr 4.32e-05 |  49.3/90.0 dk | 1.9 adım/sn
+[lanet] adım   4250 | kayıp 0.9510 | lr 4.24e-05 |  49.7/90.0 dk | 1.9 adım/sn
+[lanet] adım   4300 | kayıp 0.9464 | lr 4.16e-05 |  50.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   4350 | kayıp 0.9177 | lr 4.09e-05 |  50.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   4400 | kayıp 0.9131 | lr 4.01e-05 |  51.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   4450 | kayıp 0.9272 | lr 3.94e-05 |  51.5/90.0 dk | 1.9 adım/sn
+[lanet] adım   4500 | kayıp 0.9376 | lr 3.87e-05 |  51.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   4550 | kayıp 0.9435 | lr 3.79e-05 |  52.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   4600 | kayıp 0.9249 | lr 3.72e-05 |  52.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   4650 | kayıp 0.9817 | lr 3.64e-05 |  53.3/90.0 dk | 1.9 adım/sn
+[lanet] adım   4700 | kayıp 0.9795 | lr 3.57e-05 |  53.7/90.0 dk | 1.9 adım/sn
+[lanet] adım   4750 | kayıp 0.9243 | lr 3.50e-05 |  54.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   4800 | kayıp 0.9673 | lr 3.43e-05 |  54.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   4850 | kayıp 0.9785 | lr 3.35e-05 |  55.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   4900 | kayıp 0.9723 | lr 3.28e-05 |  55.5/90.0 dk | 1.9 adım/sn
+[lanet] adım   4950 | kayıp 0.9772 | lr 3.21e-05 |  55.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   5000 | kayıp 0.9279 | lr 3.14e-05 |  56.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   5050 | kayıp 0.9726 | lr 3.07e-05 |  56.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   5100 | kayıp 0.8910 | lr 3.00e-05 |  57.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   5150 | kayıp 0.9230 | lr 2.93e-05 |  57.7/90.0 dk | 1.9 adım/sn
+[lanet] adım   5200 | kayıp 0.9493 | lr 2.86e-05 |  58.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   5250 | kayıp 0.9308 | lr 2.79e-05 |  58.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   5300 | kayıp 0.9593 | lr 2.73e-05 |  59.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   5350 | kayıp 0.9282 | lr 2.66e-05 |  59.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   5400 | kayıp 0.9207 | lr 2.59e-05 |  59.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   5450 | kayıp 0.9380 | lr 2.53e-05 |  60.3/90.0 dk | 1.9 adım/sn
+[lanet] adım   5500 | kayıp 0.9392 | lr 2.46e-05 |  60.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   5550 | kayıp 0.9978 | lr 2.40e-05 |  61.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   5600 | kayıp 0.9165 | lr 2.33e-05 |  61.7/90.0 dk | 1.9 adım/sn
+[lanet] adım   5650 | kayıp 0.9125 | lr 2.27e-05 |  62.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   5700 | kayıp 0.9689 | lr 2.21e-05 |  62.5/90.0 dk | 1.9 adım/sn
+[lanet] adım   5750 | kayıp 0.9271 | lr 2.14e-05 |  63.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   5800 | kayıp 0.9561 | lr 2.08e-05 |  63.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   5850 | kayıp 0.9441 | lr 2.02e-05 |  63.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   5900 | kayıp 0.8877 | lr 1.96e-05 |  64.3/90.0 dk | 1.9 adım/sn
+[lanet] adım   5950 | kayıp 0.9234 | lr 1.90e-05 |  64.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   6000 | kayıp 0.9389 | lr 1.84e-05 |  65.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   6050 | kayıp 0.9121 | lr 1.79e-05 |  65.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   6100 | kayıp 0.9656 | lr 1.73e-05 |  66.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   6150 | kayıp 0.9837 | lr 1.67e-05 |  66.5/90.0 dk | 1.9 adım/sn
+[lanet] adım   6200 | kayıp 0.9180 | lr 1.62e-05 |  67.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   6250 | kayıp 0.9154 | lr 1.56e-05 |  67.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   6300 | kayıp 0.9130 | lr 1.51e-05 |  67.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   6350 | kayıp 0.9824 | lr 1.45e-05 |  68.3/90.0 dk | 1.9 adım/sn
+[lanet] adım   6400 | kayıp 0.9097 | lr 1.40e-05 |  68.7/90.0 dk | 1.9 adım/sn
+[lanet] adım   6450 | kayıp 0.9277 | lr 1.35e-05 |  69.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   6500 | kayıp 0.9235 | lr 1.30e-05 |  69.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   6550 | kayıp 0.9534 | lr 1.25e-05 |  70.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   6600 | kayıp 0.9451 | lr 1.20e-05 |  70.5/90.0 dk | 1.9 adım/sn
+[lanet] adım   6650 | kayıp 0.9672 | lr 1.15e-05 |  71.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   6700 | kayıp 0.9386 | lr 1.11e-05 |  71.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   6750 | kayıp 0.9849 | lr 1.06e-05 |  71.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   6800 | kayıp 0.9541 | lr 1.02e-05 |  72.3/90.0 dk | 1.9 adım/sn
+[lanet] adım   6850 | kayıp 0.9632 | lr 9.74e-06 |  72.7/90.0 dk | 1.9 adım/sn
+[lanet] adım   6900 | kayıp 0.9704 | lr 9.31e-06 |  73.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   6950 | kayıp 0.9214 | lr 8.89e-06 |  73.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   7000 | kayıp 0.9425 | lr 8.48e-06 |  74.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   7050 | kayıp 0.9365 | lr 8.08e-06 |  74.5/90.0 dk | 1.9 adım/sn
+[lanet] adım   7100 | kayıp 0.9841 | lr 7.69e-06 |  74.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   7150 | kayıp 0.9572 | lr 7.31e-06 |  75.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   7200 | kayıp 0.9259 | lr 6.95e-06 |  75.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   7250 | kayıp 0.9603 | lr 6.59e-06 |  76.3/90.0 dk | 1.9 adım/sn
+[lanet] adım   7300 | kayıp 0.9936 | lr 6.24e-06 |  76.7/90.0 dk | 1.9 adım/sn
+[lanet] adım   7350 | kayıp 0.9257 | lr 5.90e-06 |  77.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   7400 | kayıp 0.9348 | lr 5.58e-06 |  77.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   7450 | kayıp 0.9342 | lr 5.26e-06 |  78.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   7500 | kayıp 0.9317 | lr 4.96e-06 |  78.5/90.0 dk | 1.9 adım/sn
+[lanet] adım   7550 | kayıp 0.8964 | lr 4.66e-06 |  78.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   7600 | kayıp 0.9005 | lr 4.38e-06 |  79.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   7650 | kayıp 0.9112 | lr 4.11e-06 |  79.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   7700 | kayıp 0.9323 | lr 3.85e-06 |  80.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   7750 | kayıp 0.9405 | lr 3.60e-06 |  80.7/90.0 dk | 1.9 adım/sn
+[lanet] adım   7800 | kayıp 0.9211 | lr 3.36e-06 |  81.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   7850 | kayıp 0.9224 | lr 3.13e-06 |  81.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   7900 | kayıp 0.9222 | lr 2.91e-06 |  82.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   7950 | kayıp 0.9082 | lr 2.71e-06 |  82.5/90.0 dk | 1.9 adım/sn
+[lanet] adım   8000 | kayıp 0.9407 | lr 2.52e-06 |  82.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   8050 | kayıp 0.9545 | lr 2.33e-06 |  83.3/90.0 dk | 1.9 adım/sn
+[lanet] adım   8100 | kayıp 0.9166 | lr 2.16e-06 |  83.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   8150 | kayıp 0.9274 | lr 2.00e-06 |  84.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   8200 | kayıp 0.9208 | lr 1.86e-06 |  84.7/90.0 dk | 1.9 adım/sn
+[lanet] adım   8250 | kayıp 0.9492 | lr 1.72e-06 |  85.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   8300 | kayıp 0.9487 | lr 1.60e-06 |  85.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   8350 | kayıp 0.9277 | lr 1.48e-06 |  86.0/90.0 dk | 1.9 adım/sn
+[lanet] adım   8400 | kayıp 0.9468 | lr 1.38e-06 |  86.4/90.0 dk | 1.9 adım/sn
+[lanet] adım   8450 | kayıp 0.9222 | lr 1.29e-06 |  86.9/90.0 dk | 1.9 adım/sn
+[lanet] adım   8500 | kayıp 0.9288 | lr 1.22e-06 |  87.3/90.0 dk | 1.9 adım/sn
+[lanet] adım   8550 | kayıp 0.9676 | lr 1.15e-06 |  87.8/90.0 dk | 1.9 adım/sn
+[lanet] adım   8600 | kayıp 0.9239 | lr 1.10e-06 |  88.2/90.0 dk | 1.9 adım/sn
+[lanet] adım   8650 | kayıp 0.9396 | lr 1.06e-06 |  88.6/90.0 dk | 1.9 adım/sn
+[lanet] adım   8700 | kayıp 1.0089 | lr 1.03e-06 |  89.1/90.0 dk | 1.9 adım/sn
+[lanet] adım   8750 | kayıp 0.9523 | lr 1.01e-06 |  89.5/90.0 dk | 1.9 adım/sn
+[lanet] adım   8800 | kayıp 0.9877 | lr 1.00e-06 |  90.0/90.0 dk | 1.9 adım/sn
+[lanet] bitti: 8803 adım.
+[lanet_yansima_1019] değerlendirme: {'n': 12, 'psnr_girdi': 18.47, 'psnr_cikti': 23.79, 'iyilesen_oran': 1.0}
+[lanet_yansima_0917] değerlendirme: {'n': 11, 'psnr_girdi': 19.6, 'psnr_cikti': 21.0, 'iyilesen_oran': 1.0}
+[lanet_yansima_openrr] değerlendirme: {'n': 300, 'psnr_girdi': 29.26, 'psnr_cikti': 30.51, 'iyilesen_oran': 0.74}
+[lanet_berkeley_real20] değerlendirme: {'n': 20, 'psnr_girdi': 18.92, 'psnr_cikti': 22.96, 'iyilesen_oran': 0.85}
+[lanet_nature20] değerlendirme: {'n': 16, 'psnr_girdi': 21.43, 'psnr_cikti': 25.38, 'iyilesen_oran': 0.94}
+[lanet_sir2_postcard] değerlendirme: {'n': 199, 'psnr_girdi': 20.94, 'psnr_cikti': 24.01, 'iyilesen_oran': 0.98}
+[lanet_sir2_solidobject] değerlendirme: {'n': 200, 'psnr_girdi': 23.62, 'psnr_cikti': 24.36, 'iyilesen_oran': 0.78}
+[lanet_sir2_wild] değerlendirme: {'n': 101, 'psnr_girdi': 24.62, 'psnr_cikti': 25.34, 'iyilesen_oran': 0.79}
+===== lanet tamam (115.7 dk) =====

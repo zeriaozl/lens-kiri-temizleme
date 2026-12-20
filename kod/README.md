@@ -66,7 +66,9 @@ python test_sentetik.py
 | `derin/hao.py` | Hao 2019: damla tespiti (RDN) → onarım (3RN, RGB + kenar) → iyileştirme (RFN); Qian2018 ile eğitilir |
 | `derin/he.py` | He 2022: FFA-Net + IPA dikkat bloğu, MAE + 0.04·algısal kayıp; He2022 ile eğitilir |
 | `derin/nafnet.py` | SIDL kıyaslamasındaki NAFNet; SIDL (tüm kir türleri) + Wang2023 ile eğitilir |
-| `derin/siniflandirici.py` | Kir türü sınıflandırıcısı (ResNet-18, çok etiketli: damla, buğu, çizik, leke) |
+| `derin/lanet.py` | Dong ve ark. 2021 LANet: Laplace özelliklerinden yansıma güven haritası C, 3 adımlı tekrarlı ayrıştırma; yazarların ağırlıklarından Berkeley, Nature, TintedGlass-RDT, OpenRR-5k gerçek çiftleri ve Pascal VOC'tan sentetik yansımalarla ince ayar. Uygulamadaki yansıma yöntemi |
+| `derin/licao.py` | Li ve Cao 2025 (denendi, LANet'in gerisinde kaldığı için uygulamadan çıkarıldı; `lanet.py` bazı yardımcılarını kullanır) |
+| `derin/siniflandirici.py` | Kir türü sınıflandırıcısı (ResNet-18, çok etiketli: damla, buğu, çizik, leke, yansıma) |
 | `egit.py` | Hepsini sırayla eğitir |
 | `uygulama/` | Demo web uygulaması (`sunucu.py`, `yontemler.py`, `arayuz.html`) |
 
@@ -78,7 +80,7 @@ uzun paket yolunda 260 karakter sınırına takılabilir; bu durumda sanal ortam
 ```powershell
 python egit.py
 ```
-- Süreler: hao 25+35+15 dk, he 120 dk, nafnet 150 dk, sınıflandırıcı 20 dk (toplam ~6 saat + değerlendirme).
+- Süreler: hao 25+35+15 dk, he 120 dk, nafnet 150 dk, lanet 90 dk (`python egit.py lanet`; yazarların ağırlıkları `lanet_dong2021_hazir.pth` gerekir), sınıflandırıcı 20 dk (toplam ~7,5 saat + değerlendirme).
 - Yarıda kesilirse aynı komut kaldığı yerden devam eder, bitmiş modeller atlanır.
 - Ağırlıklar ve test sonuçları: `derin/agirliklar/` (`rapor.json`).
 - `egit.py --deneme`: her model ~20 sn, ayrı klasöre; yalnızca kodun çalıştığını sınamak için.
@@ -95,6 +97,9 @@ Kamera profili (.npz) ya da farklı diyaframlı ek çekimler verilirse Gu 2009 y
 - He 2022: 6 grup × 19 blok yerine 3 × 10 (6 GB GPU ve süre için).
 - NAFNet: orijinal NAFNet-32'den küçük (enc [1,1,2,4], orta 6); SIDL makalesindeki gibi her tür için ayrı değil, tek model.
 - Hao 2019: sentetik Cityscapes verisi yerine Qian gerçek verisi, kaba maske |damlalı − temiz| > 30 ile (makalenin gerçek veri deneyindeki gibi).
+- Dong 2021 LANet: makaledeki 60 dönemlik sıfırdan eğitim yerine yazarların ağırlıklarından 90 dk ince ayar; VGG-19 yerine VGG-16 algısal kayıp; çekişmeli kayıp yok. Çıktı biraz bulanık; daha keskin işleme denendi, gerçek fotoğraflarda yansımayı kaldırmadığı için geri alındı.
+- Li ve Cao 2025 (çıkarıldı): makale tüm örtücüleri (kir, damla, yansıma) tek modelle kaldırır; bu projede yalnızca cam yansımalarını kaldırmak için kullanıldı. Makalenin OROS verisi ve kodu yayımlanmadığı için TintedGlass-RDT (renkli araç camı yansımaları) ile eğitildi; maske M yansımanın baskın olduğu bölgeyi, A yansıma katmanını temsil eder. Ağ küçük (1,7 M parametre, 3 ölçek), 90 dk. Test anında uyarlama (6 adım, yardımcı kayıpla) PSNR'ı 0,25–0,26 dB düşürdüğü için uygulamada varsayılan kapalı (`temizle(..., tta=True)` ile açılır). Test için veri setinin hazır test bölümlerinden yalnızca eğitimde hiç geçmeyen sahneler kullanıldı (1019'dan 12, 0917'den 11 sahne).
+- Yansıma veri setleri (TintedGlass-RDT, Berkeley, Nature, OpenRR-5k, SIR²) ve yazarların LANet ağırlıkları depoya konmaz.
 - Sınıflandırıcı makalelerde yok; projenin "kir var mı, hangisi?" adımı için eklendi.
 
 ## Denenip bırakılanlar
@@ -110,8 +115,17 @@ Eğitim gerektirmeyen iki yol ölçüldü ve uygulamaya alınmadı (her setten 2
 | He 2022 | He test (60) | 17,19 → 20,42 dB | %100 |
 | NAFNet (ince ayarlı) | SIDL val: toz / parmak / çizik / su / karışık (40'ar) | 18,49→21,81 · 20,15→22,46 · 22,28→25,37 · 21,77→23,37 · 16,49→19,34 | %62–95 |
 | NAFNet (ince ayarlı) | Wang test (60) | 18,53 → 18,54 dB | %63 |
+| Li ve Cao 2025 (yansıma) | TintedGlass real_pair_1019 (12 görülmemiş sahne) | 18,47 → 23,34 dB | %100 |
+| Li ve Cao 2025 (yansıma) | TintedGlass real_pair_0917 (11 görülmemiş sahne) | 19,60 → 20,16 dB | %100 |
+| Li ve Cao 2025 + test anında uyarlama | aynı setler | 23,09 · 19,90 | %100 · %82 |
+| LANet (ince ayarlı) | TintedGlass 1019 / 0917 | 18,47 → 23,79 · 19,60 → 21,00 dB | |
+| LANet (ince ayarlı) | OpenRR / Berkeley / Nature | 29,26 → 30,51 · 18,92 → 22,96 · 21,43 → 25,38 dB | |
+| LANet (ince ayarlı) | SIR² Postcard / SolidObject / Wild | 20,94 → 24,01 · 23,62 → 24,36 · 24,62 → 25,34 dB | |
 
-Sınıflandırıcı AUC: damla 0,92 · buğu 1,00 · çizik 0,90 · leke 0,94; temiz/kirli doğruluğu %84.
+LANet 8 yansıma test setinin hepsinde girdiyi 0,7–5,3 dB iyileştirdi (TintedGlass'ta Li-Cao'dan 0,45 ve 0,84 dB daha iyi); uygulamada uygunluğu sınıflandırıcının yansıma olasılığına eşittir. Li-Cao satırları karşılaştırma için bırakıldı.
+Li-Cao: 0917 setinde kazanç küçük kaldı (+0,56 dB); model her görüntüyü iyileştirdi ama yansımanın bir kısmı kaldı. İlk sürüm (tüm kirler için tek model) `licao_v1_tumkirler.pt` olarak saklandı.
+
+Sınıflandırıcı AUC: damla 0,94 · buğu 1,00 · çizik 0,89 · leke 0,95 · yansıma 0,94; temiz/kirli doğruluğu %78 (yansıma etiketi eklenmeden önce %84).
 Tüm sayılar `derin/agirliklar/rapor.json` içinde.
 
 **Wang veri seti uyarısı:** yayınlanan arşivde `train_in` / `train_ref` klasörleri ters (970 çiftin %98'inde

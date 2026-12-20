@@ -1,0 +1,9 @@
+Kaynak: https://sir2data.github.io/
+Makale: R. Wan, B. Shi, L.-Y. Duan, A.-H. Tan, A. C. Kot, "Benchmarking Single-Image Reflection Removal
+        Algorithms", ICCV 2017. SIR²+: Wan ve ark., IJCV / TPAMI 2022.
+İçerik:
+  SIR2.zip     -> SIR2/ klasörüne açıldı: Postcard (199), SolidObject (200), Wild (101) üçlüsü
+                  (m: karışım, g: geçirgen katman, r: yansıma). Yalnızca TEST için kullanılır.
+  SIR2plus.zip -> açılmadı. Sahneleri SIR² ile örtüştüğü için eğitimde kullanılırsa test sızıntısı olur.
+Lisans: araştırma amaçlı; yeniden dağıtılmaz, depoya eklenmez.
+İndirme tarihi: 18.12.2026

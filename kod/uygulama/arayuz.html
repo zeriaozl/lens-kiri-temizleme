@@ -98,8 +98,8 @@
 
 <script>
 const $ = s => document.querySelector(s);
-const ETIKET = {damla:"Yağmur / su damlası", bugu:"Buğu / sis", cizik:"Çizik / flare", leke:"Leke (toz, parmak izi)"};
-const MODEL_AD = {hao:"Hao 2019", he:"He 2022", nafnet:"SIDL / NAFNet", siniflandirici:"Kir sınıflandırıcısı"};
+const ETIKET = {damla:"Yağmur / su damlası", bugu:"Buğu / sis", cizik:"Çizik / flare", leke:"Leke (toz, parmak izi)", yansima:"Cam yansıması"};
+const MODEL_AD = {hao:"Hao 2019", he:"He 2022", nafnet:"SIDL / NAFNet", lanet:"Dong 2021 LANet", siniflandirici:"Kir sınıflandırıcısı"};
 let resimURL = null, sonVeri = null;
 
 const dosyaOku = f => new Promise((ok, hata) => { const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = hata; r.readAsDataURL(f); });

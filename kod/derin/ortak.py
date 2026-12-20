@@ -137,6 +137,10 @@ class CiftVeri(Dataset):
         a, b = oku(c[0], self.max_kenar), oku(c[1])
         if b.shape != a.shape:
             b = cv2.resize(b, (a.shape[1], a.shape[0]), interpolation=cv2.INTER_AREA)
+        if min(a.shape[:2]) < self.k:  # kırpmadan küçük görüntüler (ör. OpenRR'da 238×181) büyütülür
+            s = self.k / min(a.shape[:2])
+            boyut = (max(self.k, round(a.shape[1] * s)), max(self.k, round(a.shape[0] * s)))
+            a, b = (cv2.resize(x, boyut, interpolation=cv2.INTER_CUBIC) for x in (a, b))
         H, W = a.shape[:2]
         k = min(self.k, H, W)
         ka, kb, km = [], [], []

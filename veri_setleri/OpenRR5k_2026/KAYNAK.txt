@@ -1,0 +1,8 @@
+Kaynak: https://huggingface.co/datasets/qiuzhangTiTi/OpenRR-5k  (GitHub: https://github.com/caijie0620/OpenRR-5k)
+Makale: J. Cai ve ark., "OpenRR-5k: A Large-Scale Benchmark for Reflection Removal in the Wild", IEEE MIPR 2025;
+        NTIRE 2026 Challenge on Single Image Reflection Removal in the Wild, CVPR Workshops 2026.
+Lisans: CC BY-NC-SA 4.0 (ticari olmayan kullanım, atıf, aynı lisansla paylaşım).
+İçerik: gerçek dünyada çekilmiş yansımalı görüntü (blended) ve yansımasız karşılığı (transmission) çiftleri.
+İndirilen kısım: trian_5k.zip (5000 eğitim çifti), val_300_blended.zip + val_300_transmission.zip (300 doğrulama çifti).
+İndirilmeyen: test_100_blended.zip (temiz karşılığı yok), yarışma sonuç arşivleri.
+İndirme tarihi: 18.12.2026

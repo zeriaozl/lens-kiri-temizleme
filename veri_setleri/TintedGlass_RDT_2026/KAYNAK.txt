@@ -1,0 +1,6 @@
+Kaynak: https://huggingface.co/datasets/zmy1234567890/tintedglass-rdt-synth
+Makale: "What Supervision Is Identifiable in Single-Image Reflection Removal? A Tinted-Glass Benchmark and a Diagnostic Study", 2026 (ICME 2027 başvurusu).
+Lisans: yalnızca araştırma amaçlı (research-only), yeniden dağıtılamaz; görüntülerde kişi yüzleri ve plakalar var.
+İndirilen kısım: train/rdt_1020, rdt_1019split, rdt_1026 (gerçek eşli I/T/R/maske), train/rdt_0915 I ve T (sentetik), test/ tamamı.
+İndirilmeyen: train/rdt_0915 alpha, g, m (sentetik ara katmanlar, 6,7 GB).
+İndirme tarihi: 18.12.2026

@@ -13,6 +13,7 @@ kod/derin/agirliklar/*.pt
 !kod/derin/agirliklar/hao_rrn.pt
 !kod/derin/agirliklar/hao_rfn.pt
 !kod/derin/agirliklar/he.pt
+kod/derin/agirliklar/*.pth
 kod/derin/agirliklar_deneme/
 
 __pycache__/

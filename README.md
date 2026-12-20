@@ -1,9 +1,9 @@
 # Lens ve Cam Kirlerinin Tespiti ve Giderilmesi
 
-Dijital Görüntü İşleme dersi projesi. Kamera lensi veya önündeki cam üzerindeki kirleri (yağmur damlası, buğu, toz, parmak izi, çizik) tespit edip görüntüden temizleyen bir web uygulaması.
+Dijital Görüntü İşleme dersi projesi. Kamera lensi veya önündeki cam üzerindeki kirleri (yağmur damlası, buğu, toz, parmak izi, çizik) ve cam yansımalarını tespit edip görüntüden temizleyen bir web uygulaması.
 
 - **Ana yöntem:** Gu ve ark. (2009), *Removing Image Artifacts Due to Dirty Camera Lenses and Thin Occluders*. Bölüm 4.2, 4.3, 5.1, 5.2 ve 6 uygulandı.
-- **Derin öğrenme modelleri:** Hao 2019 (yağmur damlası), He 2022 (buğu + damla), NAFNet (SIDL lens kirleri) ve kir türü sınıflandırıcısı (ResNet-18).
+- **Derin öğrenme modelleri:** Hao 2019 (yağmur damlası), He 2022 (buğu + damla), NAFNet (SIDL lens kirleri), Dong ve ark. 2021 LANet (yalnızca cam yansıması; yazarların ağırlıklarından beş yansıma veri setiyle ince ayarlandı) ve kir türü sınıflandırıcısı (ResNet-18, 5 etiket: damla, buğu, çizik, leke, yansıma).
 - **Uygulama:** yüklenen görüntüyü analiz eder, uygun yöntemleri çalıştırır, her birinin sonucunu önce/sonra karşılaştırmasıyla gösterir; kullanıcı birini seçip indirir.
 
 ## Klasörler
@@ -11,7 +11,7 @@ Dijital Görüntü İşleme dersi projesi. Kamera lensi veya önündeki cam üze
 | Klasör / dosya | İçerik |
 |---|---|
 | `kod/gu2009/` | Gu 2009 yöntemleri ve girdiye göre yol seçici |
-| `kod/derin/` | Hao, He, NAFNet ve sınıflandırıcı modelleri, eğitim kodu |
+| `kod/derin/` | Hao, He, NAFNet, LANet ve sınıflandırıcı modelleri, eğitim kodu |
 | `kod/derin/agirliklar/` | Eğitilmiş ağırlıklar ve test sonuçları (`rapor.json`) |
 | `kod/uygulama/` | Web uygulaması (`sunucu.py`, `arayuz.html`) |
 | `kod/README.md` | Ayrıntılı teknik açıklama ve tüm sonuç tabloları |
@@ -30,7 +30,11 @@ Dijital Görüntü İşleme dersi projesi. Kamera lensi veya önündeki cam üze
    ```powershell
    pip install -r requirements.txt
    ```
-3. **Büyük model dosyalarını indirin.** `nafnet_ince.pt` (175 MB) ve `siniflandirici.pt` (128 MB) GitHub'ın 100 MB sınırını aştığı için depo sayfasının sağındaki **Releases** kısmında. İkisini de `kod/derin/agirliklar/` klasörüne koyun. Hao ve He ağırlıkları depoda zaten var.
+3. **Büyük model dosyalarını indirin.** GitHub'ın 100 MB sınırını aştıkları için depo sayfasının sağındaki **Releases** kısmındalar; hepsini `kod/derin/agirliklar/` klasörüne koyun:
+   - **v1.1:** `siniflandirici.pt` (128 MB, 5 etiketli sınıflandırıcı) ve `lanet.pt` (125 MB, ince ayarlı LANet)
+   - **v1.0:** `nafnet_ince.pt` (175 MB). Aynı sürümdeki eski `siniflandirici.pt` 4 etiketlidir, şimdiki kodla çalışmaz.
+
+   Hao ve He ağırlıkları depoda zaten var. Yansıma veri setleri (TintedGlass-RDT, Berkeley, Nature, OpenRR-5k, SIR²) yalnızca araştırma amaçlı lisanslı olduğu için depoya konmaz; `veri_setleri/<klasör>/KAYNAK.txt` dosyalarındaki bağlantılardan indirilir. `lanet.pt` yalnızca bu ders projesi içinde kullanılmak içindir.
 
 ## Çalıştırma
 
@@ -50,9 +54,11 @@ Gu 2009 sentetik testleri: `python kod\test_sentetik.py`
 | Hao | Qian, yağmur damlası | 23,81 → 27,05 dB |
 | He | He, sis + damla | 17,19 → 20,42 dB |
 | NAFNet | SIDL toz / çizik / karışık | +3,32 / +3,09 / +2,85 dB |
+| LANet (yansıma) | TintedGlass 1019 / 0917 | 18,47 → 23,79 · 19,60 → 21,00 dB |
+| LANet (yansıma) | Berkeley / Nature / OpenRR / SIR² Wild | 18,92 → 22,96 · 21,43 → 25,38 · 29,26 → 30,51 · 24,62 → 25,34 dB |
 | Gu 5.1 | Sentetik panjur engeli | 12,3 → 23,2 dB |
 
-Sınıflandırıcı AUC: damla 0,92 · buğu 1,00 · çizik 0,90 · leke 0,94.
+Sınıflandırıcı AUC: damla 0,94 · buğu 1,00 · çizik 0,89 · leke 0,95 · yansıma 0,94; temiz/kirli doğruluğu %78.
 
 ## Yeniden eğitmek isterseniz
 

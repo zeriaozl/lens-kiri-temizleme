@@ -1,12 +1,14 @@
 """
 Kir türü sınıflandırıcısı (makalelerde yok; projenin "resimde kir var mı, varsa ne?" adımı).
-Çok etiketli: [damla, bugu, cizik, leke]. Hepsi 0 ise temiz.
+Çok etiketli: [damla, bugu, cizik, leke, yansima]. Hepsi 0 ise temiz.
 Etiketler veri setlerinden gelir:
   Qian rain -> damla          He spray/rain -> damla + bugu      Wang in -> cizik
   SIDL water -> damla         SIDL scratch -> cizik               SIDL dust, finger -> leke
   Tüm temiz eşler (Qian gt, He landscape, Wang ref, SIDL target, SIDL clean film) -> temiz
+TintedGlass-RDT I (gerçek + sentetik) ve OpenRR-5k blended -> yansima; T / transmission -> temiz.
+Eğitimde ayrıca yansımasız görüntülerin %25'ine yapay yansıma (I = a*T + b*R) eklenir (bkz. Veri).
 SIDL "mixed" içeriği belirsiz olduğu için eğitimde kullanılmaz.
-Ağ: ImageNet ön-eğitimli ResNet-18, son katman 4 çıkış (sigmoid).
+Ağ: ImageNet ön-eğitimli ResNet-18, son katman 5 çıkış (sigmoid).
 """
 from __future__ import annotations
 
@@ -22,7 +24,7 @@ from torch.utils.data import DataLoader, Dataset, WeightedRandomSampler
 
 from . import ortak as O
 
-ETIKETLER = ["damla", "bugu", "cizik", "leke"]
+ETIKETLER = ["damla", "bugu", "cizik", "leke", "yansima"]
 GIRDI = 224
 
 
@@ -30,6 +32,7 @@ def ornekler(bolumler):
     """bolumler: {'qian': 'train', 'he': 'train', 'wang': 'train', 'sidl': 'train'} -> [(yol, etiket, grup)]"""
     out = []
     def ekle(yol, et, grup):
+        et = list(et) + [0] * (len(ETIKETLER) - len(et))
         out.append((yol, np.array(et, np.float32), grup))
     if "qian" in bolumler:
         for k, t in O.qian_ciftleri(bolumler["qian"]):
@@ -52,6 +55,25 @@ def ornekler(bolumler):
             ekle(k, harita[tur], f"sidl_{tur}"); hedefler.add(t)
         for t in sorted(hedefler):
             ekle(t, [0, 0, 0, 0], "sidl_temiz")
+    if "yansima" in bolumler:
+        from . import licao as L
+        if bolumler["yansima"] == "train":
+            gercek, sentetik = L.yansima_ciftleri(), L.yansima_sentetik()
+            for k, _ in gercek:
+                ekle(k, [0, 0, 0, 0, 1], "yansima_kirli")
+            for t in sorted({t for _, t in gercek}):
+                ekle(t, [0, 0, 0, 0, 0], "yansima_temiz")
+            for k, _ in sentetik:
+                ekle(k, [0, 0, 0, 0, 1], "yansima_sentetik_kirli")
+            for t in sorted({t for _, t in sentetik}):
+                ekle(t, [0, 0, 0, 0, 0], "yansima_sentetik_temiz")
+            for k, t in L.openrr_ciftleri("train"):
+                ekle(k, [0, 0, 0, 0, 1], "openrr_kirli"); ekle(t, [0, 0, 0, 0, 0], "openrr_temiz")
+        else:
+            for ad, ciftler in L.yansima_test().items():
+                g = "openrr" if ad == "yansima_openrr" else "yansima"
+                for k, t in ciftler:
+                    ekle(k, [0, 0, 0, 0, 1], f"{g}_kirli"); ekle(t, [0, 0, 0, 0, 0], f"{g}_temiz")
     return out
 
 
@@ -73,8 +95,26 @@ def _hazirla(img, egitim):
     return O.tensor((img - m) / s_)
 
 
+def yapay_yansima(img, diger):
+    """TintedGlass-RDT'nin görüntü modeline göre yapay yansıma: I = a*T + b*R.
+    R başka bir görüntüden alınır, hafif bulanıklaştırılır ve renk doygunluğu azaltılır."""
+    h, w = img.shape[:2]
+    r = cv2.resize(diger, (w, h), interpolation=cv2.INTER_AREA)
+    if random.random() < 0.5:
+        r = r[:, ::-1]
+    r = cv2.GaussianBlur(np.ascontiguousarray(r), (0, 0), random.uniform(0.5, 3.0))
+    gri = r.mean(2, keepdims=True)
+    r = gri + random.uniform(0.2, 0.8) * (r - gri)
+    a, b = random.uniform(0.6, 0.95), random.uniform(0.15, 0.45)
+    return np.clip(a * img + b * r, 0, 1).astype(np.float32)
+
+
 class Veri(Dataset):
+    """Eğitimde yansımasız görüntülerin bir kısmına (YANSIMA_OLASILIK) yapay yansıma eklenir ve yansıma
+    etiketi 1 yapılır. TintedGlass'taki yansımasız sahnelere de uygulandığı için model sahnenin yerini
+    değil yansımanın kendisini öğrenir."""
     parca = 1
+    YANSIMA_OLASILIK = 0.25
 
     def __init__(self, liste, egitim=True):
         self.l, self.egitim = liste, egitim
@@ -84,7 +124,12 @@ class Veri(Dataset):
 
     def __getitem__(self, i):
         yol, et, _ = self.l[i]
-        return {"x": _hazirla(O.oku(yol, 768), self.egitim)[None], "y": torch.from_numpy(et)[None]}
+        img = O.oku(yol, 768)
+        if self.egitim and et[-1] == 0 and random.random() < self.YANSIMA_OLASILIK:
+            diger = O.oku(self.l[random.randrange(len(self.l))][0], 768)
+            img, et = yapay_yansima(img, diger), et.copy()
+            et[-1] = 1
+        return {"x": _hazirla(img, self.egitim)[None], "y": torch.from_numpy(et)[None]}
 
 
 def ag():
@@ -95,7 +140,7 @@ def ag():
 
 
 def egit(sure=20, workers=4):
-    liste = ornekler({"qian": "train", "he": "train", "wang": "train", "sidl": "egitim"})
+    liste = ornekler({"qian": "train", "he": "train", "wang": "train", "sidl": "egitim", "yansima": "train"})
     say = Counter(g for _, _, g in liste)
     print("[siniflandirici] gruplar:", dict(say), flush=True)
     agirlik = [1.0 / say[g] for _, _, g in liste]
@@ -114,7 +159,7 @@ def egit(sure=20, workers=4):
 def degerlendir():
     from sklearn.metrics import roc_auc_score
     m = yukle()
-    test = ornekler({"qian": "test_a", "he": "val", "wang": "test", "sidl": "ayrik"})
+    test = ornekler({"qian": "test_a", "he": "val", "wang": "test", "sidl": "ayrik", "yansima": "test"})
     rng = random.Random(0)
     gruplar = {}
     for o in test:
