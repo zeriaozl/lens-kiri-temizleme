@@ -82,6 +82,8 @@ def durum():
     for kod, dosyalar in {"hao": ["hao_rdn", "hao_rrn", "hao_rfn"], "he": ["he"], "nafnet": ["nafnet"],
                           "lanet": ["lanet"], "siniflandirici": ["siniflandirici"]}.items():
         hazir[kod] = all(os.path.exists(os.path.join(O.AGIRLIK, f + ".pt")) for f in dosyalar)
+    # NAFNet: Releases'taki ince ayarlı sürüm (nafnet_ince.pt) tek başına yeterli
+    hazir["nafnet"] = hazir["nafnet"] or os.path.exists(os.path.join(O.AGIRLIK, "nafnet_ince.pt"))
     rapor = json.load(open(O.RAPOR, encoding="utf-8")) if os.path.exists(O.RAPOR) else {}
     return {"hazir": hazir, "rapor": rapor}
 

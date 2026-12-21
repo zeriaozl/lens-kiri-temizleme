@@ -132,9 +132,10 @@ class Veri(Dataset):
         return {"x": _hazirla(img, self.egitim)[None], "y": torch.from_numpy(et)[None]}
 
 
-def ag():
+def ag(imagenet=True):
+    """imagenet=False: yalnızca yapı (eğitilmiş ağırlık yüklenecekse ImageNet ağırlığını internetten indirmeye gerek yok)."""
     from torchvision.models import resnet18, ResNet18_Weights
-    m = resnet18(weights=ResNet18_Weights.IMAGENET1K_V1)
+    m = resnet18(weights=ResNet18_Weights.IMAGENET1K_V1 if imagenet else None)
     m.fc = nn.Linear(m.fc.in_features, len(ETIKETLER))
     return m
 
@@ -178,7 +179,7 @@ def degerlendir():
 
 
 def yukle():
-    return O.agirlik_yukle(ag(), "siniflandirici")
+    return O.agirlik_yukle(ag(imagenet=False), "siniflandirici")
 
 
 @torch.no_grad()

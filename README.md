@@ -26,11 +26,15 @@ Dijital Görüntü İşleme dersi projesi. Kamera lensi veya önündeki cam üze
    python -m venv C:\venv
    C:\venv\Scripts\activate
    ```
-2. PyTorch'u GPU'nuza uygun sürümle kurun ([pytorch.org](https://pytorch.org/get-started/locally/)), sonra diğer paketleri:
+2. PyTorch'u kurun, sonra diğer paketleri:
    ```powershell
+   # NVIDIA ekran kartı varsa (CUDA 12.8):
+   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+   # NVIDIA ekran kartı yoksa (yalnızca CPU, daha yavaş ama çalışır):
+   pip install torch torchvision
    pip install -r requirements.txt
    ```
-3. **Büyük model dosyalarını indirin.** GitHub'ın 100 MB sınırını aştıkları için depo sayfasının sağındaki **Releases** kısmındalar; hepsini `kod/derin/agirliklar/` klasörüne koyun:
+3. **Büyük model dosyalarını indirin.** GitHub'ın 100 MB sınırını aştıkları için depo sayfasının sağındaki **Releases** kısmındalar. Depo gizli olduğu için indirmeden önce tarayıcıda GitHub hesabınıza giriş yapmış olmanız gerekir. Üç dosyayı da `kod/derin/agirliklar/` klasörüne koyun:
    - **v1.1:** `siniflandirici.pt` (128 MB, 5 etiketli sınıflandırıcı) ve `lanet.pt` (125 MB, ince ayarlı LANet)
    - **v1.0:** `nafnet_ince.pt` (175 MB). Aynı sürümdeki eski `siniflandirici.pt` 4 etiketlidir, şimdiki kodla çalışmaz.
 
@@ -46,6 +50,20 @@ python uygulama\sunucu.py
 Tarayıcıda http://127.0.0.1:8765 açılır. `test_gorselleri/` içindeki bir görüntüyü yükleyerek deneyebilirsiniz. GPU yoksa CPU'da da çalışır, yalnızca daha yavaştır.
 
 Gu 2009 sentetik testleri: `python kod\test_sentetik.py`
+
+İnternet gerekmez. Sunucu açılırken konsolda `Model durumu:` satırı görünür; beş modelin hepsi `True` olmalı.
+
+### Çalışmazsa
+
+| Belirti | Çözüm |
+|---|---|
+| `Model durumu` satırında bir model `False` | O modelin dosyası `kod/derin/agirliklar/` içinde yok ya da adı farklı. Releases'tan inen dosya adı tam olarak `siniflandirici.pt`, `lanet.pt`, `nafnet_ince.pt` olmalı (tarayıcı `(1)` eklemişse silin). |
+| `Error(s) in loading state_dict ... size mismatch` | v1.0'daki eski 4 etiketli `siniflandirici.pt` indirilmiş; v1.1'dekini indirin. |
+| `ModuleNotFoundError: No module named ...` | Sanal ortam etkin değil ya da 2. adım atlanmış: `C:\venv\Scripts\activate`, sonra `pip install -r requirements.txt`. |
+| `No module named 'derin'` | Komutu `kod` klasörünün içinden çalıştırın (`cd kod`). |
+| `CUDA` ile ilgili hata | CPU sürümünü kurun: `pip uninstall torch torchvision`, sonra `pip install torch torchvision`. |
+| Sayfa açılmıyor | Konsol penceresi açık kalmalı; adres http://127.0.0.1:8765. 8765 portu doluysa diğer programı kapatın. |
+| `uygulama\baslat.ps1` Python bulamıyor | `$env:PYTHON_YOLU = "C:\venv\Scripts\python.exe"` yazıp betiği aynı pencerede çalıştırın ya da yukarıdaki komutu kullanın. |
 
 ## Sonuçlar (görülmemiş test görüntüleri, PSNR)
 
