@@ -34,7 +34,7 @@ Dijital Görüntü İşleme dersi projesi. Kamera lensi veya önündeki cam üze
    pip install torch torchvision
    pip install -r requirements.txt
    ```
-3. **Büyük model dosyalarını indirin.** GitHub'ın 100 MB sınırını aştıkları için depo sayfasının sağındaki **Releases** kısmındalar. Depo gizli olduğu için indirmeden önce tarayıcıda GitHub hesabınıza giriş yapmış olmanız gerekir. Üç dosyayı da `kod/derin/agirliklar/` klasörüne koyun:
+3. **Büyük model dosyalarını indirin.** GitHub'ın 100 MB sınırını aştıkları için depo sayfasının sağındaki **Releases** kısmındalar. Üç dosyayı da `kod/derin/agirliklar/` klasörüne koyun:
    - **v1.1:** `siniflandirici.pt` (128 MB, 5 etiketli sınıflandırıcı) ve `lanet.pt` (125 MB, ince ayarlı LANet)
    - **v1.0:** `nafnet_ince.pt` (175 MB). Aynı sürümdeki eski `siniflandirici.pt` 4 etiketlidir, şimdiki kodla çalışmaz.
 
