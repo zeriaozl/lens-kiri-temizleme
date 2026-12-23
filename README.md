@@ -49,7 +49,7 @@ python uygulama\sunucu.py
 
 Tarayıcıda http://127.0.0.1:8765 açılır. `test_gorselleri/` içindeki bir görüntüyü yükleyerek deneyebilirsiniz. GPU yoksa CPU'da da çalışır, yalnızca daha yavaştır.
 
-Gu 2009 sentetik testleri: `python kod\test_sentetik.py`
+Gu 2009 sentetik testleri: `python kod\test_sentetik.py`. Bu test Qian2018 veri setini ister (`veri_setleri/Qian2018_YagmurDamlasi/KAYNAK.txt`); uygulamanın kendisi için veri seti gerekmez.
 
 İnternet gerekmez. Sunucu açılırken konsolda `Model durumu:` satırı görünür; beş modelin hepsi `True` olmalı.
 

@@ -28,6 +28,11 @@ VERI = os.path.join(VERI_KOK, "Qian2018_YagmurDamlasi", "train", "gt")
 H, W = 240, 360
 rng = np.random.default_rng(0)
 
+if len(glob.glob(os.path.join(VERI, "*"))) < 400:
+    sys.exit("Bu test 400 temiz fotoğraf ister: Qian2018 veri setini indirip "
+             f"{os.path.normpath(VERI)} klasörüne açın (bağlantı: veri_setleri/Qian2018_YagmurDamlasi/KAYNAK.txt).\n"
+             "Uygulamanın kendisi için veri seti gerekmez.")
+
 
 def temiz(i):
     yollar = sorted(glob.glob(os.path.join(VERI, "*")))
